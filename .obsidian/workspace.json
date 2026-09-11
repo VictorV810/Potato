@@ -221,7 +221,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 9
       }
     ],
     "direction": "horizontal",
@@ -245,10 +245,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf88b10c05a5f59c",
+  "active": "0fdddf4b61285521",
   "lastOpenFiles": [
-    "copilot/copilot-conversations/agent__connect_the_Git_plugin_please,_there's_my_URL_httpsgithub.comVictorV810Pot@20260911_204350.md",
     "HOME.md",
+    "copilot/copilot-conversations/agent__connect_the_Git_plugin_please,_there's_my_URL_httpsgithub.comVictorV810Pot@20260911_204350.md",
     "Calendari/How to add events.md",
     "Calendari/(Every M,W) Filosofia.md",
     "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
