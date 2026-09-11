@@ -1,0 +1,5 @@
+### [[Presocràtics]]
+### [[Sòcrates i els sofistes]]
+### [[Plató]]
+### [[Aristòtil]]
+### [[Filosofia Hel·lenística]]

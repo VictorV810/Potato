@@ -1,0 +1,10 @@
+{
+  "accentColor": "#ff0000",
+  "interfaceFontFamily": "Times New Roman,Comic Sans MS,Papyrus",
+  "baseFontSize": 16,
+  "baseFontSizeAction": false,
+  "showViewHeader": true,
+  "showRibbon": true,
+  "nativeMenus": false,
+  "cssTheme": "GitHub Theme"
+}
