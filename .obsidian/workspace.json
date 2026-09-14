@@ -27,12 +27,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/Presocràtics.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Presocràtics"
+              "title": "HOME"
+            }
+          },
+          {
+            "id": "8781ec442ff5996a",
+            "type": "leaf",
+            "state": {
+              "type": "full-calendar-view",
+              "state": {},
+              "icon": "calendar-glyph",
+              "title": "Calendar"
             }
           }
         ],
@@ -261,8 +271,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c6a29f338607b9cb",
+  "active": "859557c7b01df71d",
   "lastOpenFiles": [
+    "Filosofia/Presocràtics.md",
+    "Filosofia/Pàgines de filosofia.md",
     "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
     "HOME.md",
     "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md",
@@ -282,8 +294,6 @@
     "Filosofia/EXC-Esquema dels Presocràtics.md",
     "2026-09-10.md",
     "Calendari/2026-09-15 Redacció català.md",
-    "Filosofia/Presocràtics.md",
-    "Filosofia/Pàgines de filosofia.md",
     "Filosofia/Filosofia Hel·lenística.md",
     "Filosofia/FILOSOFIA 2 BAT.md",
     "copilot/copilot-conversations/agent__make_me_a_homepage_including_the_calendar_and_task_plugin@20260910_222529.md",
