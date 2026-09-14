@@ -332,6 +332,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": "4.0.7",
+  "lastShownStartupVersion": null,
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -350,7 +351,6 @@
   "docProcessorBackend": "plus",
   "enableLexicalBoosts": true,
   "suggestedDefaultCommands": true,
-  "autonomousAgentMaxIterations": 4,
   "autonomousAgentEnabledToolIds": [
     "localSearch",
     "readNote",
@@ -498,6 +498,7 @@
       ]
     }
   },
+  "autonomousAgentMaxIterations": 4,
   "temperature": 0.1,
   "generateAIChatTitleOnSave": true,
   "showSuggestedPrompts": true,

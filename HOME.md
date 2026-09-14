@@ -4,6 +4,55 @@ tags:
   - homepage
 ---
 
+## Calendar
+
+The **Full Calendar** plugin keeps your schedule in the vault: every event is a note in the [[Calendari/How to add events|Calendari]] folder.
+
+```dataviewjs
+this.container.style.height = "600px";
+this.container.style.overflow = "visible";
+
+const plugin = app.plugins.plugins["obsidian-full-calendar"];
+let calendar = null;
+
+function buildSources() {
+    return plugin.cache.getAllEvents().map(({ events, editable, color, id }) => ({
+        id,
+        editable,
+        color,
+        events: events.flatMap(({ event, id }) => plugin.processFrontmatter(id, event) || [])
+    }));
+}
+
+async function render() {
+    if (!plugin?.cache) return false;
+    if (!plugin.cache.initialized) await plugin.cache.populate();
+    if (calendar) {
+        calendar.removeAllEventSources();
+        for (const source of buildSources()) calendar.addEventSource(source);
+        calendar.refetchEvents();
+    } else {
+        calendar = plugin.renderCalendar(this.container, buildSources(), {
+            initialView: plugin.settings.initialView,
+            firstDay: plugin.settings.firstDay,
+            timeFormat24h: plugin.settings.timeFormat24h,
+        });
+        calendar.render();
+    }
+    return true;
+}
+
+render().then((ok) => {
+    if (!ok) {
+        dv.paragraph("Full Calendar is not loaded yet — reopen this note or restart Obsidian.");
+        return;
+    }
+    // Keep the homepage in sync when events are added/edited/deleted anywhere
+    plugin.cache.on("update", () => {
+        if (this.container.isConnected) render();
+    });
+});
+```
 
 ## Study areas
 
@@ -13,96 +62,16 @@ tags:
 - [[Filosofia/Filosofia Hel·lenística|Filosofia hel·lenística]]
 - [[Filosofia/Pàgines de filosofia|Pàgines de filosofia]]
 
-## Tasks
+## Horario escolar
 
-### Overdue
+| Hora        | Lunes | Martes | Miércoles | Jueves | Viernes |
+| ----------- | ----- | ------ | --------- | ------ | ------- |
+| 8:00-9:00   |       |        |           |        |         |
+| 9:00-10:00  | PATIO | PATIO  | PATIO     | PATIO  | PATIO   |
+| 10:00-11:00 |       |        |           |        |         |
+| 11:00-12:00 |       |        |           |        |         |
+| 12:00-1:00  | PATIO | PATIO  | PATIO     | PATIO  | PATIO   |
+| 1:00-2:00   |       |        |           |        |         |
+| 2:00-3:00   |       |        |           |        |         |
+| 3:00-4:00   |       |        |           |        |         |
 
-```tasks
-not done
-due before today
-sort by due
-hide task count
-```
-
-### Due today
-
-```tasks
-not done
-due today
-sort by due
-hide task count
-```
-
-### Next 7 days
-
-```tasks
-not done
-due after today
-due before in 7 days
-sort by due
-hide task count
-```
-
-### No due date
-
-```tasks
-not done
-no due date
-sort by path
-hide task count
-```
-
-### Done today
-
-```tasks
-done today
-sort by done
-hide task count
-```
-
-> [!note] Adding tasks
-> Write a checkbox with a due date anywhere in the vault and it will appear in the lists above automatically. For example:
-> `- [ ] Repasar els presocràtics due 2026-09-12`
-
-## Calendar
-
-The **Full Calendar** plugin keeps your schedule in the vault: every event is a note in the [[Calendari/How to add events|Calendari]] folder.
-
-```dataviewjs
-this.container.style.minHeight = "500px";
-const plugin = app.plugins.plugins["obsidian-full-calendar"];
-if (plugin?.cache) {
-    const sources = plugin.cache.getAllEvents().map(({ events, editable, color, id }) => ({
-        id,
-        editable,
-        color,
-        events: events.flatMap(({ event, id }) => plugin.processFrontmatter(id, event) || [])
-    }));
-    const calendar = plugin.renderCalendar(this.container, sources, {
-        initialView: plugin.settings.initialView,
-        firstDay: plugin.settings.firstDay,
-        timeFormat24h: plugin.settings.timeFormat24h,
-    });
-    calendar.render();
-} else {
-    dv.paragraph("Full Calendar is not loaded yet — reopen this note or restart Obsidian.");
-}
-```
-
-- Open it with the calendar icon in the ribbon (left edge), or run **Full Calendar: Open Calendar** / **Full Calendar: Open in sidebar**.
-- Click a day or drag across a time slot to create an event; double-click an event to edit or move it.
-
-Example events already in place:
-
-- [[Calendari/2026-09-18 Examen de filosofia|Examen de filosofia — 18 September]]
-- [[Calendari/(Every M,W) Filosofia|Filosofia — every Monday & Wednesday]]
-
-## Notes index (Dataview demo)
-
-Live example of a Dataview query — every note in the Filosofia folder, sorted by name. Add `tags:` to a note's frontmatter and it shows up in the Tags column:
-
-```dataview
-TABLE tags AS "Tags", length(file.inlinks) AS "Incoming links", file.mtime AS "Last edited"
-FROM "Filosofia"
-SORT file.name ASC
-```
