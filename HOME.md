@@ -62,16 +62,18 @@ render().then((ok) => {
 - [[Filosofia/Filosofia Hel·lenística|Filosofia hel·lenística]]
 - [[Filosofia/Pàgines de filosofia|Pàgines de filosofia]]
 
-## Horario escolar
+## 📅 Horario escolar
 
-| Hora        | Lunes | Martes | Miércoles | Jueves | Viernes |
-| ----------- | ----- | ------ | --------- | ------ | ------- |
-| 8:00-9:00   |       |        |           |        |         |
-| 9:00-10:00  | PATIO | PATIO  | PATIO     | PATIO  | PATIO   |
-| 10:00-11:00 |       |        |           |        |         |
-| 11:00-12:00 |       |        |           |        |         |
-| 12:00-1:00  | PATIO | PATIO  | PATIO     | PATIO  | PATIO   |
-| 1:00-2:00   |       |        |           |        |         |
-| 2:00-3:00   |       |        |           |        |         |
-| 3:00-4:00   |       |        |           |        |         |
+> [!info]- 🗓️ Horario de clase
+> 
+> | ⏰ Hora | 🟠 Lunes | 🟠 Martes | 🟠 Miércoles | 🟠 Jueves | 🟠 Viernes |
+> | :---: | :---: | :---: | :---: | :---: | :---: |
+> | **8:00 - 9:00** | | | | | |
+> | **9:00 - 10:00** | | | | | |
+> | **10:00 - 11:00** | ☀️ Patio | ☀️ Patio | ☀️ Patio | ☀️ Patio | ☀️ Patio |
+> | **11:00 - 12:00** | | | | | |
+> | **12:00 - 1:00** | | | | | |
+> | **1:00 - 2:00** | ☀️ Patio | ☀️ Patio | ☀️ Patio | ☀️ Patio | ☀️ Patio |
+> | **2:00 - 3:00** | | | | | |
+> | **3:00 - 4:00** | | | | | |
 
