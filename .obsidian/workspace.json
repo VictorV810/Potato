@@ -6,7 +6,7 @@
       {
         "id": "4509724f8bf84da7",
         "type": "tabs",
-        "dimension": 52.02702702702703,
+        "dimension": 80.6949806949807,
         "children": [
           {
             "id": "a3e5f8c8e3a2275d",
@@ -21,13 +21,26 @@
               "icon": "lucide-file",
               "title": "0.- Precedents"
             }
+          },
+          {
+            "id": "859557c7b01df71d",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-09-14 11.22.59.excalidraw"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "999d790129c35978",
         "type": "tabs",
-        "dimension": 47.97297297297297,
+        "dimension": 19.305019305019304,
         "children": [
           {
             "id": "d26ec2620d17bc4d",
@@ -268,10 +281,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a3e5f8c8e3a2275d",
+  "active": "859557c7b01df71d",
   "lastOpenFiles": [
-    "Història d'Espanya/Història d'Espanya.md",
     "0.- Precedents.md",
+    "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md",
+    "Excalidraw/Drawing 2026-09-14 11.19.52.excalidraw.md",
+    "Sin título.base",
+    "Història d'Espanya/Història d'Espanya.md",
     "Història d'Espanya/Restauració (1875-1931).md",
     "HOME.md",
     "Història d'Espanya",
@@ -298,13 +314,10 @@
     "Excalidraw/Drawing 2026-09-10 14.31.31.excalidraw.md",
     "Filosofia",
     "Sense títol.base",
-    "Excalidraw/Drawing 2026-09-09 11.54.55.excalidraw.md",
-    "Excalidraw/Drawing 2026-09-10 14.13.28.excalidraw.md",
     "Excalidraw",
     "copilot/skills/obsidian-cli/LICENSE",
     "copilot/skills/obsidian-cli",
     "copilot/skills/json-canvas/LICENSE",
-    "copilot/skills/json-canvas/references",
-    "copilot/skills/json-canvas"
+    "copilot/skills/json-canvas/references"
   ]
 }
