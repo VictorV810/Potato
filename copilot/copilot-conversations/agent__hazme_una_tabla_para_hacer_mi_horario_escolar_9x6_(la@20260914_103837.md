@@ -58,3 +58,9 @@ La tabla es compatible con el plugin **Advanced Tables**, así que podrás orden
 
 **ai**: 
 [Timestamp: 2026/09/14 10:44:15]
+
+**user**: al hacer copia de seguridad te paraste?
+[Timestamp: 2026/09/14 10:47:28]
+
+**ai**: 
+[Timestamp: 2026/09/14 10:47:28]
