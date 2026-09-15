@@ -8,21 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a3e5f8c8e3a2275d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "0.- Precedents.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "0.- Precedents"
-            }
-          },
-          {
-            "id": "859557c7b01df71d",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -34,19 +20,8 @@
               "icon": "lucide-file",
               "title": "HOME"
             }
-          },
-          {
-            "id": "8781ec442ff5996a",
-            "type": "leaf",
-            "state": {
-              "type": "full-calendar-view",
-              "state": {},
-              "icon": "calendar-glyph",
-              "title": "Calendar"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -271,12 +246,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "859557c7b01df71d",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "HOME.md",
     "Filosofia/Presocràtics.md",
     "Filosofia/Pàgines de filosofia.md",
     "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
-    "HOME.md",
     "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md",
     "0.- Precedents.md",
     "Excalidraw/Drawing 2026-09-14 11.19.52.excalidraw.md",
