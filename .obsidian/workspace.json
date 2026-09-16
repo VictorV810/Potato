@@ -25,12 +25,14 @@
             "id": "5280aac8ba227c9e",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Filosofia/EXC-linea de temps.md"
+                "file": "Filosofia/Sòcrates i els sofistes.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "EXC-linea de temps"
+              "icon": "lucide-file",
+              "title": "Sòcrates i els sofistes"
             }
           }
         ],
@@ -261,10 +263,10 @@
   },
   "active": "5280aac8ba227c9e",
   "lastOpenFiles": [
+    "Filosofia/EXC-linea de temps.md",
     "Filosofia/FILOSOFIA 2 BAT.md",
     "Filosofia/Presocràtics.md",
     "Filosofia/Sòcrates i els sofistes.md",
-    "Filosofia/EXC-linea de temps.md",
     "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md",
     "Excalidraw/Drawing 2026-09-14 11.19.52.excalidraw.md",
     "Excalidraw/Drawing 2026-09-10 14.31.31.excalidraw.md",
