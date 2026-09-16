@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HOME.md",
+                "file": "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HOME"
+              "title": "Bloc 1 - Filosofia antiga (Índex)"
             }
           }
         ]
@@ -225,7 +225,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -247,11 +248,14 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Bloque 1 - Variedad discursiva.md",
-    "HOME.md",
+    "Filosofia/Sòcrates i els sofistes.md",
+    "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
     "Filosofia/Presocràtics.md",
     "Filosofia/Pàgines de filosofia.md",
-    "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
+    "Filosofia/Filosofia Hel·lenística.md",
+    "Filosofia/EXC-Esquema dels Presocràtics.md",
+    "HOME.md",
+    "Bloque 1 - Variedad discursiva.md",
     "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md",
     "0.- Precedents.md",
     "Excalidraw/Drawing 2026-09-14 11.19.52.excalidraw.md",
@@ -266,16 +270,13 @@
     "copilot/copilot-conversations/agent__connect_the_Git_plugin_please,_there's_my_URL_httpsgithub.comVictorV810Pot@20260911_204350.md",
     "Calendari/How to add events.md",
     "Calendari/(Every M,W) Filosofia.md",
-    "Filosofia/EXC-Esquema dels Presocràtics.md",
     "2026-09-10.md",
     "Calendari/2026-09-15 Redacció català.md",
-    "Filosofia/Filosofia Hel·lenística.md",
     "Filosofia/FILOSOFIA 2 BAT.md",
     "copilot/copilot-conversations/agent__make_me_a_homepage_including_the_calendar_and_task_plugin@20260910_222529.md",
     "Calendari/2026-09-22 TDR (esborrany treball escrit).md",
     "Calendari/2026-09-18 Examen de filosofia.md",
     "Calendari",
-    "Vista gráfica.md",
     "Filosofia",
     "Sense títol.base",
     "Excalidraw",

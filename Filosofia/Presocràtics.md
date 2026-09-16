@@ -21,3 +21,8 @@ Activitat: Els orígens de la filosofia
 perquè Jonia era una petita ciutat estat, ben connectat  amb altres ciutats estat. On arriben molta gent de diverses cultures, que es poden questionar 
 
 
+## Heràclit d'Efest vs Parmènides d'Elea
+
+Les seves visions contraposades marquen els posteriors debats filosòfics sobre quina és l'essència d'allò que és? si fluctua, com la podem definir?
+Per contra, si tot el que percebem pels sentits canvia constantment, com definim la permanència?
+La paradoxa del vaixell de Teseu ens il·lustra sobre els problemes que comporta tractar de definir la identitat de l'ésser.
