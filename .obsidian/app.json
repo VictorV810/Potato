@@ -3,5 +3,6 @@
   "userIgnoreFilters": [
     "copilot/",
     "Calendari/"
-  ]
+  ],
+  "promptDelete": false
 }
