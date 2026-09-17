@@ -25,12 +25,14 @@
             "id": "463a5032d747d000",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Excalidraw/EXC-Antic règim vs Liberalisme.md"
+                "file": "Història d'Espanya/0.- Precedents.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "EXC-Antic règim vs Liberalisme"
+              "icon": "lucide-file",
+              "title": "0.- Precedents"
             }
           }
         ],
@@ -259,11 +261,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c6a29f338607b9cb",
+  "active": "463a5032d747d000",
   "lastOpenFiles": [
-    "Història d'Espanya/0.- Precedents.md",
-    "Excalidraw/EXC-Antic règim vs Liberalisme.md",
     "Història d'Espanya/1.- La Restauració (1875-1931).md",
+    "Història d'Espanya/EXC-Antic règim vs Liberalisme.md",
+    "Història d'Espanya/0.- Precedents.md",
     "Història d'Espanya/Restauració (1875-1931).md",
     "Història d'Espanya/Història d'Espanya.md",
     "HOME.md",
