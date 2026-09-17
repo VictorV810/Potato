@@ -13,30 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/Sòcrates i els sofistes.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sòcrates i els sofistes"
-            }
-          },
-          {
-            "id": "5280aac8ba227c9e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Filosofia/Sòcrates i els sofistes.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Sòcrates i els sofistes"
+              "title": "HOME"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -261,12 +246,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5280aac8ba227c9e",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Filosofia/Sòcrates i els sofistes.md",
     "Filosofia/EXC-linea de temps.md",
     "Filosofia/FILOSOFIA 2 BAT.md",
     "Filosofia/Presocràtics.md",
-    "Filosofia/Sòcrates i els sofistes.md",
     "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md",
     "Excalidraw/Drawing 2026-09-14 11.19.52.excalidraw.md",
     "Excalidraw/Drawing 2026-09-10 14.31.31.excalidraw.md",
