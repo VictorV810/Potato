@@ -15,3 +15,15 @@ Majèutica: l'interlocutor diu que no sap res, però jo (Sòcrates) li faig preg
 Ironia: Per els chulos que insinuen que ho saben tot
 
 Sòcrates considera que hi ha veritats universals.
+
+#### Comparativa
+
+Sofistes:
+- Mestes de la retòrica. Cobren.
+- Debat physys-nomos, es decanten per la convenció.
+- Relativisme (protàgores): Cadascú té les seves veritats.
+
+Sòcrates: 
+- Promou el coneixement a través del diàleg amb: la majèutica i l'ironia, cobrar és traficar amb el saber.
+- Debat physys-nomos, creu que hi ha veritats naturals.
+- Dogmatisme: De veritat només hi ha una.

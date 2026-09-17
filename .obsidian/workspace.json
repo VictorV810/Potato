@@ -13,15 +13,40 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HOME.md",
+                "file": "Filosofia/Sòcrates i els sofistes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HOME"
+              "title": "Sòcrates i els sofistes"
+            }
+          },
+          {
+            "id": "67f9ccc325ed313d",
+            "type": "leaf",
+            "state": {
+              "type": "full-calendar-view",
+              "state": {},
+              "icon": "calendar-glyph",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "18e70fbca9951709",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Filosofia/Sòcrates i els sofistes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sòcrates i els sofistes"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -99,7 +124,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "HOME.md",
+                "file": "Filosofia/Sòcrates i els sofistes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -220,8 +245,7 @@
               "title": "Source Control"
             }
           }
-        ],
-        "currentTab": 8
+        ]
       }
     ],
     "direction": "horizontal",
@@ -246,24 +270,24 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "18e70fbca9951709",
   "lastOpenFiles": [
+    "Filosofia/Presocràtics.md",
+    "Filosofia/Sòcrates i els sofistes.md",
+    "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
+    "Filosofia/FILOSOFIA 2 BAT.md",
+    "HOME.md",
     "Història d'Espanya/0.- Precedents.md",
     "Història d'Espanya/1.- La Restauració (1875-1931).md",
     "Història d'Espanya/EXC-Antic règim vs Liberalisme.md",
     "Història d'Espanya/Restauració (1875-1931).md",
     "Història d'Espanya/Història d'Espanya.md",
-    "HOME.md",
-    "Filosofia/Sòcrates i els sofistes.md",
     "Filosofia/EXC-linea de temps.md",
-    "Filosofia/FILOSOFIA 2 BAT.md",
-    "Filosofia/Presocràtics.md",
     "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md",
     "Excalidraw/Drawing 2026-09-14 11.19.52.excalidraw.md",
     "Excalidraw/Drawing 2026-09-10 14.31.31.excalidraw.md",
     "Filosofia/Pàgines de filosofia.md",
     "Filosofia/Filosofia Hel·lenística.md",
-    "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
     "Filosofia/EXC-Esquema dels Presocràtics.md",
     "Bloque 1 - Variedad discursiva.md",
     "Sin título.base",
