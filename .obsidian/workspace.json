@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "0.- Precedents"
             }
+          },
+          {
+            "id": "463a5032d747d000",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/EXC-Antic règim vs Liberalisme.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "EXC-Antic règim vs Liberalisme"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -225,7 +238,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -245,10 +259,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "c6a29f338607b9cb",
   "lastOpenFiles": [
-    "Història d'Espanya/1.- La Restauració (1875-1931).md",
     "Història d'Espanya/0.- Precedents.md",
+    "Excalidraw/EXC-Antic règim vs Liberalisme.md",
+    "Història d'Espanya/1.- La Restauració (1875-1931).md",
     "Història d'Espanya/Restauració (1875-1931).md",
     "Història d'Espanya/Història d'Espanya.md",
     "HOME.md",
@@ -274,7 +289,6 @@
     "Calendari/How to add events.md",
     "Calendari/(Every M,W) Filosofia.md",
     "2026-09-10.md",
-    "Calendari/2026-09-15 Redacció català.md",
     "Calendari",
     "Filosofia",
     "Sense títol.base",
