@@ -16,7 +16,7 @@ Ironia: Per els chulos que insinuen que ho saben tot
 
 Sòcrates considera que hi ha veritats universals.
 
-#### Comparativa
+### Comparativa
 
 Sofistes:
 - Mestes de la retòrica. Cobren.
