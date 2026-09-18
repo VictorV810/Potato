@@ -13,40 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/Sòcrates i els sofistes.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sòcrates i els sofistes"
-            }
-          },
-          {
-            "id": "67f9ccc325ed313d",
-            "type": "leaf",
-            "state": {
-              "type": "full-calendar-view",
-              "state": {},
-              "icon": "calendar-glyph",
-              "title": "Calendar"
-            }
-          },
-          {
-            "id": "18e70fbca9951709",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Filosofia/Sòcrates i els sofistes.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Sòcrates i els sofistes"
+              "title": "HOME"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -270,10 +245,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "18e70fbca9951709",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Filosofia/Presocràtics.md",
     "Filosofia/Sòcrates i els sofistes.md",
+    "Filosofia/Presocràtics.md",
     "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
     "Filosofia/FILOSOFIA 2 BAT.md",
     "HOME.md",
