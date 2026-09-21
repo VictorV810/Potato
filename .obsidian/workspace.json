@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Plató"
             }
+          },
+          {
+            "id": "982b0e0a87ebddff",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Filosofia/Plató.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Plató"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -245,10 +260,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "982b0e0a87ebddff",
   "lastOpenFiles": [
-    "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
+    "Filosofia/EXC-Esquema Plató.md",
+    "Filosofia/EXC-linea de temps.md",
+    "Filosofia/EXC-Esquema dels Presocràtics.md",
     "Filosofia/Plató.md",
+    "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
     "Filosofia/FILOSOFIA 2 BAT.md",
     "HOME.md",
     "Filosofia/Sòcrates i els sofistes.md",
@@ -258,13 +276,11 @@
     "Història d'Espanya/EXC-Antic règim vs Liberalisme.md",
     "Història d'Espanya/Restauració (1875-1931).md",
     "Història d'Espanya/Història d'Espanya.md",
-    "Filosofia/EXC-linea de temps.md",
     "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md",
     "Excalidraw/Drawing 2026-09-14 11.19.52.excalidraw.md",
     "Excalidraw/Drawing 2026-09-10 14.31.31.excalidraw.md",
     "Filosofia/Pàgines de filosofia.md",
     "Filosofia/Filosofia Hel·lenística.md",
-    "Filosofia/EXC-Esquema dels Presocràtics.md",
     "Bloque 1 - Variedad discursiva.md",
     "Sin título.base",
     "Història d'Espanya",
@@ -274,7 +290,6 @@
     "2026-09-11.md",
     "copilot/copilot-conversations/agent__connect_the_Git_plugin_please,_there's_my_URL_httpsgithub.comVictorV810Pot@20260911_204350.md",
     "Calendari/How to add events.md",
-    "Calendari/(Every M,W) Filosofia.md",
     "Calendari",
     "Filosofia",
     "Sense títol.base",

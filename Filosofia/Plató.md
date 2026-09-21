@@ -10,6 +10,14 @@ explica la seva vida, on diu que vol ser polític (és assessor de 2 dictadors) 
 3. Maduresa ("El banquet", "Fedó", "República", "Fedre"...)
 4. Vellesa ("Sofista", "Polític", "Lleis"...)
 
-Explicarem Plató de manera esquemàtica 
+Explicarem Plató de manera esquemàtica dividint el seu pensament en 5 punts:
 
+![[EXC-Esquema Plató|400]]
+
+###### 1. Dualisme Ontològic / Teoria del món
+Plató distingeix entre 2 tipus de realitats (o móns):
+- Món intel·ligible
+Hi trobem les idees (eternes, perfectes i immutables). Les idees són la forma o model de les coses sensibles. ()
+
+- Món sensible
 
