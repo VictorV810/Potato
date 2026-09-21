@@ -487,15 +487,6 @@
       },
       "configuredModelId": "ca5f9ebf-c96d-49b0-8f31-0653a2d606ac",
       "configuredAt": 1788947205468
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
-        "id": "opencode/union-alpha",
-        "displayName": "OpenCode Zen/Union Alpha Free"
-      },
-      "configuredModelId": "cedae5e7-3e62-4a9d-ad74-deaf2be5a322",
-      "configuredAt": 1789642410605
     }
   ],
   "backends": {

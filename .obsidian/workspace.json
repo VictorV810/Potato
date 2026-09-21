@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HOME.md",
+                "file": "Filosofia/Plató.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HOME"
+              "title": "Plató"
             }
           }
         ]
@@ -247,11 +247,12 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
+    "Filosofia/Plató.md",
+    "Filosofia/FILOSOFIA 2 BAT.md",
     "HOME.md",
     "Filosofia/Sòcrates i els sofistes.md",
     "Filosofia/Presocràtics.md",
-    "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
-    "Filosofia/FILOSOFIA 2 BAT.md",
     "Història d'Espanya/0.- Precedents.md",
     "Història d'Espanya/1.- La Restauració (1875-1931).md",
     "Història d'Espanya/EXC-Antic règim vs Liberalisme.md",
@@ -274,7 +275,6 @@
     "copilot/copilot-conversations/agent__connect_the_Git_plugin_please,_there's_my_URL_httpsgithub.comVictorV810Pot@20260911_204350.md",
     "Calendari/How to add events.md",
     "Calendari/(Every M,W) Filosofia.md",
-    "2026-09-10.md",
     "Calendari",
     "Filosofia",
     "Sense títol.base",
