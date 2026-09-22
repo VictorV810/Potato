@@ -10,6 +10,9 @@
 
 - Cal vigilar la relació entre significant i significat entre llengües, que es creen falsos amics o equívocs (*carta*). 
 
-#### 2.1. Relacions entre significant i significat
+### 2.1. Relacions entre significant i significat
 - En funció de la relació de significat, hi ha **sinonímia** i **antonímia**. Aquestes relacions depenen del context.
-- Si
+- Si es parla d'inclusió, llavors tenim **hiperonímia** i **hiponímia**.
+- En les llengües naturals és estranya la **monosèmia** o mots **unívocs**. La majoria de mots són **polisèmics**, que són resultat d'usos metafòrics o metonímics (analogies, extensions o sentits figurats), com *virus* (virus microorganisme, informàtic, el joc)
+- **L'homonímia** és la coincidència de significants amb significats diversos i podem tenir **homofonia** (rock, roc) o **homografia** (deu). Evolució dels mots i entrades diferents als diccionaris.
+- La **paronímia** o **paronomàsia** (Amèlia, Amàlia, Emília) són formes semblants. Poden portar a errors o bé jocs de paraules. 
