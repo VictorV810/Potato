@@ -368,8 +368,6 @@
   "maxRecentConversations": 30,
   "enableSavedMemory": true,
   "quickCommandIncludeNoteContext": true,
-  "autoIncludeTextSelection": false,
-  "autoAddSelectionToContext": false,
   "autoAcceptEdits": false,
   "diffViewMode": "split",
   "userSystemPromptsFolder": "copilot/system-prompts",
@@ -402,8 +400,8 @@
       },
       "dc479fed-970f-46c9-a023-142b8c607da6": {
         "opencode": {
-          "binaryPath": "C:\\Users\\Qingyi Lin\\.obsidian-copilot\\opencode\\1.18.16\\bin\\opencode.exe",
-          "binaryVersion": "1.18.16",
+          "binaryPath": "C:\\Users\\Qingyi Lin\\.obsidian-copilot\\opencode\\1.18.31\\bin\\opencode.exe",
+          "binaryVersion": "1.18.31",
           "binarySource": "managed",
           "probeSessionId": "ses_f6fe9194dffeiC0vwKhi8BaZM3"
         }
@@ -446,15 +444,6 @@
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
-        "id": "opencode/mimo-v2.5-free",
-        "displayName": "OpenCode Zen/MiMo V2.5 Free"
-      },
-      "configuredModelId": "565caae7-c09b-4f47-84dc-e38c0cc87646",
-      "configuredAt": 1788947205455
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
         "id": "opencode/muse-spark-1.2-contributor-free",
         "displayName": "OpenCode Zen/Muse Spark 1.2 Free"
       },
@@ -487,17 +476,245 @@
       },
       "configuredModelId": "ca5f9ebf-c96d-49b0-8f31-0653a2d606ac",
       "configuredAt": 1788947205468
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/mimo-v2.6-flash-free",
+        "displayName": "OpenCode Zen/MiMo-V2.6-Flash Free"
+      },
+      "configuredModelId": "95c2930c-00ef-4344-a223-3c25eb46303f",
+      "configuredAt": 1790078582695
     }
   ],
   "backends": {
     "opencode": {
       "enabledModels": [
         "8e17f2c6-9ac5-4502-b1b5-bb6cbe251951",
-        "0b9c68b0-7f57-4c41-a952-9a6eff489125",
-        "565caae7-c09b-4f47-84dc-e38c0cc87646"
+        "0b9c68b0-7f57-4c41-a952-9a6eff489125"
       ]
     }
   },
+  "copilotPlusCatalog": {
+    "models": [
+      {
+        "id": "copilot-plus-flash",
+        "displayName": "Copilot Plus Flash",
+        "description": "The default model: fastest responses and the most quota.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "kimi-k2.6",
+        "displayName": "Kimi K2.6",
+        "description": "Good for long-running reasoning tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 262144
+        }
+      },
+      {
+        "id": "glm-5.2",
+        "displayName": "GLM-5.2",
+        "description": "A frontier open-weight model.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [
+          "none",
+          "high"
+        ],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "glm-5.3-flash",
+        "displayName": "GLM-5.3-Flash",
+        "description": "Fast, cost-efficient coding and long-horizon agent tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "kimi-k2.7-code",
+        "displayName": "Kimi K2.7 Code",
+        "description": "Optimized for coding tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [
+          "none",
+          "high"
+        ],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 262144
+        }
+      },
+      {
+        "id": "deepseek-v4-pro",
+        "displayName": "DeepSeek V4 Pro",
+        "description": "A top-tier model for the hardest reasoning and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "deepseek-v4-flash-0731",
+        "displayName": "DeepSeek V4 Flash 0731",
+        "description": "The July 2026 DeepSeek V4 Flash snapshot: fast, cheap, and broadly capable.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [
+          "none",
+          "high"
+        ],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "deepseek-v4.1-flash",
+        "displayName": "DeepSeek V4.1 Flash",
+        "description": "Fast multimodal reasoning for coding and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "mimo-v2.5",
+        "displayName": "MiMo V2.5",
+        "description": "Cost-effective and capable for everyday use.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [
+          "none",
+          "high"
+        ],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 262144
+        }
+      },
+      {
+        "id": "minimax-m3",
+        "displayName": "MiniMax M3",
+        "description": "Long-context model for coding and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 524288
+        }
+      }
+    ],
+    "defaultEnabledIds": [
+      "copilot-plus-flash",
+      "glm-5.2",
+      "glm-5.3-flash",
+      "deepseek-v4-pro",
+      "deepseek-v4.1-flash",
+      "minimax-m3"
+    ]
+  },
+  "autoIncludeTextSelection": false,
+  "autoAddSelectionToContext": false,
   "autonomousAgentMaxIterations": 4,
   "temperature": 0.1,
   "generateAIChatTitleOnSave": true,
@@ -509,5 +726,6 @@
   "selfHostUrl": "",
   "selfHostApiKey": "",
   "_keychainVaultId": "4373130c",
-  "settingsVersion": 14
+  "settingsVersion": 14,
+  "miyoConnectionMode": "local"
 }
