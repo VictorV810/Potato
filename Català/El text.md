@@ -5,4 +5,4 @@
 	 - Adequació: Adaptar-se a la situació comunicativa.
 	 - Coherència: Un tema que s'organitza amb una jerarquia.
 	 - Cohesió: L'articulació les estructures lingüístiques.
-	 - Correció: Ortogràfica, gramatical, estilística i tipogràfica
+	 - Correció: Ortogràfica, gramatical, estilística i tipogràfica.
