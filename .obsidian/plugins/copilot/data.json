@@ -485,6 +485,15 @@
       },
       "configuredModelId": "95c2930c-00ef-4344-a223-3c25eb46303f",
       "configuredAt": 1790078582695
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/space-bunny-free",
+        "displayName": "OpenCode Zen/Space Bunny Free"
+      },
+      "configuredModelId": "7237cf53-c5f7-4bcf-98d2-22da88b3be5b",
+      "configuredAt": 1790174565064
     }
   ],
   "backends": {

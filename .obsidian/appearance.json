@@ -7,6 +7,9 @@
   "showRibbon": true,
   "nativeMenus": false,
   "cssTheme": "Blue Topaz",
+  "enabledCssSnippets": [
+    "blue-topaz-custom-bg"
+  ],
   "textFontFamily": "Comic Sans MS,Times New Roman,Papyrus",
   "theme": "obsidian"
 }
