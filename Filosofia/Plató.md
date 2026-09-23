@@ -23,4 +23,13 @@ Hi trobem les idees (eternes, perfectes i immutables). Les idees són la forma o
 > Exemple del quadrat imaginari i quadrat real
 
 - Món sensible
-Hi trobem les coses (efímeres, imperfectes, canviants). Les coses **participen** de les idees, en són una còpia imperfecta.
+Hi trobem les coses (efímeres, imperfectes, canviants). Les coses **participen** de les idees, en són una còpia imperfecta (noció de participació).
+
+Mite del demiürg ->emprat per Plató per explicar l
+
+---
+
+Dialègica: mètode que ens permet ascendir d'un món a l'altre (es representa amb unes escales entre el món intel·ligible i el món sensible, és lent i difícil).
+
+---
+
