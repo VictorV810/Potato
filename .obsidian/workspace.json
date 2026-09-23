@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "b7176e9ee5d56b32",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
         "children": [
           {
-            "id": "2dcd3a1f624f2ae1",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Bloc 1 - Filosofia antiga (Índex)"
+              "title": "Nueva pestaña"
             }
           }
         ]
@@ -221,11 +217,11 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 327
+    "width": 379.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -245,10 +241,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cff59871ea389df5",
+  "active": "c6a29f338607b9cb",
   "lastOpenFiles": [
-    "Filosofia/Aristòtil.md",
+    "HOME.md",
+    "Filosofia/EXC-Esquema dels Presocràtics.md",
+    "excalibrain.md",
     "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
+    "Filosofia/Aristòtil.md",
+    "Català/La comunicació.md",
+    "Català/TEMA 1-La comunicació i el text.md",
+    "Català/EXC-Funcions del llenguatge.md",
+    "Català/El text.md",
+    "copilot/copilot-conversations/agent__instalé_excalibrain_pero_no_sé_como_usarlo@20260923_174239.md",
     "Filosofia/EXC-Esquema Plató.md",
     "Filosofia/EXC-linea de temps.md",
     "Filosofia/FILOSOFIA 2 BAT.md",
@@ -258,23 +262,15 @@
     "Filosofia/Presocràtics.md",
     "Filosofia/Sòcrates i els sofistes.md",
     "Sòcrates i els sofistes.md",
-    "HOME.md",
     "copilot/copilot-conversations/agent__como_recupero_un_archivo_que_acabo_de_borrar@20260923_173010.md",
     "5.- El Franquisme.md",
-    "Català/El text.md",
-    "Català/La comunicació.md",
-    "Català/TEMA 1-La comunicació i el text.md",
     "copilot/copilot-conversations/agent__Please_install_the_blue_topaz_theme_with_the_possibility_to@20260923_120822.md",
     "Blue Topaz background URL.md",
-    "Català/EXC-Funcions del llenguatge.md",
     "Calendari/2026-09-15 Redacció català.md",
     "Bloque 1 - Variedad discursiva.md",
     "copilot/copilot-conversations/attachments/copilot-image-405a3e7f584d34dc0346e841be16a66883bfc91997ed56a11bf2b36a5f9d22cd.png",
     "copilot/copilot-conversations/attachments",
     "Filosofia/EXC- Al·legoria de la línia.md",
-    "Filosofia/EXC-Esquema dels Presocràtics.md",
-    "copilot/copilot-conversations/agent__why_calemdar_isn't_working@20260923_095232.md",
-    "copilot/copilot-conversations/agent__como_subrayo_con_obsidian@20260921_144332.md",
     "copilot/skills/openartifacts-publish/openartifacts-publish.ps1",
     "copilot/skills/openartifacts-publish/openartifacts-publish.cmd",
     "copilot/skills/openartifacts-publish/openartifacts-publish.sh",
