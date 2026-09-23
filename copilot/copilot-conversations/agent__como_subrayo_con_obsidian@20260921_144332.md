@@ -49,7 +49,7 @@ u { text-decoration: underline; }
 
 Pero como `<u>` ya funciona por defecto, normalmente no hace falta.
 
-- **Combinar todo** en tu nota, por ejemplo en [[Plató]]:
+- **Combinar todo** en tu nota, por ejemplo en [[3. Plató]]:
 
 ```
 El món intel·ligible conté les ==idees== (eternes, perfectes i immutables).
