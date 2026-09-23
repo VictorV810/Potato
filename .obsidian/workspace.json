@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Filosofia/Sòcrates i els sofistes.md",
+                "file": "Filosofia/Plató.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "HOME.md",
+                "file": "Filosofia/Plató.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Presocràtics.md",
+                "file": "Filosofia/Plató.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -176,8 +176,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "calendar"
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           },
           {
@@ -186,8 +186,8 @@
             "state": {
               "type": "copilot-chat-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "copilot-chat-view"
+              "icon": "message-square",
+              "title": "Copilot (Quick Chat)"
             }
           },
           {
@@ -221,11 +221,11 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 9
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 653
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -245,11 +245,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf88b10c05a5f59c",
+  "active": "0fdddf4b61285521",
   "lastOpenFiles": [
+    "Filosofia/Plató.md",
     "HOME.md",
     "Bloque 1 - Variedad discursiva.md",
-    "Filosofia/Plató.md",
     "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
     "Filosofia/EXC-Esquema Plató.md",
     "Filosofia/EXC-linea de temps.md",

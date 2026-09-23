@@ -16,6 +16,7 @@ Explicarem Plató de manera esquemàtica dividint el seu pensament en 5 punts:
 
 ###### 1. Dualisme Ontològic / Teoria del món
 Plató distingeix entre 2 tipus de realitats (o móns):
+
 - Món intel·ligible
 Hi trobem les idees (eternes, perfectes i immutables). Les idees són la forma o model de les coses sensibles. 
 
@@ -25,11 +26,19 @@ Hi trobem les idees (eternes, perfectes i immutables). Les idees són la forma o
 - Món sensible
 Hi trobem les coses (efímeres, imperfectes, canviants). Les coses **participen** de les idees, en són una còpia imperfecta (noció de participació).
 
-Mite del demiürg ->emprat per Plató per explicar l
-
 ---
 
 Dialègica: mètode que ens permet ascendir d'un món a l'altre (es representa amb unes escales entre el món intel·ligible i el món sensible, és lent i difícil).
 
+*Mite del demiürg ->emprat per Plató per explicar l'origen del món sensible. Un artesà suprem crea el món sensible a partir de la visió del món intel·ligible. 
+
 ---
 
+###### 2. Dualisme Epistemològic
+Plató distingeix entre 2 graus de coneixement:
+
+- Episteme (saber)
+Coneixement de les idees (grau +alt).
+
+- Doxa (opinió)
+Coneicement de les coses (grau +baix).

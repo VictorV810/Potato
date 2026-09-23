@@ -6,6 +6,7 @@
   "showViewHeader": true,
   "showRibbon": true,
   "nativeMenus": false,
-  "cssTheme": "GitHub Theme",
-  "textFontFamily": "Comic Sans MS,Times New Roman,Papyrus"
+  "cssTheme": "Blue Topaz",
+  "textFontFamily": "Comic Sans MS,Times New Roman,Papyrus",
+  "theme": "obsidian"
 }
