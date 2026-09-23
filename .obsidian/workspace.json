@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4509724f8bf84da7",
+        "id": "b7176e9ee5d56b32",
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "2dcd3a1f624f2ae1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Català/La comunicació.md",
+                "file": "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "La comunicació"
+              "title": "Bloc 1 - Filosofia antiga (Índex)"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Filosofia/Plató.md",
+                "file": "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Filosofia/Plató.md",
+                "file": "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -156,28 +156,28 @@
             }
           },
           {
+            "id": "bf88b10c05a5f59c",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-agent-chat-view",
+              "state": {},
+              "icon": "copilot-agent",
+              "title": "Copilot Agent"
+            }
+          },
+          {
             "id": "d39350ed49bfbc4b",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Filosofia/Plató.md",
+                "file": "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
               "title": "Esquema"
-            }
-          },
-          {
-            "id": "cff59871ea389df5",
-            "type": "leaf",
-            "state": {
-              "type": "calendar",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
             }
           },
           {
@@ -191,13 +191,13 @@
             }
           },
           {
-            "id": "bf88b10c05a5f59c",
+            "id": "cff59871ea389df5",
             "type": "leaf",
             "state": {
-              "type": "copilot-agent-chat-view",
+              "type": "calendar",
               "state": {},
-              "icon": "copilot-agent",
-              "title": "Copilot Agent"
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           },
           {
@@ -225,14 +225,14 @@
       }
     ],
     "direction": "horizontal",
-    "width": 386.5
+    "width": 327
   },
   "left-ribbon": {
     "hiddenItems": {
-      "homepage:Open homepage": false,
-      "obsidian-full-calendar:Open Full Calendar": false,
-      "switcher:Abrir selector rápido": false,
       "graph:Abrir vista gráfica": false,
+      "obsidian-full-calendar:Open Full Calendar": false,
+      "homepage:Open homepage": false,
+      "switcher:Abrir selector rápido": false,
       "canvas:Crear nuevo lienzo": false,
       "daily-notes:Abrir la nota de hoy": false,
       "templates:Insertar plantilla": false,
@@ -245,12 +245,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf88b10c05a5f59c",
+  "active": "cff59871ea389df5",
   "lastOpenFiles": [
-    "Català/TEMA 1-La comunicació i el text.md",
-    "Català/El text.md",
+    "Filosofia/Aristòtil.md",
+    "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
+    "Filosofia/EXC-Esquema Plató.md",
+    "Filosofia/EXC-linea de temps.md",
+    "Filosofia/FILOSOFIA 2 BAT.md",
+    "Filosofia/Filosofia Hel·lenística.md",
+    "Filosofia/Pàgines de filosofia.md",
+    "Filosofia/Plató.md",
+    "Filosofia/Presocràtics.md",
+    "Filosofia/Sòcrates i els sofistes.md",
+    "Sòcrates i els sofistes.md",
     "HOME.md",
+    "copilot/copilot-conversations/agent__como_recupero_un_archivo_que_acabo_de_borrar@20260923_173010.md",
+    "5.- El Franquisme.md",
+    "Català/El text.md",
     "Català/La comunicació.md",
+    "Català/TEMA 1-La comunicació i el text.md",
     "copilot/copilot-conversations/agent__Please_install_the_blue_topaz_theme_with_the_possibility_to@20260923_120822.md",
     "Blue Topaz background URL.md",
     "Català/EXC-Funcions del llenguatge.md",
@@ -258,29 +271,16 @@
     "Bloque 1 - Variedad discursiva.md",
     "copilot/copilot-conversations/attachments/copilot-image-405a3e7f584d34dc0346e841be16a66883bfc91997ed56a11bf2b36a5f9d22cd.png",
     "copilot/copilot-conversations/attachments",
-    "Filosofia/Presocràtics.md",
-    "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
-    "Filosofia/Plató.md",
     "Filosofia/EXC- Al·legoria de la línia.md",
-    "Filosofia/Sòcrates i els sofistes.md",
-    "Filosofia/EXC-Esquema Plató.md",
-    "Filosofia/EXC-linea de temps.md",
     "Filosofia/EXC-Esquema dels Presocràtics.md",
     "copilot/copilot-conversations/agent__why_calemdar_isn't_working@20260923_095232.md",
     "copilot/copilot-conversations/agent__como_subrayo_con_obsidian@20260921_144332.md",
-    "copilot/skills/openartifacts-publish/SKILL.md",
     "copilot/skills/openartifacts-publish/openartifacts-publish.ps1",
     "copilot/skills/openartifacts-publish/openartifacts-publish.cmd",
     "copilot/skills/openartifacts-publish/openartifacts-publish.sh",
-    "copilot/skills/openartifacts-publish/themes/research-memo.md",
     "copilot/skills/openartifacts-publish/themes",
     "copilot/skills/openartifacts-publish",
     "Català",
-    "Filosofia/FILOSOFIA 2 BAT.md",
-    "Història d'Espanya/0.- Precedents.md",
-    "Història d'Espanya/1.- La Restauració (1875-1931).md",
-    "Història d'Espanya/EXC-Antic règim vs Liberalisme.md",
-    "Història d'Espanya/Restauració (1875-1931).md",
     "Sin título.base",
     "Història d'Espanya",
     "Calendari"

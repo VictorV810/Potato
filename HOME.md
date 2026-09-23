@@ -67,13 +67,6 @@ render()
     });
 ```
 
-## Study areas
-
-- [[Filosofia/FILOSOFIA 2 BAT|Filosofia 2n Batxillerat]]
-- [[Filosofia/Bloc 1 - Filosofia antiga (Índex)|Bloc 1 — Filosofia antiga]]
-- [[Filosofia/Presocràtics|Presocràtics]]
-- [[Filosofia/Filosofia Hel·lenística|Filosofia hel·lenística]]
-- [[Filosofia/Pàgines de filosofia|Pàgines de filosofia]]
 
 ## 📅 Horario escolar
 
