@@ -225,8 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 351.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -249,6 +248,7 @@
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "HOME.md",
+    "copilot/copilot-conversations/agent__why_calemdar_isn't_working@20260923_095232.md",
     "Català/El text.md",
     "Català/EXC-Funcions del llenguatge.md",
     "Català/La comunicació.md",
@@ -279,7 +279,6 @@
     "Excalidraw/Drawing 2026-09-14 11.19.52.excalidraw.md",
     "Excalidraw/Drawing 2026-09-10 14.31.31.excalidraw.md",
     "Filosofia/Pàgines de filosofia.md",
-    "Filosofia/Filosofia Hel·lenística.md",
     "Sin título.base",
     "Història d'Espanya",
     "Calendari",
