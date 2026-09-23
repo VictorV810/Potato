@@ -4,7 +4,7 @@ mode: agent
 backendId: opencode
 sessionId: "ses_f3c020742ffe572dtmt09aM8Oy"
 agentLabel: "Cómo subrayar en Obsidian"
-lastAccessedAt: 1790079919348
+lastAccessedAt: 1790176588113
 usage: '{"usedTokens":17052,"contextWindow":200000,"updatedAt":1790080145289}'
 tags:
   - copilot-conversation
@@ -61,9 +61,7 @@ Un truco: puedes seleccionar el texto y usar las opciones del menú de edición 
 **user**: hay plugins? no solo quiero subrayar, sino poner negritas facilmente (al poner "*" me sale automaticamente para poner en cursiva, pero no en negrita que es "**a**"
 [Timestamp: 2026/09/22 14:28:05]
 
-**ai**: 
-
-Sí, hay plugins para esto, pero primero una aclaración: **no necesitas plugins para las funciones básicas** — lo que pasa es que estás usando la forma "incómoda".
+**ai**: Sí, hay plugins para esto, pero primero una aclaración: **no necesitas plugins para las funciones básicas** — lo que pasa es que estás usando la forma "incómoda".
 
 ## Sin plugins (núcleo de Obsidian)
 

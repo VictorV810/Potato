@@ -225,7 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 332
+    "width": 386.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -245,14 +245,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "bf88b10c05a5f59c",
   "lastOpenFiles": [
+    "Català/TEMA 1-La comunicació i el text.md",
     "Català/El text.md",
     "HOME.md",
+    "Català/La comunicació.md",
     "copilot/copilot-conversations/agent__Please_install_the_blue_topaz_theme_with_the_possibility_to@20260923_120822.md",
     "Blue Topaz background URL.md",
-    "Català/La comunicació.md",
-    "Català/TEMA 1-La comunicació i el text.md",
     "Català/EXC-Funcions del llenguatge.md",
     "Calendari/2026-09-15 Redacció català.md",
     "Bloque 1 - Variedad discursiva.md",
