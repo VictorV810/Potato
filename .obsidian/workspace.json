@@ -221,11 +221,11 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 653
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -245,21 +245,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0fdddf4b61285521",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Català/La comunicació.md",
+    "Català/TEMA 1-La comunicació i el text.md",
+    "Català/El text.md",
     "Filosofia/Plató.md",
+    "copilot/copilot-conversations/agent__Please_install_the_blue_topaz_theme_with_the_possibility_to@20260923_120822.md",
+    "Filosofia/Sòcrates i els sofistes.md",
     "HOME.md",
     "Bloque 1 - Variedad discursiva.md",
     "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
     "Filosofia/EXC-Esquema Plató.md",
     "Filosofia/EXC-linea de temps.md",
     "Filosofia/EXC-Esquema dels Presocràtics.md",
-    "Filosofia/Sòcrates i els sofistes.md",
     "copilot/copilot-conversations/agent__why_calemdar_isn't_working@20260923_095232.md",
-    "Català/El text.md",
     "Català/EXC-Funcions del llenguatge.md",
-    "Català/La comunicació.md",
-    "Català/TEMA 1-La comunicació i el text.md",
     "copilot/copilot-conversations/agent__como_subrayo_con_obsidian@20260921_144332.md",
     "copilot/skills/openartifacts-publish/SKILL.md",
     "copilot/skills/openartifacts-publish/openartifacts-publish.ps1",
@@ -278,7 +279,6 @@
     "Història d'Espanya/Història d'Espanya.md",
     "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md",
     "Excalidraw/Drawing 2026-09-14 11.19.52.excalidraw.md",
-    "Excalidraw/Drawing 2026-09-10 14.31.31.excalidraw.md",
     "Sin título.base",
     "Història d'Espanya",
     "Calendari",

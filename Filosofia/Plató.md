@@ -42,3 +42,8 @@ Coneixement de les idees (grau +alt).
 
 - Doxa (opinió)
 Coneicement de les coses (grau +baix).
+
+---
+*Mite de la caverna: Plató narra el procés d'ascensió d'un presoner que està lligat a les cadenes que representen el món sensible. Quan s'allibera ha de pujar el pendent que separa del món exterior. Aquesta ascensió és la metàfora del procés de conèixer. Quan surt del món exterior s'encega. Cal que aprengui **geometria** (contempli les idees reflectides a l'aigua) per ser capaç de conèixer les idees pures. L'últim pas és la contemplació de la idea de bé (idea mare, sense la qual les altres no existeixen.)
+
+*Al·legoria de la línia:
