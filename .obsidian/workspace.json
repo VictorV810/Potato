@@ -225,7 +225,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -248,12 +249,13 @@
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "Filosofia/Plató.md",
+    "Filosofia/EXC- Al·legoria de la línia.md",
+    "HOME.md",
+    "Filosofia/Sòcrates i els sofistes.md",
     "Català/La comunicació.md",
     "Català/TEMA 1-La comunicació i el text.md",
     "Català/El text.md",
     "copilot/copilot-conversations/agent__Please_install_the_blue_topaz_theme_with_the_possibility_to@20260923_120822.md",
-    "Filosofia/Sòcrates i els sofistes.md",
-    "HOME.md",
     "Bloque 1 - Variedad discursiva.md",
     "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
     "Filosofia/EXC-Esquema Plató.md",
@@ -278,7 +280,6 @@
     "Història d'Espanya/Restauració (1875-1931).md",
     "Història d'Espanya/Història d'Espanya.md",
     "Excalidraw/Drawing 2026-09-14 11.22.59.excalidraw.md",
-    "Excalidraw/Drawing 2026-09-14 11.19.52.excalidraw.md",
     "Sin título.base",
     "Història d'Espanya",
     "Calendari",
