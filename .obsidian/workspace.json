@@ -20,33 +20,8 @@
               "icon": "lucide-file",
               "title": "HOME"
             }
-          },
-          {
-            "id": "d6cf8ef8f5202f64",
-            "type": "leaf",
-            "state": {
-              "type": "full-calendar-view",
-              "state": {},
-              "icon": "calendar-glyph",
-              "title": "Calendar"
-            }
-          },
-          {
-            "id": "b5dc1322b5f3f272",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "copilot/copilot-conversations/agent__porque_se_me_quita_la_fuente_de_comic_sans_cuando@20260924_115704.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "agent__porque_se_me_quita_la_fuente_de_comic_sans_cuando@20260924_115704"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -271,36 +246,36 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b5dc1322b5f3f272",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "copilot/copilot-conversations/agent__why_calemdar_isn't_working@20260923_095232.md",
-    "copilot/copilot-conversations/agent__why_sometimes_the_calendar_don't_show_the_events_that_i@20260912_171715.md",
-    "copilot/copilot-conversations/basics_of_obsidian@20260909_114449.md",
-    "copilot/copilot-conversations/agent__are_the_tasks_connected_with_the_calendar@20260912_170923.md",
     "HOME.md",
-    "Calendari/2026-09-15 Redacció català.md",
-    "Calendari/2026-09-25 caste p47- ex 4,5 p48 ex 7,10 p49 ex 12.md",
-    "Calendari/2026-09-25 quimica p99 ex 38,39.md",
-    "Filosofia/3. Plató.md",
-    "Filosofia/EXC-Filo/EXC- Al·legoria de la línia.md",
-    "Català/Les propietats del text.md",
-    "Català/TEMA 1-La comunicació i el text.md",
-    "Català/El text.md",
-    "Català/La comunicació.md",
-    "Català/EXC-Funcions del llenguatge.md",
-    "copilot/copilot-conversations/agent__porque_se_me_quita_la_fuente_de_comic_sans_cuando@20260924_115704.md",
-    "Calendari/2026-09-29 catala 5-10.md",
-    "Calendari/2026-09-28 física ex 19 p62.md",
-    "Calendari/2026-09-28 Mates fins 32.md",
-    "Filosofia/Pàgines de filosofia.md",
-    "Filosofia/-Bloc 1 - Filosofia antiga (Índex).md",
-    "Filosofia/5. Filosofia Hel·lenística.md",
-    "Filosofia/4. Aristòtil.md",
-    "Filosofia/2. Sòcrates i els sofistes.md",
-    "Filosofia/1. Presocràtics.md",
-    "Filosofia/FILOSOFIA 2 BAT.md",
-    "Filosofia/EXC-Filo",
+    "copilot/skills/copilot-fetch-x/SKILL.md",
+    "copilot/copilot-custom-prompts/Translate to Chinese.md",
+    "copilot/copilot-custom-prompts/Summarize.md",
+    "copilot/copilot-custom-prompts/Simplify.md",
+    "copilot/copilot-custom-prompts/Rewrite as tweet thread.md",
+    "copilot/copilot-custom-prompts/Rewrite as tweet.md",
+    "copilot/copilot-custom-prompts/Remove URLs.md",
+    "copilot/copilot-custom-prompts/Make shorter.md",
+    "copilot/copilot-custom-prompts/Make longer.md",
+    "copilot/copilot-custom-prompts/Generate table of contents.md",
+    "copilot/copilot-custom-prompts/Generate glossary.md",
+    "copilot/copilot-custom-prompts/Fix grammar and spelling.md",
+    "copilot/copilot-custom-prompts/Explain like I am 5.md",
+    "copilot/copilot-custom-prompts/Emojify.md",
+    "copilot/copilot-custom-prompts/Clip Web Page.md",
+    "copilot/copilot-custom-prompts/Clip YouTube Transcript.md",
     "copilot/copilot-conversations/attachments/copilot-image-405a3e7f584d34dc0346e841be16a66883bfc91997ed56a11bf2b36a5f9d22cd.png",
+    "copilot/copilot-conversations/agent__are_the_tasks_connected_with_the_calendar@20260912_170923.md",
+    "copilot/copilot-conversations/agent__basics_of_obsidian@20260909_114739.md",
+    "copilot/copilot-conversations/agent__como_recupero_un_archivo_que_acabo_de_borrar@20260923_173010.md",
+    "copilot/copilot-conversations/agent__como_subrayo_con_obsidian@20260921_144332.md",
+    "copilot/copilot-conversations/agent__connect_the_Git_plugin_please,_there's_my_URL_httpsgithub.comVictorV810Pot@20260911_204350.md",
+    "copilot/copilot-conversations/agent__hazme_una_tabla_para_hacer_mi_horario_escolar_9x6_(la@20260914_103837.md",
+    "copilot/copilot-conversations/agent__instalé_excalibrain_pero_no_sé_como_usarlo@20260923_174239.md",
+    "copilot/copilot-conversations/agent__make_me_a_homepage_including_the_calendar_and_task_plugin@20260910_222529.md",
+    "copilot/copilot-conversations/agent__Please_install_the_blue_topaz_theme_with_the_possibility_to@20260923_120822.md",
+    "Filosofia/EXC-Filo",
     "copilot/copilot-conversations/attachments",
     "copilot/skills/openartifacts-publish/openartifacts-publish.ps1",
     "copilot/skills/openartifacts-publish/openartifacts-publish.cmd",
