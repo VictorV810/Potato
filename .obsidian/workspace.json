@@ -25,12 +25,14 @@
             "id": "78e952d9fd93ee74",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Filosofia/EXC-Filo/EXC- Al·legoria de la línia.md"
+                "file": "Filosofia/3. Plató.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "EXC- Al·legoria de la línia"
+              "icon": "lucide-file",
+              "title": "3. Plató"
             }
           }
         ],
@@ -261,8 +263,8 @@
   },
   "active": "78e952d9fd93ee74",
   "lastOpenFiles": [
-    "Filosofia/3. Plató.md",
     "Filosofia/EXC-Filo/EXC- Al·legoria de la línia.md",
+    "Filosofia/3. Plató.md",
     "HOME.md",
     "Català/Les propietats del text.md",
     "Català/TEMA 1-La comunicació i el text.md",
