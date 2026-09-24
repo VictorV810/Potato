@@ -3,7 +3,6 @@ title: Home
 tags:
   - homepage
 ---
-
 ## Calendar
 
 The **Full Calendar** plugin keeps your schedule in the vault: every event is a note in the [[Calendari/How to add events|Calendari]] folder.
