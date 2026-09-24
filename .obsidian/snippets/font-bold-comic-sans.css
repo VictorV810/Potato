@@ -1,0 +1,9 @@
+/*
+  Fix: el tema Blue Topaz sobreescribe la fuente de la negrita con su propia
+  lista (Bookerly, Inter, Segoe UI) usando !important.
+  Esto redeclara --font-family-strong para que la negrita use la misma fuente
+  configurada en Ajustes -> Apariencia -> Fuente de texto (Comic Sans MS).
+*/
+body {
+  --font-family-strong: var(--font-text);
+}

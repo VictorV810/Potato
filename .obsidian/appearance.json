@@ -8,7 +8,8 @@
   "nativeMenus": false,
   "cssTheme": "Blue Topaz",
   "enabledCssSnippets": [
-    "blue-topaz-custom-bg"
+    "blue-topaz-custom-bg",
+    "font-bold-comic-sans"
   ],
   "textFontFamily": "Comic Sans MS,Times New Roman,Papyrus",
   "theme": "obsidian"
