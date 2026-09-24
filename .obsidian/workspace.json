@@ -80,10 +80,26 @@
             }
           }
         ]
+      },
+      {
+        "id": "28f01c907f7c584f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d39a15387e5c24ab",
+            "type": "leaf",
+            "state": {
+              "type": "pet-view",
+              "state": {},
+              "icon": "cat",
+              "title": "Ralsei Vault ^^ Pets"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 310
   },
   "right": {
     "id": "a627640f4d160034",
@@ -243,7 +259,8 @@
       "templater-obsidian:Templater": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-excalidraw-plugin:Nuevo Bosquejo": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "pixel-pets:Toggle pet view": false
     }
   },
   "active": "e7a7b303c61786dc",

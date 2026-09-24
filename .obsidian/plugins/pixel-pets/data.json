@@ -1,0 +1,10 @@
+{
+  "selectedBackground": "none",
+  "pets": [],
+  "nextPetIdCounters": {
+    "pets/ghost": 1
+  },
+  "overlayMode": false,
+  "soundEnabled": false,
+  "indexedFiles": {}
+}
