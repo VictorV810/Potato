@@ -444,15 +444,6 @@
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
-        "id": "opencode/muse-spark-1.2-contributor-free",
-        "displayName": "OpenCode Zen/Muse Spark 1.2 Free"
-      },
-      "configuredModelId": "c29f78f7-39ef-4d85-b28a-3064dbc21b1b",
-      "configuredAt": 1788947205464
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
         "id": "opencode/muse-spark-1.3-contributor-free",
         "displayName": "OpenCode Zen/Muse Spark 1.3 Free"
       },
