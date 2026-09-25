@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/2. Sòcrates i els sofistes.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2. Sòcrates i els sofistes"
+              "title": "HOME"
             }
           }
         ]
@@ -265,6 +265,7 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Filosofia/2. Sòcrates i els sofistes.md",
     "HOME.md",
     "copilot/skills/copilot-fetch-x/SKILL.md",
     "copilot/copilot-custom-prompts/Translate to Chinese.md",
@@ -291,7 +292,6 @@
     "copilot/copilot-conversations/agent__hazme_una_tabla_para_hacer_mi_horario_escolar_9x6_(la@20260914_103837.md",
     "copilot/copilot-conversations/agent__instalé_excalibrain_pero_no_sé_como_usarlo@20260923_174239.md",
     "copilot/copilot-conversations/agent__make_me_a_homepage_including_the_calendar_and_task_plugin@20260910_222529.md",
-    "copilot/copilot-conversations/agent__Please_install_the_blue_topaz_theme_with_the_possibility_to@20260923_120822.md",
     "Filosofia/EXC-Filo",
     "copilot/copilot-conversations/attachments",
     "copilot/skills/openartifacts-publish/openartifacts-publish.ps1",
