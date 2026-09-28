@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Català/El text.md",
+                "file": "Català/Les propietats del text.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "El text"
+              "title": "Les propietats del text"
             }
           }
         ]
@@ -248,10 +248,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Català/La comunicació.md",
-    "Català/Les propietats del text.md",
-    "Català/EXC-Funcions del llenguatge.md",
     "Català/El text.md",
+    "Català/Les propietats del text.md",
+    "Català/La comunicació.md",
+    "Català/EXC-Funcions del llenguatge.md",
     "Català/TEMA 1-La comunicació i el text.md",
     "HOME.md",
     "Filosofia/3. Plató.md",
