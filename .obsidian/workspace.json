@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "3. Plató"
             }
+          },
+          {
+            "id": "97bcbc57632f6ef4",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-09-28 14.24.41.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-09-28 14.24.41.excalidraw"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -247,10 +260,11 @@
       "pixel-pets:Toggle pet view": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "97bcbc57632f6ef4",
   "lastOpenFiles": [
-    "Filosofia/EXC-Filo/EXC-Esquema Plató.md",
     "Filosofia/3. Plató.md",
+    "Excalidraw/Drawing 2026-09-28 14.24.41.excalidraw.md",
+    "Filosofia/EXC-Filo/EXC-Esquema Plató.md",
     "Filosofia/4. Aristòtil.md",
     "Filosofia/-Bloc 1 - Filosofia antiga (Índex).md",
     "HOME.md",
@@ -275,7 +289,6 @@
     "copilot/copilot-conversations/agent__are_the_tasks_connected_with_the_calendar@20260912_170923.md",
     "copilot/copilot-conversations/agent__basics_of_obsidian@20260909_114739.md",
     "copilot/copilot-conversations/agent__como_recupero_un_archivo_que_acabo_de_borrar@20260923_173010.md",
-    "copilot/copilot-conversations/agent__como_subrayo_con_obsidian@20260921_144332.md",
     "Filosofia/EXC-Filo",
     "copilot/copilot-conversations/attachments",
     "copilot/skills/openartifacts-publish/openartifacts-publish.ps1",
