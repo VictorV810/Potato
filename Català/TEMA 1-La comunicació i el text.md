@@ -1,5 +1,5 @@
-[[La comunicació]]
+## [[La comunicació]]
 
-[[El text]]
+## [[El text]]
 
-[[Les propietats del text]]
+## [[Les propietats del text]]
