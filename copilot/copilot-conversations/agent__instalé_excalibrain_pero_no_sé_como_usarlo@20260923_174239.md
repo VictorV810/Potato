@@ -39,7 +39,7 @@ No tienes que hacer nada especial para empezar; **infiere las relaciones de tus 
 | **Amigo (friend)** | Si dos notas se enlazan mutuamente |
 | **Hermano (sibling)** | Notas que comparten el mismo padre (se deduce solo) |
 
-Ejemplo con tu nota [[El text]]: si en `El text` escribes `[[Coherència]]`, en el mapa `Coherència` aparecerá como hija. Si en cambio otra nota enlaza a `El text`, esa nota aparecerá arriba como padre.
+Ejemplo con tu nota [[2.- El text]]: si en `El text` escribes `[[Coherència]]`, en el mapa `Coherència` aparecerá como hija. Si en cambio otra nota enlaza a `El text`, esa nota aparecerá arriba como padre.
 
 ## Usar la interfaz
 
@@ -76,7 +76,7 @@ Si no quieres que se vean en modo lectura, envuélvelos en comentarios:
 
 ## Empezar hoy mismo
 
-1. Abre [[El text]] en una pestaña.
+1. Abre [[2.- El text]] en una pestaña.
 2. `Ctrl+P` → "ExcaliBrain (Popout Window)".
 3. Verás tu nota casi sola (poco enlazada todavía). Entra a cualquier nota y empieza a enlazar con `[[...]]` — el mapa irá creciendo solo.
 
