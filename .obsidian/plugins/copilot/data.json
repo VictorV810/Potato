@@ -331,7 +331,7 @@
   "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
   "inlineEditCommands": [],
   "projectList": [],
-  "lastDismissedVersion": "4.0.9",
+  "lastDismissedVersion": "4.0.12",
   "lastShownStartupVersion": "4.0.12",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
@@ -400,10 +400,10 @@
       },
       "dc479fed-970f-46c9-a023-142b8c607da6": {
         "opencode": {
-          "binaryPath": "C:\\Users\\Qingyi Lin\\.obsidian-copilot\\opencode\\1.18.31\\bin\\opencode.exe",
-          "binaryVersion": "1.18.31",
+          "binaryPath": "C:\\Users\\Qingyi Lin\\.obsidian-copilot\\opencode\\2.0.3\\bin\\opencode.exe",
+          "binaryVersion": "2.0.3",
           "binarySource": "managed",
-          "probeSessionId": "ses_f6fe9194dffeiC0vwKhi8BaZM3"
+          "probeSessionId": "ses_f13753af3ffeVEDtM1zSogOUbH"
         }
       }
     }
@@ -427,7 +427,7 @@
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
         "id": "opencode/big-pickle",
-        "displayName": "OpenCode Zen/Big Pickle"
+        "displayName": "opencode/Big Pickle"
       },
       "configuredModelId": "8e17f2c6-9ac5-4502-b1b5-bb6cbe251951",
       "configuredAt": 1788947205431
@@ -436,7 +436,7 @@
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
         "id": "opencode/ling-3.0-flash-fin-free",
-        "displayName": "OpenCode Zen/Ling 3.0 Flash Fin Free"
+        "displayName": "opencode/Ling 3.0 Flash Fin Free"
       },
       "configuredModelId": "0b9c68b0-7f57-4c41-a952-9a6eff489125",
       "configuredAt": 1788947205440
@@ -445,7 +445,7 @@
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
         "id": "opencode/muse-spark-1.3-contributor-free",
-        "displayName": "OpenCode Zen/Muse Spark 1.3 Free"
+        "displayName": "opencode/Muse Spark 1.3 Free"
       },
       "configuredModelId": "190a6718-d242-4654-8c8f-46d2d00f99ca",
       "configuredAt": 1788947205465
@@ -454,7 +454,7 @@
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
         "id": "opencode/nemotron-3-ultra-free",
-        "displayName": "OpenCode Zen/Nemotron 3 Ultra Free"
+        "displayName": "opencode/Nemotron 3 Ultra Free"
       },
       "configuredModelId": "9c609e78-eedb-4705-8ad0-95f8e6222eb5",
       "configuredAt": 1788947205466
@@ -463,7 +463,7 @@
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
         "id": "opencode/nemotron-3.5-lightning-free",
-        "displayName": "OpenCode Zen/Nemotron 3.5 Lightning Free"
+        "displayName": "opencode/Nemotron 3.5 Lightning Free"
       },
       "configuredModelId": "ca5f9ebf-c96d-49b0-8f31-0653a2d606ac",
       "configuredAt": 1788947205468
@@ -472,7 +472,7 @@
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
         "id": "opencode/mimo-v2.6-flash-free",
-        "displayName": "OpenCode Zen/MiMo-V2.6-Flash Free"
+        "displayName": "opencode/MiMo-V2.6-Flash Free"
       },
       "configuredModelId": "95c2930c-00ef-4344-a223-3c25eb46303f",
       "configuredAt": 1790078582695
@@ -481,7 +481,7 @@
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
         "id": "opencode/space-bunny-free",
-        "displayName": "OpenCode Zen/Space Bunny Free"
+        "displayName": "opencode/Space Bunny Free"
       },
       "configuredModelId": "7237cf53-c5f7-4bcf-98d2-22da88b3be5b",
       "configuredAt": 1790174565064
@@ -490,7 +490,7 @@
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
         "id": "opencode/longcat-2.5-preview-free",
-        "displayName": "OpenCode Zen/LongCat 2.5 Preview Free"
+        "displayName": "opencode/LongCat 2.5 Preview Free"
       },
       "configuredModelId": "d173aa23-c19c-432d-841c-5ddf84e3ddda",
       "configuredAt": 1790596505293
