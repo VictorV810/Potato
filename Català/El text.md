@@ -12,5 +12,5 @@
 	 - **Canal de transmissió**: oral o escrit.
 	 - **Finalitat comunicativa**: Informatiu, persuasiu o estètic. 
 	 - **Tipologia textual**: descriptiu, narratiu, explicatiu, argumentatiu, predictiu (previsió del temps), instructiu, conversacional, i retòric.
-	 - **Situació comunicativa o àmbit d'ús**: formal (cultural, acadèmic, periodístic, administratiu) i informal (familiar i social).
+	 - **Situació comunicativa o àmbit d'ús**: formal (cultural, acadèmic, periodístic, divulgatiu, administratiu...) i informal (familiar i social).
 	 - **Nombre d'emissors**: Un sol emissor o múltiples.

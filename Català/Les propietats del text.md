@@ -9,7 +9,7 @@
 - En la coherència és important organitzar bé la informació, amb:
 	- **Introducció** (a partir d'una anècdota, una cita, una síntesi...).
 	- **Cos** o **desenvolupament** (resposta, causa-efecte, comparació, arguments...).
-	- **Concusió** (síntesi, cita, anècodota, interrogant...).
+	- **Concusió** (síntesi, cita, anècdota, interrogant...).
 
 > Enric recomana 1-2-1 paràgrafs i posar punt-i-seguits dins dels paràgrafs
 
@@ -32,3 +32,10 @@
 	- Erros fonètics (només a l'oral): Diu que vol *cassar amb la · luïssa?*
 	- Errors lèxics: Barbarismes com *bassura, contàiner...* O vulgarismes com *correguent, dongui* ...
 - Els correctors informàtics, el Language Tool, els diccionaris en línia i el TermCat ajuden molt a evitar errors. Amb tot, sempre cal el toc humà.
+
+## 5. L'estil i la presentació
+- **L'estil:** és personal, però ha de mostrar varietat de recursos i domini del llenguatge.
+- **Presentació:**
+	- Escrita a mà: bona lletra, bona tinta, traç uniforme, marges, sense ús del corrector...
+	- Escrita amb tractament informàtic: seguint les convencions, tipus de lletra, espais, marges...
+	- Oral: bona presència, bona dicció...
