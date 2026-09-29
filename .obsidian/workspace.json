@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Filosofia/Bloc 1 - Filosofia antiga (Índex).md",
+                "file": "HOME.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -225,8 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 531
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -249,6 +248,7 @@
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "HOME.md",
+    "copilot/copilot-conversations/agent__cambié_el_icono_de_la_aplicacion_de_obsidian_desde_la@20260928_200500.md",
     "Català/Les propietats del text.md",
     "Català/El text.md",
     "Català/La comunicació.md",
@@ -273,7 +273,6 @@
     "copilot/copilot-custom-prompts/Rewrite as tweet.md",
     "copilot/copilot-custom-prompts/Remove URLs.md",
     "copilot/copilot-custom-prompts/Make shorter.md",
-    "copilot/copilot-custom-prompts/Make longer.md",
     "copilot/copilot-conversations/attachments/copilot-image-405a3e7f584d34dc0346e841be16a66883bfc91997ed56a11bf2b36a5f9d22cd.png",
     "Filosofia/EXC-Filo",
     "copilot/copilot-conversations/attachments",
