@@ -5,7 +5,7 @@ backendId: opencode
 sessionId: "ses_f16cfd9abffe4QPwiAbJfORlxs"
 agentLabel: "Icono personalizado de Obsidian en barra de tareas"
 lastAccessedAt: 1790674916386
-usage: '{"usedTokens":50733,"contextWindow":200000,"updatedAt":1790763895187}'
+usage: '{"usedTokens":79277,"contextWindow":200000,"updatedAt":1790766967727}'
 tags:
   - copilot-conversation
 ---
@@ -298,3 +298,244 @@ Windows a veces ignora ambos campos y usa la identidad de la aplicación. En ese
 
 Y un aviso menor: al renombrar el archivo, Windows puede tratar el anclado como una entrada nueva y **moverla al final** de la barra. Si pasa, es solo cuestión de arrastrarla al sitio que quieras.
 [Timestamp: 2026/09/30 12:24:05]
+
+**user**: no cambió nada, haz lo que me propusiste, no tengo prisa
+[Timestamp: 2026/09/30 13:04:33]
+
+**ai**: Voy a escribir la propiedad `System.AppUserModel.ID` en el `.lnk` con interop de `IShellLink`. Primero una copia de seguridad.`STG_E_ACCESSDENIED` — Explorer tiene el archivo bloqueado. Hay que reiniciarlo antes de escribir.Sigue denegado incluso sin Explorer. Voy a construir el `.lnk` nuevo en un archivo aparte y luego sustituirlo.El temporal perdió el destino: usé dos instancias COM distintas. Lo corrijo con una sola.El temporal ya tiene todo correcto. Ahora lo despliego al anclado.Hecho. Ahora sí escribí la propiedad de verdad, y Explorer ya está reiniciado con el archivo nuevo.
+
+## Lo que escribí en el anclado
+
+Construí el `.lnk` desde cero con interop de `IShellLinkW` + `IPropertyStore`, y lo verifiqué **leyéndolo de vuelta** del archivo ya desplegado en la carpeta de anclados:
+
+```
+AppUserModel.ID = [CAT]        ← {9F4C2855-9F79-4B39-A8D0-E1D42DE1D5F3}, PID 5
+Title           = [CAT]        ← {F29F85E0-4FF9-1068-AB91-08002B27B3D9}, PID 2
+TargetPath      = C:\Users\Qingyi Lin\AppData\Local\Programs\Obsidian\Obsidian.exe
+IconLocation    = C:\Users\Qingyi Lin\AppData\Roaming\obsidian\icon.ico,0
+```
+
+## Por qué antes no funcionó
+
+Dos cosas, ambas confirmadas en la ejecución:
+
+**El `Save` directo fallaba con `STG_E_ACCESSDENIED` (0x80030005)**, incluso con Explorer detenido. Por eso construí el `.lnk` aparte y lo copié encima.
+
+**Mi primer intento perdió el destino.** Usé dos instancias COM distintas para `IShellLinkW` y para `IPropertyStore`; al guardar desde la segunda, el archivo salió sin target ni icono. Lo detecté al verificar (`TargetPath` vacío) y lo rehice con una sola instancia. El temporal con el bug lo descarté.
+
+## Qué hacer ahora
+
+Pasa el ratón por encima del icono en la barra de tareas y mira el tooltip. **No puedo verlo desde aquí**, así que necesito que me confirmes:
+
+- Si dice **CAT** → listo.
+- Si sigue diciendo *Obsidian* → Windows está resolviendo el nombre desde el binario y hace falta el plan nuclear: editar el recurso `FileDescription` de `Obsidian.exe` (requiere un editor de recursos y rehacer la firma del ejecutable). Dímelo y lo planteo, pero es mucho más invasivo y lo haría sobre una copia.
+
+## Reversión
+
+Copia de seguridad del anclado anterior, por si acaso:
+
+```
+C:\Users\QINGYI~1\AppData\Local\Temp\CAT.lnk.backup
+```
+
+También siguen en su sitio el `Obsidian.lnk` del escritorio y del menú Inicio (con tu icono), que puedes usar para lanzar la app sin depender de la barra.
+[Timestamp: 2026/09/30 13:04:33]
+
+**user**: sí, pone CAT, pero la aplicación que me sale cuando aprieto el boton de windos sigue siendo obsidian (te lo digo por si acaso)
+[Timestamp: 2026/09/30 13:08:26]
+
+**ai**: Buena observación, y es esperado: **son dos archivos distintos.**
+
+| Dónde | Archivo | Estado |
+|---|---|---|
+| Barra de tareas | `TaskBar\CAT.lnk` | AppUserModel.ID = `CAT` → **muestra CAT** ✓ |
+| Menú Inicio | `Start Menu\Programs\Obsidian.lnk` | Solo le cambié el icono, **no el nombre** |
+
+Además hay un segundo motivo: Obsidian está registrado como aplicación instalada, y ese registro es el que Windows usa para el nombre en el botón de Inicio.
+
+```
+HKCU\Software\Microsoft\Windows\CurrentVersion\App Paths\Obsidian     → existe
+HKCU\...\Uninstall\...\DisplayName = "Obsidian"                      ← de aquí sale la etiqueta
+```
+
+Por eso el acceso directo del menú Inicio sigue mostrándose como *Obsidian* aunque su icono ya sea el tuyo.
+
+## Qué puedo hacer
+
+Aplicarle a `Start Menu\Programs\Obsidian.lnk` el mismo tratamiento que al anclado (`Title` + `System.AppUserModel.ID` = `CAT`) y renombrarlo a `CAT.lnk`.
+
+**Con qué te Akiles:**
+
+- Al actualizar Obsidian, el instalador vuelve a crear `Obsidian.lnk`. Aparecerían las dos entradas: *Obsidian* y *CAT* en el menú Inicio. Se arregla borrando la que no quieras.
+- El registro de desinstalación seguiría diciendo `DisplayName = "Obsidian"`, así que en **búsqueda** de Windows o en desinstalar aplicaciones seguiría saliendo como Obsidian. Para cambiar eso habría que tocar el registro, que ya me parece pasarse.
+- Si desinstalas Obsidian, el acceso directo renombrado se queda huérfano.
+
+Si lo que querías era solo que la barra de tareas dijera CAT, **ya está hecho y no hace falta tocar nada más**. ¿Quieres que aplique el cambio al menú Inicio también, o lo dejamos así?
+[Timestamp: 2026/09/30 13:08:26]
+
+**user**: sí, hazlo, dime los riesgos que puede provocar eso (si es que hay más)
+[Timestamp: 2026/09/30 13:10:01]
+
+**ai**: Hecho. El menú Inicio ya tiene `CAT.lnk` en lugar de `Obsidian.lnk`.
+
+## Estado
+
+| Ubicación | Archivo | Nombre |
+|---|---|---|
+| Barra de tareas | `TaskBar\CAT.lnk` | **CAT** ✓ |
+| Menú Inicio | `Start Menu\Programs\CAT.lnk` | **CAT** ✓ (recién cambiado) |
+| Escritorio | `Obsidian.lnk` | Obsidian (sin tocar) |
+| Registro de apps | `Uninstall\…\DisplayName` | sigue siendo `Obsidian` |
+
+Las propiedades del acceso directo nuevo, verificadas leyéndolo de vuelta:
+
+```
+AppUserModel.ID = [CAT]
+Title           = [CAT]
+Description     = [CAT]
+TargetPath      = …\Programs\Obsidian\Obsidian.exe
+IconLocation    = …\AppData\Roaming\obsidian\icon.ico,0
+```
+
+## Riesgos, todos
+
+**1. Una actualización de Obsidian recrea `Obsidian.lnk`.** El instalador no sabe que renombraste el acceso directo. Te quedarán dos entradas en *Todos los aplicaciones*: *Obsidian* y *CAT*. Solución: borrar la `Obsidian.lnk` que aparezca. No lo puedo evitar sin Hookear el instalador.
+
+**2. La desinstalación deja un acceso directo huérfano.** Si algún día desinstalas Obsidian, el instalador borrará `Obsidian.lnk` (que ya no existe) y `CAT.lnk` se quedará apuntando a un ejecutable inexistente. Se borra a mano desde el Explorador de archivos.
+
+**3. La búsqueda de Windows seguirá diciendo "Obsidian".** Si pulsas el botón de Windows y escribes "obsidian", o vas a *Configuración > Aplicaciones > Installed apps*, el nombre sale del registro de desinstalación, no del acceso directo. No lo toqué a propósito. Para cambiarlo habría que editar `HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall\<Obsidian>\DisplayName` y el `App Paths\Obsidian`, y ahí sí que un error puede romper la desinstalación o el arranque. Dímelo si lo quieres y lo hago con copia previa.
+
+**4. Posible cambio en cómo se agrupa la ventana.** Ahora el acceso directo del menú Inicio y el anclado comparten `AppUserModel.ID = CAT`. Antes eran identidades distintas. Es *probablemente* lo que quieres (abrir desde el menú y que se agrupe con el icono de la barra), pero podría verse un botón doble un instante al arrancar. Si molesta, quito el AUMID del del menú Inicio y dejo solo el `Title`.
+
+**5. Riesgo residual del AUMID sin registrar.** `CAT` no es un AppUserModelID registrado por ninguna app. Windows lo acepta, y por eso ya ves CAT en la barra. Pero en alguna superficie del menú Inicio de Windows 11 podría no saber qué icono asignar. Lo hemosDOI explicitamente con `IconLocation`, así que no debería pasar; si vieras un cuadro vacío, avísame.
+
+**Reversión:**
+
+```
+%TEMP%\StartMenu-Obsidian.lnk.backup    → menú Inicio
+%TEMP%\CAT.lnk.backup                   → barra de tareas
+```
+
+Con esos dos archivos vuelve todo a como estaba.
+[Timestamp: 2026/09/30 13:10:01]
+
+**user**: ahora en la barra de tareas, cuando abro obsidian, no abro el que toco, sinó que "lanza" otro obsidian y tengo 2 (pero este no se ancla)
+[Timestamp: 2026/09/30 13:13:02]
+
+**ai**: Ese es exactamente el riesgo nº4 que te avisé, pero ha pegado más fuerte de lo previsto. Déjame comprobarlo y corregirlo.Confirmado el diagnóstico: los 4 procesos son **una sola instancia** (main + GPU + renderer), pero Windows le da un botón propio porque el anclado declara `AppUserModel.ID = CAT` y el proceso de Obsidian no declara ninguno. Los identificadores no coinciden, así que no se agrupan.
+
+Voy a quitar el AUMID y probar si el nombre se mantiene solo con `Title`.Arreglado. Ya no hay AUMID, así que el anclado vuelve a ser la misma identidad que el proceso de Obsidian y debería agruparse en un solo botón.
+
+## Qué hice
+
+Quité `System.AppUserModel.ID` de los dos accesos directos y **dejé el nombre en `Title` y `Description`**, que son propiedades cosméticas y no afectan a la agrupación:
+
+```
+TaskBar\CAT.lnk
+  AppUserModel.ID  ausente   ← era lo que rompía el agrupado
+  Title            [CAT]
+  Description      [CAT]
+  IconLocation     …\obsidian\icon.ico,0
+
+Start Menu\Programs\CAT.lnk   (igual)
+```
+
+De paso encontré por qué fallaba el `STG_E_ACCESSDENIED` de antes: abría el archivo con `IPersistFile::Load(path, 0)`, que es modo solo-lectura, y por eso no podía guardar. Con `Load(path, 2)` (`STGM_READWRITE`) funciona y ya no hace falta construir el `.lnk` aparte.
+
+## Qué tienes que comprobar
+
+Abre Obsidian desde la barra de tareas y dime qué pasa en estos dos puntos:
+
+1. **¿Se abre en el icono que pulsas** (un solo botón) o siguen apareciendo dos?
+2. **¿El tooltip sigue diciendo CAT o ha vuelto a decir Obsidian?**
+
+Ese segundo punto es el que no puedo prever. Antes de tocar nada probamos solo con el nombre de archivo y `Description`, que **no** cambiaron la etiqueta. El AUMID sí funcionó, pero a costa del agrupado. Puede que `Title` por sí solo no baste y entonces estamos en un intercambio real:
+
+- **Nombre CAT + un solo botón** → lo que acabo de hacer
+- **Nombre CAT + dos botones** → el estado anterior
+- **Nombre Obsidian + un solo botón** → el estado original, sin自定义
+
+Si cae en la tercera opción, las salidas serían editar el recurso `FileDescription` de `Obsidian.exe` (firma rota, se pierde en cada actualización) o simplemente dejar el icono personalizado y aceptar el nombre original. Yo Recommendation la segunda, pero decides tú.
+
+Los respaldos siguen en `%TEMP%` por si quieres volver.
+[Timestamp: 2026/09/30 13:13:02]
+
+**user**: bien! se ha solucionado
+[Timestamp: 2026/09/30 13:14:45]
+
+**ai**: Perfecto. Solo una duda para saber en qué punto quedaste:
+
+**¿El tooltip dice CAT o ha vuelto a decir Obsidian?**
+
+- Si dice **CAT** → te quedó el nombre personalizado *y* el agrupado bien. Estado final perfecto, no hay nada más que hacer.
+- Si dice **Obsidian** → arreglamos el doble icono, pero el `Title` por sí solo no basta para renombrar, tal como sospechaba. Tendrías el icono personalizado con el nombre original.
+
+## Cómo queda todo
+
+| Elemento | Estado |
+|---|---|
+| `TaskBar\CAT.lnk` | Icono personalizado ✓, AUMID eliminado, agrupado correcto |
+| `Start Menu\Programs\CAT.lnk` | Igual |
+| Escritorio `Obsidian.lnk` | Icono personalizado ✓, sin tocar |
+| `obsidian.json` | Intacto, con `"open": true` |
+| Vault | Sin cambios, `outputs\` ya lo borramos |
+
+## Basura temporal que queda
+
+En `%TEMP%` hay cuatro archivos que creé durante el proceso. Son copias del anclado y `.lnk` intermedios:
+
+```
+CAT.lnk.backup
+StartMenu-Obsidian.lnk.backup
+CAT-built.lnk
+CAT-start.lnk
+```
+
+Son la red de seguridad por si algo sale mal, pero **si ya confirmas que todo va bien, puedes borrarlos**. Dime y los limpio, o los dejo por si más adelante quieres volver atrás.
+[Timestamp: 2026/09/30 13:14:45]
+
+**user**: pone CAT
+[Timestamp: 2026/09/30 13:15:13]
+
+**ai**: Estado final completo: **icono personalizado + nombre CAT + un solo botón que abre la app correcta.** Todo lo que pediste funcionando.
+
+Los respaldos de `%TEMP%` ya son redundantes: puedo reconstruir los dos accesos directos originales (`Obsidian.lnk` con el icono del `.exe`) en un comando si algún día los necesitas, así que no estás arriesgando nada guardándolos.
+
+¿Quieres que limpie los cuatro archivos temporales?
+
+```
+%TEMP%\CAT.lnk.backup
+%TEMP%\StartMenu-Obsidian.lnk.backup
+%TEMP%\CAT-built.lnk
+%TEMP%\CAT-start.lnk
+```
+
+Y si prefieres dejarlo todo como está, no hay nada más pendiente.
+[Timestamp: 2026/09/30 13:15:13]
+
+**user**: tranquilo, ya borraré todo %temp% cuando haga limpieza
+[Timestamp: 2026/09/30 13:16:02]
+
+**ai**: Perfecto, entonces no toco nada.
+
+Para cuando hagas la limpieza, esto es lo que quedó fuera de tu vault, por si quieres revisarlo antes:
+
+| Ubicación | Qué es |
+|---|---|
+| `%TEMP%\CAT.lnk.backup` | Anclado original de la barra de tareas |
+| `%TEMP%\StartMenu-Obsidian.lnk.backup` | Acceso directo original del menú Inicio |
+| `%TEMP%\CAT-built.lnk` | `.lnk` intermedio con el AUMID (el que causaba el doble icono) |
+| `%TEMP%\CAT-start.lnk` | `.lnk` intermedio del menú Inicio |
+
+Y lo que sí vive en el sistema, por si algún día quieres revertir:
+
+```
+%APPDATA%\Microsoft\Internet Explorer\Quick Launch\User Pinned\TaskBar\CAT.lnk
+%APPDATA%\Microsoft\Windows\Start Menu\Programs\CAT.lnk
+<Escritorio>\Obsidian.lnk
+```
+
+Un detalle para que no te pille de sorpresa: cuando actualices Obsidian, el instalador va a recrear su propio `Obsidian.lnk` en el menú Inicio. Te aparecerán *Obsidian* y *CAT* como dos entradas. Es solo borrar la `Obsidian.lnk` nueva y listo.
+
+Y si algún día quieres que el nombre CAT salga también en *Configuración > Aplicaciones* o en la búsqueda de Windows, eso ya es el registro de desinstalación y hay que hacerlo aparte. Dímelo y lo vemos.
+[Timestamp: 2026/09/30 13:16:02]
