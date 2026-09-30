@@ -39,12 +39,14 @@
             "id": "a8e30bcf0ca395c5",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Excalidraw/Drawing 2026-09-30 12.00.04.excalidraw.md"
+                "file": "Filosofia/3. Plató.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-09-30 12.00.04.excalidraw"
+              "icon": "lucide-file",
+              "title": "3. Plató"
             }
           }
         ],
@@ -275,8 +277,9 @@
   },
   "active": "a8e30bcf0ca395c5",
   "lastOpenFiles": [
+    "Filosofia/FILOSOFIA 2 BAT.md",
+    "Filosofia/EXC-Filo/Isomorfisme.md",
     "Filosofia/3. Plató.md",
-    "Excalidraw/Drawing 2026-09-30 12.00.04.excalidraw.md",
     "Filosofia/EXC-Filo/EXC-Les parts de l'anima.md",
     "HOME.md",
     "Filosofia/EXC-Filo/EXC-Esquema Plató.md",
@@ -306,7 +309,6 @@
     "copilot/skills/copilot-read-pdf/SKILL.md",
     "copilot/copilot-conversations/agent__cambié_el_icono_de_la_aplicacion_de_obsidian_desde_la@20260928_200500.md",
     "Filosofia/Pàgines de filosofia.md",
-    "Filosofia/FILOSOFIA 2 BAT.md",
     "Filosofia/EXC-Filo/EXC-Dualisme Antropològic.md",
     "Filosofia/4. Aristòtil.md",
     "Filosofia/EXC-Filo/EXC-Al·legoria de la línia.md",
