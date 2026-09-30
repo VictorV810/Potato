@@ -5,7 +5,7 @@ backendId: opencode
 sessionId: "ses_f16cfd9abffe4QPwiAbJfORlxs"
 agentLabel: "Icono personalizado de Obsidian en barra de tareas"
 lastAccessedAt: 1790674916386
-usage: '{"usedTokens":34987,"contextWindow":200000,"updatedAt":1790675039821}'
+usage: '{"usedTokens":46636,"contextWindow":200000,"updatedAt":1790761604717}'
 tags:
   - copilot-conversation
 ---
@@ -177,3 +177,86 @@ Probé la transformación del JSON sobre una **copia** del archivo, sin tocar el
 - **El script apunta a una ruta absoluta dentro del vault.** Si mueves o renuevas la carpeta `Ralsei Vault ^^`, el acceso directo se rompe. Si prefieres dejarlo fuera del vault, muévelo y dime y te actualizo la ruta.
 - El `.ps1` vive dentro del vault, así que aparecerá en el explorador de archivos de Obsidian (no como nota, porque no es `.md`) y se versionará en git. Si molesta, lo saco a `Documentos` o a `AppData`.
 [Timestamp: 2026/09/29 11:43:18]
+
+**user**: Sí, consigo cambiar el icono, pero al anclarlo en la barra de tareas se me vuelve a la imagen original de obsidian
+[Timestamp: 2026/09/30 11:38:50]
+
+**ai**: Voy a diagnosticar el icono real y el estado de anclado en Windows.Encontré la causa exacta. Déjame revisar los verbos disponibles y montar el arreglo.Diagnóstico completo. **El problema no es tu `.ico` — es de dónde anclar.**
+
+## Tu icono está perfecto
+
+`%APPDATA%\obsidian\icon.ico` tiene las 6 medidas correctas y todas en BMP/DIB de 32 bits:
+
+```
+16x16  32x32  48x48  64x64  128x128  256x256   → 370.070 bytes
+```
+
+Es un `.ico` impecable. Windows no puede descartarlo por formato.
+
+## La causa real
+
+El botón anclado es una **copia de un acceso directo**, y su icono sale del campo `IconLocation` de esa copia. Al anclar desde la app en ejecución (o desde el acceso directo del menú Inicio), Windows genera el `.lnk` usando el icono del **ejecutable** y descarta el `setIcon()` que hace Obsidian en caliente. En el código del proceso principal de tu 1.13.7:
+
+```js
+le && !W && ue(() => v.setIcon(le))   // solo afecta a la ventana viva
+```
+
+Por eso con Obsidian abierto ves tu icono, y al anclarlo y cerrarlo vuelve el logo original.
+
+**Lo confirmé en tu equipo.** Volqué los dos accesos directos:
+
+| Acceso directo | `IconLocation` (antes) |
+|---|---|
+| Menú Inicio → `Obsidian.lnk` | `…\Programs\Obsidian\Obsidian.exe,0` ← el logo original |
+| `TaskBar\Obsidian.lnk` (anclados) | **no existía** |
+
+Y el dato que lo demuestra: en tu carpeta de anclados, `Discord.lnk` usa `app.ico` y `Microsoft Edge.lnk` usa `Edge Profile.ico` — iconos personalizados que **sí** se conservan, porque se anclaron desde accesos directos con `IconLocation` propio. Ese es exactamente el mecanismo que te falta a Obsidian.
+
+## Lo que ya hice
+
+1. Creé `C:\Users\Qingyi Lin\Desktop\Obsidian.lnk` → `Obsidian.exe` con `IconLocation = %APPDATA%\obsidian\icon.ico,0`
+2. Arreglé también el del menú Inicio, que apuntaba al `.exe`
+
+## El paso que falta (no se puede automatizar)
+
+Desancla cualquier botón de Obsidian que tengas en la barra, y luego **arrastra el nuevo `Obsidian.lnk` del escritorio hasta la barra de tareas**. No botón derecho → anclar, sino arrastrar: así Windows copia el `.lnk` con su icono.
+
+Comprobé los verbos del menú contextual por COM y **no aparece "Anclar a la barra de tareas"** en tu Explorer ahora mismo, así que el arrastre es la vía fiable.
+
+## Si aun así sale el logo viejo
+
+Entonces sí es la caché. Se arregla reiniciando Explorer (cierra las ventanas abiertas durante unos segundos):
+
+```powershell
+Stop-Process -Name explorer -Force
+Start-Process explorer.exe
+```
+
+¿Quieres que lo ejecute yo? Te aviso antes: reinicia la barra y el explorador de archivos, así que las ventanas abiertas se recargarán.
+[Timestamp: 2026/09/30 11:38:50]
+
+**user**: ok ya funciona gracias, puedes revocar el cambio que te hice hacer sobre lo de abrir el administrador de bovedas en vez de una boveda?
+[Timestamp: 2026/09/30 11:46:25]
+
+**ai**: Hecho, revertido.
+
+## Qué eliminé
+
+| Elemento | Estado |
+|---|---|
+| `outputs\abrir-administrador-bovedas.ps1` | Eliminado |
+| `outputs\` (carpeta) | Eliminada, había quedado vacía |
+| Acceso directo `Obsidian (administrador de bovedas).lnk` | Ya no existía, lo habías borrado tú |
+
+## Lo que dejé intacto
+
+Tu `obsidian.json` sigue normal, con la marca de bóveda abierta:
+
+```json
+"139736a256f2e480": { "path": "…\\Ralsei Vault ^^", "ts": 1790760978004, "open": true }
+```
+
+Nunca llegué a modificarlo: cuando probé la transformación del JSON trabajé sobre **una copia en `%TEMP%`**, precisamente porque tenías Obsidian abierto y lo habría reescrito al salir. Así que no había nada que revertir ahí.
+
+Los accesos directos de `Obsidian.lnk` (escritorio y menú Inicio) con tu icono personalized **se quedan**, ya que son los que arreglaron lo de la barra de tareas. Si quieres quitar alguno también, dime.
+[Timestamp: 2026/09/30 11:46:25]
