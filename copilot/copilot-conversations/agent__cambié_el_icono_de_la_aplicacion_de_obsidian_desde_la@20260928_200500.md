@@ -5,7 +5,7 @@ backendId: opencode
 sessionId: "ses_f16cfd9abffe4QPwiAbJfORlxs"
 agentLabel: "Icono personalizado de Obsidian en barra de tareas"
 lastAccessedAt: 1790674916386
-usage: '{"usedTokens":46636,"contextWindow":200000,"updatedAt":1790761604717}'
+usage: '{"usedTokens":50733,"contextWindow":200000,"updatedAt":1790763895187}'
 tags:
   - copilot-conversation
 ---
@@ -260,3 +260,41 @@ Nunca llegué a modificarlo: cuando probé la transformación del JSON trabajé 
 
 Los accesos directos de `Obsidian.lnk` (escritorio y menú Inicio) con tu icono personalized **se quedan**, ya que son los que arreglaron lo de la barra de tareas. Si quieres quitar alguno también, dime.
 [Timestamp: 2026/09/30 11:46:25]
+
+**user**: Puedes cambiarle el nombre de la aplicacion anclado al inicio a "CAT"?
+[Timestamp: 2026/09/30 12:24:05]
+
+**ai**: Hecho. Renombré el anclado a **CAT**.
+
+## Cambio aplicado
+
+```
+%APPDATA%\Microsoft\Internet Explorer\Quick Launch\User Pinned\TaskBar\
+   Obsidian.lnk  →  CAT.lnk
+```
+
+| Campo | Valor |
+|---|---|
+| Target | `…\Programs\Obsidian\Obsidian.exe` |
+| Icon | `…\AppData\Roaming\obsidian\icon.ico,0` ← tu icono, intacto |
+| Description | `CAT` |
+
+Puse el nombre en **los dos sitios** a propósito, porque Windows puede tomar la etiqueta de cualquiera de los dos: el nombre del archivo y el campo de descripción. Así cubre ambos caminos.
+
+## Para que se vea
+
+La barra de tareas ya tiene cargada la lista de anclados en memoria, así que probablemente **necesitas reiniciar Explorer**:
+
+```powershell
+Stop-Process -Name explorer -Force
+Start-Process explorer.exe
+```
+
+Te aviso: se recargan la barra y el explorador de archivos. ¿Lo ejecuto yo, o prefieres ponerlo?
+
+## Si el nombre no cambia
+
+Windows a veces ignora ambos campos y usa la identidad de la aplicación. En ese caso el método determinista es escribir la propiedad `System.AppUserModel.ID` del `.lnk` con interop de `IShellLink` + `IPropertyStore` en C#, que es lo que usan las utilidades que renombran anclados. Se puede hacer, pero es bastante más código; dímelo y lo hago.
+
+Y un aviso menor: al renombrar el archivo, Windows puede tratar el anclado como una entrada nueva y **moverla al final** de la barra. Si pasa, es solo cuestión de arrastrarla al sitio que quieras.
+[Timestamp: 2026/09/30 12:24:05]

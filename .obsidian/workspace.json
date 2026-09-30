@@ -13,44 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/3. Plató.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. Plató"
-            }
-          },
-          {
-            "id": "2a7c2617b124c645",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Filosofia/3. Plató.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3. Plató"
-            }
-          },
-          {
-            "id": "a8e30bcf0ca395c5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Filosofia/3. Plató.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3. Plató"
+              "title": "HOME"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -254,8 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 527
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -275,13 +245,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a8e30bcf0ca395c5",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "HOME.md",
+    "Filosofia/3. Plató.md",
     "Filosofia/FILOSOFIA 2 BAT.md",
     "Filosofia/EXC-Filo/Isomorfisme.md",
-    "Filosofia/3. Plató.md",
     "Filosofia/EXC-Filo/EXC-Les parts de l'anima.md",
-    "HOME.md",
     "Filosofia/EXC-Filo/EXC-Esquema Plató.md",
     "Filosofia/EXC-Filo/EXC-linea de temps.md",
     "Filosofia/5. Filosofia Hel·lenística.md",
