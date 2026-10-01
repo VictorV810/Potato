@@ -225,7 +225,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 527
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -247,6 +248,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Història d'Espanya/1.- La Restauració (1875-1931).md",
+    "Història d'Espanya/0.- Precedents.md",
     "HOME.md",
     "copilot/copilot-conversations/agent__eres_el_opencode_que_tengo_instalado_al_ordenador_o_un@20260930_131749.md",
     "Filosofia/3. Plató.md",
@@ -282,8 +285,6 @@
     "Filosofia/Pàgines de filosofia.md",
     "Filosofia/EXC-Filo/EXC-Dualisme Antropològic.md",
     "Filosofia/4. Aristòtil.md",
-    "Filosofia/EXC-Filo/EXC-Al·legoria de la línia.md",
-    "Filosofia/-Bloc 1 - Filosofia antiga (Índex).md",
     "copilot/copilot-conversations/attachments/copilot-image-405a3e7f584d34dc0346e841be16a66883bfc91997ed56a11bf2b36a5f9d22cd.png"
   ]
 }
