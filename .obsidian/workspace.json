@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/3. Plató.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. Plató"
+              "title": "HOME"
             }
           }
         ]
@@ -245,8 +245,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf88b10c05a5f59c",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Filosofia/3. Plató.md",
     "copilot/skills/copilot-fetch-x/SKILL.md",
     "copilot/skills/copilot-fetch-x/fetch-x.ps1",
     "copilot/skills/copilot-fetch-x/fetch-x.cmd",
@@ -265,7 +266,6 @@
     "Filosofia/4. Aristòtil.md",
     "Filosofia/1. Presocràtics.md",
     "Filosofia/2. Sòcrates i els sofistes.md",
-    "Filosofia/3. Plató.md",
     "HOME.md",
     "Filosofia/5. Filosofia Hel·lenística.md",
     "Història d'Espanya/1.- La Restauració (1875-1931).md",
