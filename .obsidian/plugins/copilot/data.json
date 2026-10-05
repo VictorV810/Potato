@@ -332,7 +332,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": "4.0.12",
-  "lastShownStartupVersion": "4.0.12",
+  "lastShownStartupVersion": "4.0.13",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -494,6 +494,15 @@
       },
       "configuredModelId": "d173aa23-c19c-432d-841c-5ddf84e3ddda",
       "configuredAt": 1790596505293
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/fledge-alpha-free",
+        "displayName": "opencode/Fledge Alpha Free"
+      },
+      "configuredModelId": "18becde9-6f1c-46df-a31d-3fa56b1c6a06",
+      "configuredAt": 1790967555998
     }
   ],
   "backends": {
@@ -524,25 +533,6 @@
         },
         "limits": {
           "context": 1048576
-        }
-      },
-      {
-        "id": "kimi-k2.6",
-        "displayName": "Kimi K2.6",
-        "description": "Good for long-running reasoning tasks.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 262144
         }
       },
       {
