@@ -5,7 +5,7 @@ backendId: opencode
 sessionId: "ses_f0df79f72ffeZfrSvXjuJjKPa8"
 agentLabel: "OpenCode instalación vs plugin Obsidian"
 lastAccessedAt: 1791202798723
-usage: '{"usedTokens":90745,"contextWindow":200000,"updatedAt":1791202941967}'
+usage: '{"usedTokens":94141,"contextWindow":200000,"updatedAt":1791203219594}'
 tags:
   - copilot-conversation
 ---
@@ -97,3 +97,45 @@ Las tres primeras se pueden borrar sin riesgo: ninguna está en `binaryPath` de 
 
 ¿Quieres que las elimine? Son unos 609 MB y no afectan a tu sesión ni al plugin. Dime y lo hago.
 [Timestamp: 2026/10/05 14:20:38]
+
+**user**: la cosa es que la aplicacion de opencode no la uso, pero si uso el opencode de aqui (obsidian). Borra lo que no sea necesario y ya. No entiendo porque no puedo meter mi propio binary
+[Timestamp: 2026/10/05 14:25:05]
+
+**ai**: Listo, **609 MB liberados**. Y tu sesión sigue viva:
+
+```
+1.18.16   170,4 MB   (perfil de otro dispositivo)
+2.0.22   197,6 MB   ← en uso, v2.0.22 confirmado
+```
+
+Procesos `opencode` intactos y el binario responde `opencode v2.0.22`. Borré la descarga interrumpida (237,8 MB) y las versiones 1.18.31 y 2.0.3, que ya no Constable nadie.
+
+Te quedan 170 MB en `1.18.16` si quieresirlos también: los dejo porque un segundo perfil de dispositivo de tu vault todavía apunta a esa ruta. Si la borro, el plugin simplemente limpia esa referencia y te pedirá instalar de nuevo cuando ese perfil se use. Dímelo y va.
+
+---
+
+## Sobre tu propio binario: sí puedes, de verdad
+
+Puede que te haya|Gi malentendido — dije "no merece la pena", no "no se puede". **La opción existe y funciona**; es una función oficial del diálogo, genau para lo que preguntas.
+
+Así funciona por dentro:
+
+1. El plugin **no usa** el binario como una app normal. Lo lanza así:
+   ```
+   opencode acp --print-logs
+   ```
+   y le inyecta su configuración por la variable `OPENCODE_CONFIG_CONTENT` (proveedores, permisos, agents).
+
+2. El binario gestionado se descarga del paquete npm oficial `@opencode/cli-windows-x64`. Es **el mismo software** que te instalaría `npm install -g opencode` — mismo código, mismobinario.
+
+3. Cuando eliges "My own binary", el plugin simplemente ejecuta ese comando contra *tu* archivo en vez del suyo. Idéntico.
+
+Entonces, ¿por qué te decía que no lo hagas? Por dos razones muy concretas:
+
+- **Pierdes las actualizaciones automáticas.** Tu plugin se autoactualizó a la 4.0.13 hoy y el OpenCode a la 2.0.22 a las 12:19, solo. Con un binario propio, cada actualización tendrías que lanzarla tú con `opencode upgrade`.
+- **No ganas nada.** Misma versión, mismas funciones. Y como dices que no usas OpenCode fuera de Obsidian, no te compensa mantener una segunda instalación.
+
+Dónde **sí** valdría la pena: máquinas sin internet, si compilas desde el código fuente, o si quisieras una versión más nueva que la que el plugin fija. Nada de eso aplica aquí.
+
+Mi recomendación: déjalo gestionado, que ya funciona y se mantiene solo. Pero si en algún momento lo pruebas y prefieres el tuyo, el camino es `npm install -g opencode` → Config → "My own binary" → **Auto-detect** → Apply.
+[Timestamp: 2026/10/05 14:25:05]
