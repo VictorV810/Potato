@@ -225,8 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 566.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -246,7 +245,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "bf88b10c05a5f59c",
   "lastOpenFiles": [
     "Filosofia/4. Aristòtil.md",
     "Filosofia/1. Presocràtics.md",

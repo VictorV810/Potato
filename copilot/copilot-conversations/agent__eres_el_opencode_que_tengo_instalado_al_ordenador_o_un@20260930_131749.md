@@ -1,10 +1,11 @@
 ---
-epoch: 1790767069056
+epoch: 1790767069000
 mode: agent
 backendId: opencode
 sessionId: "ses_f0df79f72ffeZfrSvXjuJjKPa8"
 agentLabel: "OpenCode instalación vs plugin Obsidian"
-usage: '{"usedTokens":84686,"contextWindow":1000000,"updatedAt":1790767440764}'
+lastAccessedAt: 1791202798723
+usage: '{"usedTokens":90745,"contextWindow":200000,"updatedAt":1791202941967}'
 tags:
   - copilot-conversation
 ---
@@ -62,3 +63,37 @@ El OpenCode que tienes (v2.0.3) es el binario oficial que el plugin descarga de 
 
 ¿Quieres que te instale OpenCode de forma independiente (por ejemplo con npm o bun) para luego apuntar el plugin a él?
 [Timestamp: 2026/09/30 13:20:37]
+
+**user**: entonces, desisntalo el opencode que ya tengo?
+[Timestamp: 2026/10/05 14:20:38]
+
+**ai**: **No — y probablemente no necesitas instalar uno propio.** Déjame explicarte por qué, porque el orden importa.
+
+## Por qué no deberías desinstalarlo
+
+Ese binario **es el OpenCode oficial**, no una versión recortada. El plugin lo descarga del paquete npm `@opencode/cli-windows-x64` — exactamente lo mismo que instalaría `npm install -g opencode`. Además:
+
+- **Se acaba de actualizar solo a la 2.0.22** hoy (12:19), junto con el plugin a la 4.0.13. Tu sesión actual corre sobre ese binario.
+- Si apuntas el plugin a uno propio, **pierdes las actualizaciones automáticas** y tendrías que ejecutar `opencode upgrade` tú mismo a mano.
+- Si lo desinstalas ahora, Agent Chat se queda **sin backend** hasta que consigas otro.
+
+El único caso donde conviene un binario propio es una máquina sin internet, una compilación propia, o una versión más nueva que la que el plugin fije. Ninguno de esos es tu situación.
+
+El orden correcto, si aun así quisieras hacerlo, sería: **instalar el tuyo primero → Config → "My own binary" → Apply**. Al aplicar una ruta válida, el plugin ya se encarga de borrar las descargas gestionadas que sobran.
+
+## Lo que sí conviene limpiarte
+
+He revisado la carpeta y hay **~610 MB de restos** que no son tu instalación actual:
+
+| Carpeta | Tamaño | Estado |
+|---|---|---|
+| `.tmp-2.0.3-2911f5bb` | 237,8 MB | Basura: descarga interrumpida |
+| `1.18.31` | 171,7 MB | Versión vieja, nadie la referencia |
+| `2.0.3` | 199,4 MB | Versión anterior a la actual |
+| `1.18.16` | 170,4 MB | ⚠️ La referencia otro perfil de dispositivo — mejor no tocarla |
+| `2.0.22` | 197,6 MB | ✅ En uso ahora mismo |
+
+Las tres primeras se pueden borrar sin riesgo: ninguna está en `binaryPath` de tu `data.json`. La 2.0.3 solo está ahí porque el plugin no borró la versión previa tras autoactualizarse, y la `.tmp-` es un directorio temporal que quedó a medias.
+
+¿Quieres que las elimine? Son unos 609 MB y no afectan a tu sesión ni al plugin. Dime y lo hago.
+[Timestamp: 2026/10/05 14:20:38]
