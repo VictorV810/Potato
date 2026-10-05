@@ -225,7 +225,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 566.5
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -247,6 +248,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Català/3.- Les propietats del text.md",
+    "Català/4.- Tipologies textuals.md",
+    "HOME.md",
     "Filosofia/3. Plató.md",
     "copilot/skills/copilot-fetch-x/SKILL.md",
     "copilot/skills/copilot-fetch-x/fetch-x.ps1",
@@ -266,7 +270,6 @@
     "Filosofia/4. Aristòtil.md",
     "Filosofia/1. Presocràtics.md",
     "Filosofia/2. Sòcrates i els sofistes.md",
-    "HOME.md",
     "Filosofia/5. Filosofia Hel·lenística.md",
     "Història d'Espanya/1.- La Restauració (1875-1931).md",
     "Història d'Espanya/0.- Precedents.md",
@@ -279,8 +282,6 @@
     "Català/IMG-Els tipus de text.png",
     "Català/EXC-Funcions del llenguatge.md",
     "Català/_TEMA 1-La comunicació i el text.md",
-    "Català/4.- Tipologies textuals.md",
-    "Català/3.- Les propietats del text.md",
     "Català/2.- El text.md",
     "Català/1.- La comunicació.md",
     "copilot/skills/openartifacts-publish/SKILL.md",
