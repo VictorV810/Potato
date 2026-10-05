@@ -503,6 +503,15 @@
       },
       "configuredModelId": "18becde9-6f1c-46df-a31d-3fa56b1c6a06",
       "configuredAt": 1790967555998
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/ling-3.1-flash-free",
+        "displayName": "opencode/Ling 3.1 Flash Free"
+      },
+      "configuredModelId": "1e56fe46-2fb1-48a8-b9d5-e576f2c7d2ca",
+      "configuredAt": 1791201238986
     }
   ],
   "backends": {
