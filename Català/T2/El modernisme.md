@@ -24,7 +24,7 @@
 ## 4. Gèneres
 - Poesia: És un compendi de tots els corrents que formen el Modernisme. L'autor més important és **Joan Maragall**.
 - Narrativa: És el gran gènere Modernista, amb una prosa elaborada i plena de recursos (fal·làcia patètica i llengua mascla). S'escriuen novel·les curtes o bé novel·les fetes amb capítols. L'autora més destacada és **Víctor Català** i també hi destaca **Raimon Casellas, Prudenci Bertrana i Julo Vallmitjana.**
-- Teatre: Incorpora influències europees i consolida la tasca de Guimerà. Dos corrents teatrals:
-	- El teatre d'idees (**Joan Puig i Ferrater**)
-	- El teatre esteticista (**Santiago Rusiñol**)
+- Teatre: Incorpora influències europees  i consolida la tasca de Guimerà. Dos corrents teatrals:
+	- El teatre d'idees (**Joan Puig i Ferrater**), referent europeu: Henrik Ibsen.
+	- El teatre esteticista (**Santiago Rusiñol**), referent europeu: Maurice Maeterlinck.
 	

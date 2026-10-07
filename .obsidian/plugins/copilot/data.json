@@ -512,6 +512,15 @@
       },
       "configuredModelId": "1e56fe46-2fb1-48a8-b9d5-e576f2c7d2ca",
       "configuredAt": 1791201238986
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/exo-free",
+        "displayName": "opencode/Exo Free"
+      },
+      "configuredModelId": "5840712a-8923-44e1-9c69-1573a384e28d",
+      "configuredAt": 1791365184704
     }
   ],
   "backends": {

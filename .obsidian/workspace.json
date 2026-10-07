@@ -20,37 +20,8 @@
               "icon": "lucide-file",
               "title": "HOME"
             }
-          },
-          {
-            "id": "80d55fc0b6ffeaed",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Català/T2/Tema 2- La literatura catalana de preguerra.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Tema 2- La literatura catalana de preguerra"
-            }
-          },
-          {
-            "id": "2b821bb559143a4a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Català/T2/El modernisme.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "El modernisme"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -275,10 +246,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2b821bb559143a4a",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "copilot/copilot-conversations/agent__busca'm_informació_sobre_l'exposició_internacionaluniversal_a_barcelona,@20261006_142458.md",
     "Català/T2/El modernisme.md",
+    "copilot/copilot-conversations/agent__busca'm_informació_sobre_l'exposició_internacionaluniversal_a_barcelona,@20261006_142458.md",
     "Català/T2/Tema 2- La literatura catalana de preguerra.md",
     "Bloque 1 - Variedad discursiva.md",
     "HOME.md",
