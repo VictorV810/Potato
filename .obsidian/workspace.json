@@ -13,15 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/4. Aristòtil.md",
+                "file": "Filosofia/3. Plató.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4. Aristòtil"
+              "title": "3. Plató"
+            }
+          },
+          {
+            "id": "4fcb5c33c23892ea",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-10-07 12.10.31.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-10-07 12.10.31.excalidraw"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -99,13 +112,13 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "HOME.md",
+                "file": "Excalidraw/Drawing 2026-10-07 12.10.31.excalidraw.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
-                "backlinkCollapsed": false,
+                "backlinkCollapsed": true,
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
@@ -220,8 +233,7 @@
               "title": "Source Control"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
@@ -246,9 +258,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "4fcb5c33c23892ea",
   "lastOpenFiles": [
     "Filosofia/3. Plató.md",
+    "Excalidraw/Drawing 2026-10-07 12.10.31.excalidraw.md",
+    "Filosofia/4. Aristòtil.md",
     "HOME.md",
     "Català/T2/El modernisme.md",
     "copilot/copilot-conversations/agent__busca'm_informació_sobre_l'exposició_internacionaluniversal_a_barcelona,@20261006_142458.md",
@@ -271,7 +285,6 @@
     "copilot/skills/copilot-read-pdf/SKILL.md",
     "copilot/skills/copilot-web-fetch/SKILL.md",
     "copilot/skills/copilot-web-search/SKILL.md",
-    "Filosofia/4. Aristòtil.md",
     "Filosofia/1. Presocràtics.md",
     "Filosofia/2. Sòcrates i els sofistes.md",
     "Filosofia/5. Filosofia Hel·lenística.md",
@@ -284,7 +297,6 @@
     "Filosofia/EXC-Filo/EXC-Esquema Plató.md",
     "Filosofia/EXC-Filo/EXC-linea de temps.md",
     "Català/T1/IMG-Els tipus de text.png",
-    "Català/T1/EXC-Funcions del llenguatge.md",
     "copilot/copilot-conversations/attachments/copilot-image-405a3e7f584d34dc0346e841be16a66883bfc91997ed56a11bf2b36a5f9d22cd.png"
   ]
 }
