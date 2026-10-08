@@ -1,0 +1,4 @@
+## 1. Panorama literari fora dels corrents
+- **Poesia:** El postsimbolisme, reacció contra l'avantguarda. És una poesia perfecta en l'aspecte formal, en la qual pràcticament desapareix el tema i només queda l'anècdota, l'essència de la poesia, la bellesa. Paul Valéry (1871-1935) i Rainer Maria Rilke (1875-1926). En català tenim Joaquim Folguera, Albert Manent, Carles Riba, Clementina Arderiu, Bartomeu Rosselló-Pòrcel i Màrius Torres.
+- **Narrativa:** El ressorgiment de la novel·la. Gràcies a noves tècniques narratives basades en la instrospecció i el monòleg interior, es reprèn la redacció d'aquests tipus de textos que es coneix com a novel·la psicològica: Marcel Proust (*A la recerca del temps perdut*, 1913) o James Joyce (*Ulisses*, 1922).
+- En català tenim autors com Miquel Llor (*Laura a la ciutat dels sants*) o Miquel Soldevila que incorporen aquestes noves tècniques, així com les primeres obres de Mercè Rodoreda            (*Aloma*).
