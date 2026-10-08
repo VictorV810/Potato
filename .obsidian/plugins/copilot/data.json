@@ -498,15 +498,6 @@
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
-        "id": "opencode/fledge-alpha-free",
-        "displayName": "opencode/Fledge Alpha Free"
-      },
-      "configuredModelId": "18becde9-6f1c-46df-a31d-3fa56b1c6a06",
-      "configuredAt": 1790967555998
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
         "id": "opencode/ling-3.1-flash-free",
         "displayName": "opencode/Ling 3.1 Flash Free"
       },
