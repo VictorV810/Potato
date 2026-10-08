@@ -225,8 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 412
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -246,8 +245,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7fbd099e0172048b",
+  "active": "bf88b10c05a5f59c",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/agent__no_hace_falta_que_veas_el_imagen,_conviértemelo_en_un@20261008_181844.md",
+    "copilot/copilot-conversations/attachments/copilot-image-a4d1120bc91de6ce29a956d32facaec06131b3d51b02216cc6519250299894e7.png",
     "Castellano/1.Variedad discursiva/2. La tipología textual.md",
     "Castellano/1.Variedad discursiva/1. El texto.md",
     "Castellano/Conocimiento lingüístico/1. Los niveles de la lengua.md",
@@ -278,7 +279,6 @@
     "Filosofia/2. Sòcrates i els sofistes.md",
     "Filosofia/4. Aristòtil.md",
     "Filosofia/5. Filosofia Hel·lenística.md",
-    "copilot/skills/copilot-read-pdf/SKILL.md",
     "copilot/skills/copilot-read-pdf/read-pdf.ps1",
     "copilot/skills/copilot-read-pdf/read-pdf.cmd",
     "copilot/skills/copilot-read-pdf/read-pdf.sh",

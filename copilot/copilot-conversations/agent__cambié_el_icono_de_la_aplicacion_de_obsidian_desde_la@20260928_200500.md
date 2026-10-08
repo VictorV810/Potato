@@ -5,7 +5,7 @@ backendId: opencode
 sessionId: "ses_f16cfd9abffe4QPwiAbJfORlxs"
 agentLabel: "Icono personalizado de Obsidian en barra de tareas"
 lastAccessedAt: 1790674916386
-usage: '{"usedTokens":79277,"contextWindow":200000,"updatedAt":1790766967727}'
+usage: '{"usedTokens":88077,"contextWindow":200000,"updatedAt":1791476836636}'
 tags:
   - copilot-conversation
 ---
@@ -539,3 +539,57 @@ Un detalle para que no te pille de sorpresa: cuando actualices Obsidian, el inst
 
 Y si algún día quieres que el nombre CAT salga también en *Configuración > Aplicaciones* o en la búsqueda de Windows, eso ya es el registro de desinstalación y hay que hacerlo aparte. Dímelo y lo vemos.
 [Timestamp: 2026/09/30 13:16:02]
+
+**user**: hola, quiero cambiar el icono de otra aplicacion que no es obsidian en la barra de tareas, me podrías ayudar para hacerlo? y si es que sí, en cual de las siguientes aplicaciones no tiene pegas para hacerlo? brave, whatsapp, spotify, steam y/o discord
+[Timestamp: 2026/10/08 18:25:02]
+
+**ai**: Claro que sí. Y el mecanismo ya lo tenemos validado con Obsidian: un `.lnk` con `IconLocation` propio y anclado desde el escritorio. Déjame comprobar el estado real de cada una en tu equipo antes de darte el ranking.Sí, te ayudo sin problema — el método ya lo tenemos afinado y probado. Pero **no todas están en la misma situación**, y tu pregunta tiene una respuesta clara.
+
+## Ranking: de "sin pegas" a "con pegas"
+
+### 1. 🟢 Discord — la más fácil de todas
+Tu pin actual **ya usa exactamente este mecanismo**:
+
+```
+Discord.lnk → C:\Users\…\AppData\Local\Discord\Update.exe
+              args: --processStart Discord.exe
+              icon: C:\Users\…\AppData\Local\Discord\app.ico,0
+```
+
+Verifiqué que `Update.exe` existe y que `app.ico` (285 KB) existe. Es el mismo patrón que CAT, ya funcionando en tu equipo. Cero riesgo.
+
+### 2. 🟢 Spotify — idéntico a Obsidian
+`Spotify.exe` existe (`%APPDATA%\Spotify`), sin `.ico` propio, así que crearíamos uno. Se ancla igual que CAT. No hay nada que pueda reventarlo.
+
+### 3. 🟢 Brave — idéntico a Obsidian
+`brave.exe` existe, igual que Spotify. Un detalle sin importancia: Brave lleva varios iconos dentro del `.exe`, pero como apuntamos a nuestro `.ico` propio, da igual.
+
+### 4. 🟡 Steam — funciona, con una advertencia
+`steam.exe` está en `C:\Program Files (x86)\Steam`. Funciona, pero:
+- Steam **se actualiza con mucha frecuencia** y cambia el índice de iconos de su `.exe`.
+- Steam genera sus propios accesos directos.
+
+El anclado aguanta, pero si algún día lo vuelves a anclar desde Steam, vuelve al icono original. Nada grave, solo tenlo presente.
+
+### 5. 🔴 WhatsApp — la única con pegas reales
+
+Es la versión de **Microsoft Store (MSIX)**, no un `.exe` normal:
+
+```
+5319275A.WhatsAppDesktop_2.2638.102.0_x64__cv1g1gvanyjgm
+C:\Program Files\WindowsApps\...
+```
+
+Por qué es distinto:
+- No hay un `.exe` accesible al que apuntar (WindowsApps bloquea el acceso).
+- El icono sale del **manifiesto del paquete**, no de un acceso directo.
+- Cambiarlo de verdad requiere extraer el paquete, editar el `.ico` y **firmarlo de nuevo** → imposible desde fuera.
+
+**Existe un rodeo**: crear el `.lnk` apuntando a `shell:AppsFolder\<AUMID>!App` con `IconLocation` propio. Puede funcionar, pero es más frágil que lo demás y una actualización de la app puede resetearlo. No te lo recomiendo a menos que sea justo WhatsApp lo que quieras cambiar.
+
+---
+
+**Mi recomendación:** hazlo con **Discord** (es el que ya tiene la prueba de que funciona) o con la que más te moleste de Spotify/Brave/Steam. Evita WhatsApp por ahora.
+
+¿Cuál quieres? Y si es alguna de Spotify, Brave o Steam, ¿ya tienes la imagen en `.ico` o la convertimos?
+[Timestamp: 2026/10/08 18:25:02]
