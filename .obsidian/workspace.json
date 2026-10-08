@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Castellano/Sin título.md",
+                "file": "Castellano/1.Variedad discursiva/1. El texto.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sin título"
+              "title": "1. El texto"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 224.5
   },
   "right": {
     "id": "a627640f4d160034",
@@ -225,7 +225,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 547.5
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -245,23 +246,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf88b10c05a5f59c",
+  "active": "7fbd099e0172048b",
   "lastOpenFiles": [
+    "Castellano/1.Variedad discursiva/2. La tipología textual.md",
+    "Castellano/1.Variedad discursiva/1. El texto.md",
+    "Castellano/Conocimiento lingüístico/1. Los niveles de la lengua.md",
+    "Castellano/Conocimiento lingüístico/2. La estructura y formación de las palabras.md",
+    "Castellano/Conocimiento lingüístico/3. Orígenes del léxico castellano.md",
+    "Castellano/Contenidos 1R trimestre.md",
+    "Castellano/Sin título.md",
     "Castellano/Literatura/1. Creación literaria.md",
     "Castellano/Literatura",
     "Castellano/Norma lingüística/1. Repaso de norma lingüística.md",
     "Castellano/Norma lingüística",
-    "Castellano/Conocimiento lingüístico/3. Orígenes del léxico castellano.md",
-    "Castellano/Conocimiento lingüístico/2. La estructura y formación de las palabras.md",
-    "Castellano/Conocimiento lingüístico/1. Los niveles de la lengua.md",
     "Castellano/Conocimiento lingüístico",
-    "Castellano/Contenidos 1R trimestre.md",
-    "Castellano/Variedad discursiva/2. La tipología textual.md",
-    "Castellano/Variedad discursiva/1. El texto.md",
-    "Castellano/Variedad discursiva",
+    "Castellano/1.Variedad discursiva",
     "copilot/copilot-conversations/agent__Puedes_hacer_la_siguiente_estructura_en_la_carpeta_de_Castellano@20261008_174418.md",
     "Història d'Espanya/Història d'Espanya.md",
-    "Castellano/Sin título.md",
     "Castellano",
     "Història d'Espanya/EXC-Antic règim vs Liberalisme.md",
     "Història d'Espanya/1.- La Restauració (1875-1931).md",

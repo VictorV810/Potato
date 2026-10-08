@@ -2,8 +2,8 @@
 
 ## Variedad discursiva
 
-- [[Variedad discursiva/1. El texto|1. El texto]] — p. 43
-- [[Variedad discursiva/2. La tipología textual|2. La tipología textual]] — p. 46
+- [[1. El texto|1. El texto]] — p. 43
+- [[2. La tipología textual|2. La tipología textual]] — p. 46
 
 ## Conocimiento lingüístico
 

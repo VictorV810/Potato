@@ -4,7 +4,7 @@ mode: agent
 backendId: opencode
 sessionId: "ses_ee3d1839affe9VqIQo9CAxSX5p"
 agentLabel: "Estructura de contenidos 1er trimestre Castellano"
-usage: '{"usedTokens":29086,"contextWindow":200000,"updatedAt":1791474886440}'
+usage: '{"usedTokens":30479,"contextWindow":200000,"updatedAt":1791475396928}'
 tags:
   - copilot-conversation
 ---
@@ -85,3 +85,28 @@ Detalles:
 - ⚠️ **Duda en Literatura**: "Géneros literarios" (3.3) y "Métrica" (3.4) venían con numeración doble, así que los he dejado fuera por si cuentan como subapartados... pero por el tema y el *(NO PAU)* de Métrica me da la sensación de que son apartados principales con la numeración descuadrada. **¿Los añado como notas?**
 - El índice **Contenidos 1R trimestre.md** replica tu esquema (secciones + apartados) con enlaces `[[...]]`; si prefieres otra cosa en esa nota (o usar tu `Sin título.md` en su lugar), lo cambio.
 [Timestamp: 2026/10/08 17:44:18]
+
+**user**: borra las propiedades, no me gustan y de paso te pregunto para qué sirven
+[Timestamp: 2026/10/08 18:02:09]
+
+**ai**: Hecho, ya les he borrado el bloque `---` con `paginas:` de las 5 notas que lo tenían (El texto, La tipología textual, Los niveles de la lengua, La estructura y formación de las palabras, Orígenes del léxico castellano). Ahora cada nota empieza directamente por el título.
+
+**¿Para qué sirven las propiedades?** Son los metadatos que van al principio de la nota entre dos `---` (lo que en Obsidian se llama *frontmatter* o campo de propiedades). Ejemplo:
+
+```yaml
+---
+paginas: 43
+tags: examen
+fecha: 2026-10-08
+---
+```
+
+Para qué las pensaba usar yo y en qué te podrían servir a ti:
+
+- **Consultar y ordenar**: permiten tratar las notas como una tabla. Con el plugin Bases (o Dataview) podrías, por ejemplo, ver todas las asignaturas ordenadas por página, o listar "todas las notas con `tags: examen`".
+- **Filtrar búsquedos**: en el buscador de Obsidian puedes filtrar por propiedad (`path:`, `paginas:`...).
+- **Plantillas**: al crear una nota nueva desde una plantilla se rellenan solas.
+- **Datos estructurados**: fechas, estados ("pendiente/estudiado"), puntuaciones... cosas que no son texto corrido.
+
+En tu caso concreto, la propiedad `paginas` guardaba la referencia de la página del libro de texto para que no se perdiera al borrar el texto plano; como no te gustan, esas referencias siguen estando igual en el índice **Contenidos 1R trimestre.md** (como texto normal "— p. 43"). Si también quieres que quite esas páginas de ahí, dímelo y las borro.
+[Timestamp: 2026/10/08 18:02:09]
