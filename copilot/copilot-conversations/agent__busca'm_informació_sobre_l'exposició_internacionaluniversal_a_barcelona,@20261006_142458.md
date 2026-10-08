@@ -24,7 +24,7 @@ tags:
 
 ## Per què és clau per al Modernisme
 
-1. **És la data d'inici tradicional del Modernisme** — justament el que anota la teva nota [[El modernisme]]: 1888 (Exposició) a 1911. La major part de les fonts confirmen aquesta periodització: el Modernisme català "actiu" des de la First Barcelona World Fair (1888) fins a la mort de Joan Maragall (1911).
+1. **És la data d'inici tradicional del Modernisme** — justament el que anota la teva nota [[El Modernisme]]: 1888 (Exposició) a 1911. La major part de les fonts confirmen aquesta periodització: el Modernisme català "actiu" des de la First Barcelona World Fair (1888) fins a la mort de Joan Maragall (1911).
 2. **Va ser el primer aparador d'arquitectura modernista**:
    - El **Castell dels Tres Dragons** (cafè-restaurant de l'Exposició, avui Museu de Zoologia), de **Lluís Domènech i Montaner**, és considerat el **primer exemple d'arquitectura modernista** — una cerca d'un estil propi català a partir de referències medievals i àrabs.
    - **Antoni Gaudí** hi va dissenyar el **pavelló de la Companyia Transatlàntica**.
@@ -40,5 +40,5 @@ L'**Exposició Internacional de 1929** (Montjuïc, plaça d'Espanya) ja cau en l
 
 ---
 
-Vols que afegeixi aquesta informació com a secció nova dins de [[El modernisme]] (per exemple, ampliant la nota de la línia 12), o que ho deixi en un fitxer apart a `outputs/`?
+Vols que afegeixi aquesta informació com a secció nova dins de [[El Modernisme]] (per exemple, ampliant la nota de la línia 12), o que ho deixi en un fitxer apart a `outputs/`?
 [Timestamp: 2026/10/06 14:24:58]
