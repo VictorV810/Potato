@@ -5,7 +5,7 @@ backendId: opencode
 sessionId: "ses_f16cfd9abffe4QPwiAbJfORlxs"
 agentLabel: "Icono personalizado de Obsidian en barra de tareas"
 lastAccessedAt: 1790674916386
-usage: '{"usedTokens":93185,"contextWindow":200000,"updatedAt":1791477428803}'
+usage: '{"usedTokens":99420,"contextWindow":200000,"updatedAt":1791478581829}'
 tags:
   - copilot-conversation
 ---
@@ -646,5 +646,76 @@ Dime **para cuál de las apps** es. No es indiferente:
 **user**: hazlo para spotify, la imagen ya está en formato .ico en el escritorio, se llama "pancakes"
 [Timestamp: 2026/10/08 18:42:20]
 
-**ai**: 
+**ai**: Perfecto, el archivo está en buenas condiciones — mejor incluso que el de Obsidian:
+
+```
+pancakes.ico — 432.254 bytes — 9 tamaños (el de Obsidian tenía 6)
+  16, 24, 32, 48, 64, 72, 96, 128, 256   todos DIB/BMP 32-bit con alfa
+```
+
+Va a funcionar bien. Empiezo.Hecho. El anclado de Spotify ya apunta a tu icono.
+
+## Qué cambié
+
+| | Antes | Ahora |
+|---|---|---|
+| **Icono** | `Spotify.exe,0` | `%APPDATA%\CustomIcons\pancakes.ico,0` |
+| **Target** | `…\Spotify\Spotify.exe` | igual, sin tocar |
+| **AUMID** | ninguno | ninguno (intencionadamente) |
+
+Copié el `.ico` a una carpeta propia, `%APPDATA%\CustomIcons\`, en lugar de dejarlo en el escritorio: así si limpias el escritorio el icono no se rompe. Tu `pancakes.ico` original sigue donde estaba, intacto.
+
+**Sin `AppUserModel.ID`** — es la lección de Obsidian: ponerlo rompía el agrupado y te daba dos botones. Aquí no lo necesita porque solo cambias el icono, no el nombre.
+
+## Comprueba estas tres cosas
+
+1. **¿El icono es el de pancakes?** Pasa el ratón por encima del botón de Spotify en la barra.
+2. **¿Se abre en su propio botón?** Lanza Spotify y comprueba que no salen dos.
+3. **¿El icono sigue siendo el de Spotify o está borroso?** Si es así, es caché de iconos de Windows y lo limpio en un momento.
+
+## Respaldo
+
+```
+%TEMP%\Spotify.lnk.backup
+```
+
+Si algo sale mal, reinicio Explorer y lo devuelvo como estaba.
+
+## Nota sobre Spotify
+
+Al igual que con Obsidian, **cuando Spotify se actualice** puede volver al icono original — en realidad no, en este caso no: el anclado vive en la carpeta de Windows y Spotify no lo toca. El que sí lo rehace es el instalador si vuelves a crear un acceso directo. Si pasa, dímelo y lo repito (son 30 segundos ya con todo probado).
+
+¿Lo ves bien? Y si quieres, te hago lo mismo con el acceso directo del menú Inicio para que esté consistente.
 [Timestamp: 2026/10/08 18:42:20]
+
+**user**: sí, está todo correcto, ya te avisaré si pasa algo
+[Timestamp: 2026/10/08 18:56:07]
+
+**ai**: Perfecto, queda anotado.
+
+Un resumen rápido de todo lo que tenemos configurado, por si lo necesitas más adelante:
+
+| App | Ubicación | Icono |
+|---|---|---|
+| **Obsidian** | Barra de tareas + menú Inicio → `CAT.lnk` | `%APPDATA%\obsidian\icon.ico` |
+| **Obsidian** | Escritorio → `Obsidian.lnk` | `%APPDATA%\obsidian\icon.ico` |
+| **Spotify** | Barra de tareas → `Spotify.lnk` | `%APPDATA%\CustomIcons\pancakes.ico` |
+
+**Respaldos en `%TEMP%`** (los borres cuando hagas limpieza):
+
+```
+CAT.lnk.backup
+StartMenu-Obsidian.lnk.backup
+Spotify.lnk.backup
+CAT-built.lnk, CAT-start.lnk      ← intermedios, descartables ya
+```
+
+**Dos cosas que probablemente vuelvan a aparecer:**
+
+1. Cuando actualices Obsidian, el instalador creará una `Obsidian.lnk` nueva en el menú Inicio → te quedarán *Obsidian* y *CAT* juntas. Se borra la nueva.
+2. Si algún día anclas otra app desde la app en ejecución en vez de arrastrar un `.lnk`, volverá al icono original — es el error de la primera vez con Obsidian.
+
+Y la base que hemos ido validando por el camino: **`IconLocation` cambia el icono, `Title` cambia el nombre, y el `AppUserModel.ID` no se toca** porque rompe el agrupado.
+
+Cuando quieras repetir con Brave, Steam o Discord, ya sabes el camino. ¡Hasta luego!
+[Timestamp: 2026/10/08 18:56:07]
