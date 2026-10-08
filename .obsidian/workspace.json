@@ -240,8 +240,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 418
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -261,8 +260,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b22e40bc06ce1e33",
+  "active": "bf88b10c05a5f59c",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/agent__qué_és_miyo@20261008_143848.md",
+    "copilot/copilot-conversations/agent__ajuda'm_a_fer_la_pregunta_1_si_us_plau@20261008_142618.md",
     "HOME.md",
     "Filosofia/Exàmen plató.md",
     "Català/T2/La Literatura d'Entreguerres.md",
@@ -297,8 +298,6 @@
     "Filosofia/1. Presocràtics.md",
     "Filosofia/2. Sòcrates i els sofistes.md",
     "Filosofia/5. Filosofia Hel·lenística.md",
-    "Història d'Espanya/1.- La Restauració (1875-1931).md",
-    "Història d'Espanya/0.- Precedents.md",
     "Català/T1/IMG-Els tipus de text.png",
     "copilot/copilot-conversations/attachments/copilot-image-405a3e7f584d34dc0346e841be16a66883bfc91997ed56a11bf2b36a5f9d22cd.png"
   ]

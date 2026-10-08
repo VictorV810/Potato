@@ -1,9 +1,10 @@
 ---
-epoch: 1791289498090
+epoch: 1791289498000
 mode: agent
 backendId: opencode
 sessionId: "ses_eeed3d5e6ffe6Dr1KvV67Tld8V"
 agentLabel: "Exposició Universal de Barcelona i el modernisme"
+lastAccessedAt: 1791463042620
 usage: '{"usedTokens":31430,"contextWindow":200000,"updatedAt":1791289916991}'
 tags:
   - copilot-conversation

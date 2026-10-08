@@ -8,11 +8,13 @@ PLATÓ. La República, llibre VII 
   
 
 1. Expliqueu breument (entre seixanta i cent paraules) les idees principals del text i com hi apareixen relacionades. [2 punts] 
-*En aquest fragment pertanyent al llibre VII de la República, Plató hi trobem com a idea principal la idea de bé*
-  
+*En aquest fragment pertanyent al llibre VII de la República, Plató exposa la idea de bé a través del famós al·legoria de la caverna. Compara l'estança de la presó amb el món visible, la llum del foc amb el sol i la pujada a contemplar les coses de dalt amb l'ascensió de l'ànima cap el món intel·ligible. Al cim d'aquest món es troba la idea de bé, causa de tot el bell i recte, que genera la llum i el sol al món visible i la veritat i l'enteniment al món intel·ligible. Per això, qui vulgui actuar assenyadament ha de contemplar-la*
+
+Dani:***En aquest fragment pertanyent al llibre VII de la República, Plató comença comparant el món idels sentits (visible) amb una presó i el coneixement amb un procés d'ascensió cap al món intel·ligible.
+L'***
 
 2. Expliqueu breument (entre cinc i vint paraules en cada cas) el significat que tenen en el text el mot i l’expressió següents: [1 punt] 
 
-a) «ànima» 
+a) «ànima»  *Cosa atrapada dins d'un recipient, el cos humà.*
 
-b) «món visible»
+b) «món visible» *el món físic, on no tot és perfecte i estem tots els humans*.
