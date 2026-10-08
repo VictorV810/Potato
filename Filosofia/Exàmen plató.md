@@ -11,7 +11,7 @@ PLATÓ. La República, llibre VII 
 *En aquest fragment pertanyent al llibre VII de la República, Plató exposa la idea de bé a través del famós al·legoria de la caverna. Compara l'estança de la presó amb el món visible, la llum del foc amb el sol i la pujada a contemplar les coses de dalt amb l'ascensió de l'ànima cap el món intel·ligible. Al cim d'aquest món es troba la idea de bé, causa de tot el bell i recte, que genera la llum i el sol al món visible i la veritat i l'enteniment al món intel·ligible. Per això, qui vulgui actuar assenyadament ha de contemplar-la*
 
 Dani:***En aquest fragment pertanyent al llibre VII de la República, Plató comença comparant el món idels sentits (visible) amb una presó i el coneixement amb un procés d'ascensió cap al món intel·ligible.
-L'***
+L'últim grau de coneixement (noesi) és la contemplació de la idea de bé que Plató compara amb el sol i defineix com la idea sense la qual les altres no existirien.***
 
 2. Expliqueu breument (entre cinc i vint paraules en cada cas) el significat que tenen en el text el mot i l’expressió següents: [1 punt] 
 
