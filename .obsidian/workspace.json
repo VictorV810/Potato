@@ -13,28 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/3. Plató.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. Plató"
-            }
-          },
-          {
-            "id": "4fcb5c33c23892ea",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Drawing 2026-10-07 12.10.31.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-10-07 12.10.31.excalidraw"
+              "title": "HOME"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -55,7 +42,7 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
@@ -112,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Excalidraw/Drawing 2026-10-07 12.10.31.excalidraw.md",
+                "file": "Filosofia/3. Plató.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -258,10 +245,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4fcb5c33c23892ea",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "Filosofia/3. Plató.md",
-    "Excalidraw/Drawing 2026-10-07 12.10.31.excalidraw.md",
+    "Filosofia/FILOSOFIA 2 BAT.md",
+    "Filosofia/Pàgines de filosofia.md",
+    "Filosofia/EXC-Filo/EXC-Fragments de La República de Plató.md",
     "Filosofia/4. Aristòtil.md",
     "HOME.md",
     "Català/T2/El modernisme.md",
@@ -291,11 +280,9 @@
     "Història d'Espanya/1.- La Restauració (1875-1931).md",
     "Història d'Espanya/0.- Precedents.md",
     "copilot/copilot-conversations/agent__eres_el_opencode_que_tengo_instalado_al_ordenador_o_un@20260930_131749.md",
-    "Filosofia/FILOSOFIA 2 BAT.md",
     "Filosofia/EXC-Filo/Isomorfisme.md",
     "Filosofia/EXC-Filo/EXC-Les parts de l'anima.md",
     "Filosofia/EXC-Filo/EXC-Esquema Plató.md",
-    "Filosofia/EXC-Filo/EXC-linea de temps.md",
     "Català/T1/IMG-Els tipus de text.png",
     "copilot/copilot-conversations/attachments/copilot-image-405a3e7f584d34dc0346e841be16a66883bfc91997ed56a11bf2b36a5f9d22cd.png"
   ]
