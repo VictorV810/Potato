@@ -1,0 +1,5 @@
+ - Para que un texto sea coherente y comprensible debe de cumplir una serie de reglas:
+	- **No contradicción:** Ningún enunciado puede contradecir el contenido expresado en enunciados anteriores, ni implícita ni explícitamente.
+	- **Repetición:** Algunos elementos relacionados con el tema deben reiterarse a lo largo del texto.
+	- **Relación:** Todos los enunciados del texto deben tener una relación con el tema central, es decir, no podemos desviarnos del tema introduciendo informaciones que tengan poca o ninguna relación con el propósito del texto.
+	- **Progresión:** La información se organiza como un proceso cuyo producto final es el texto. Debe haber una progresión temática (debe haber un equilibrio entre la información conocida o presentada previamente y la información nueva) y hay que evitar los detalles no pertinentes. 
