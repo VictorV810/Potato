@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Castellano/1.Variedad discursiva/Cohesión.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cohesión"
+              "title": "HOME"
             }
           }
         ]
@@ -248,12 +248,13 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Castellano/1.Variedad discursiva/Cohesión.md",
     "Castellano/1.Variedad discursiva/Coherencia.md",
     "Castellano/1.Variedad discursiva/1. El texto.md",
+    "Català/T1/1.- La comunicació.md",
     "HOME.md",
     "Castellano/1.Variedad discursiva/Adecuación.md",
     "Castellano/1.Variedad discursiva/Corrección.md",
-    "Castellano/1.Variedad discursiva/Cohesión.md",
     "Castellano/1.Variedad discursiva/2. La tipología textual.md",
     "copilot/copilot-conversations/agent__linkeame_estos_4_apartados_con_el_del_obsidian_porfavot@20261008_190023.md",
     "copilot/copilot-conversations/agent__no_hace_falta_que_veas_el_imagen,_conviértemelo_en_un@20261008_181844.md",
@@ -279,7 +280,6 @@
     "Català/T2/2.- El Noucentisme.md",
     "Català/T2/4.- La Literatura d'Entreguerres.md",
     "Català/T2/3.- Les Avantguardes.md",
-    "Català/T2/1.- El Modernisme.md",
     "copilot/skills/copilot-read-pdf/read-pdf.ps1",
     "copilot/skills/copilot-read-pdf/read-pdf.cmd",
     "copilot/skills/copilot-read-pdf/read-pdf.sh",

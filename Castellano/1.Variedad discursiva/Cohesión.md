@@ -7,3 +7,11 @@
 	- **Estructuradores:** *a continuación; por ejemplo; a propósito; dicho esto...* 
 
 ## Procedimientos 
+- Para poder cohesionar un texto existen tres tipos de procedimientos:
+	- Gramaticales o de referencia
+		- Deixis
+		- Anáfora 
+		- Catáfora
+		- Elipsis
+	- Sustitución léxico-semántica
+	- De conexión
