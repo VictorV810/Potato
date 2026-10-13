@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Joan Puig i Ferreter, Aigües Encantades.md",
+                "file": "Català/T2/Joan Puig i Ferreter, Aigües Encantades.md",
                 "mode": "source",
                 "source": false
               },
@@ -98,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 224.5,
-    "collapsed": true
+    "width": 224.5
   },
   "right": {
     "id": "a627640f4d160034",
@@ -262,10 +261,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3abb9dc23af64fdc",
+  "active": "c6a29f338607b9cb",
   "lastOpenFiles": [
     "HOME.md",
-    "Joan Puig i Ferreter, Aigües Encantades.md",
+    "Català/T2/Joan Puig i Ferreter, Aigües Encantades.md",
     "Castellano/1.Variedad discursiva/Cohesión.md",
     "Castellano/1.Variedad discursiva/Coherencia.md",
     "Castellano/1.Variedad discursiva/1. El texto.md",
