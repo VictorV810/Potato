@@ -521,6 +521,15 @@
       },
       "configuredModelId": "e4899446-3a0c-47fc-9f02-b6f06da2b6e8",
       "configuredAt": 1791473208726
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/cat-jam-free",
+        "displayName": "opencode/Cat Jam Free"
+      },
+      "configuredModelId": "1424e638-9110-481d-a892-63a4e2b83a28",
+      "configuredAt": 1791892283487
     }
   ],
   "backends": {
