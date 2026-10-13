@@ -28,4 +28,12 @@
 
 ### 3.2. Estructura i tema
 - Tres actes sense escenes, però que es poden intuir.
-- Llargues acotacions espaciotemporals
+- Llargues acotacions espaciotemporals a l'inici primer i al segon actes, al tercer ja no cal.
+- Cada acte forma una part narrativa.
+- L'acció se situa en un poble petit, de secà, pobre i amb uns gorgs dedicats a la Verge on la gent hi pren banys per curar-se.
+- L'obra comença amb un equilibri imposat pel poder, Pere Amat.
+- L'equilibri es trenca per l'actitud de Cecilía i el Foraster, que representen dos nivells, el personal i col·lectiu.
+- Cecília estructura les dues revoltes i tota l'obra.
+- Es creen dos bàndols: ciència-superstició, camp-ciutat, joventut-adult, anarquisme-poder... Els personatges s'hi situen.
+- El paper de la natura: El Modernisme vol una natura descontrolada, però aquí la natura s'ha de sotmetre a la ciència i és el món tradicional qui aposta per una natura mística.
+
