@@ -4,7 +4,7 @@ mode: agent
 backendId: opencode
 sessionId: "ses_ec505b568ffe3FtvzXqxRjuBfh"
 agentLabel: "<tool_call><function=Glob><parameter=pattern>Català/T1/*.md</parameter></function></tool_call><to..."
-usage: '{"usedTokens":22051,"contextWindow":200000,"updatedAt":1791991444033}'
+usage: '{"usedTokens":65894,"contextWindow":200000,"updatedAt":1791992117700}'
 tags:
   - copilot-conversation
 ---
@@ -150,3 +150,62 @@ No és només ortografia. Tipus d'errors:
 
 Vols que **desi aquest resum com a nota** al vault (per exemple a `Català/T1/Resum T1.md`)? I si em passes les dues taules en text, les incorporo.
 [Timestamp: 2026/10/14 17:22:19]
+
+**user**: doncs com et puc passar les imatges?
+[Timestamp: 2026/10/14 17:25:11]
+
+**ai**: Bona pregunta. El problema és que **el model que faig servir no accepta imatges de cap mena**, així que encara que me les adjuntis al missatge no les podré veure. Deixa'm provar si puc treure'n el text automàticament amb l'OCR del Windows:L'OCR del Windows ha trobat l'enginy (es-ES) però ha fallat en algun pas. Deixa'm veure l'error exacte:El problema és l'**à de "Català"**: PowerShell 5.1 llegeix el fitxer mal codificat. Ho resolc evitant accents al script:L'OCR ha funcionat! El text és llarg i se m'ha truncat. El torno a formatar per llegir-lo sencer:L'OCR ha anat bé però **barreja les columnes de les taules**. Deixa'm treure'n les coordenades de cada paraula per poder reconstruir files i columnes correctament:Perfecte, ja tinc les coordenades. Ara ho proceso per separat per a cada imatge per reconstruir les taules correctament:No cal que m'enviïs res al final: **he tret el text de les dues imatges sol** fent servir l'OCR del Windows (és possible que ni t'hagués servit adjuntar-les al missatge, perquè el model que faig servir no accepta imatges). El procés ha sigut: OCR → coordenades de cada paraula → reconstrucció de files i columnes. Aquí tens les dues taules recuperades:
+
+---
+
+## 📊 Taula 1: Elements i funcions de la comunicació
+
+*(de `IMG-Elements i funcions de la comunicació.png`)*
+
+### Elements
+
+| Element | Definició |
+|---|---|
+| **Emissor** | Qui codifica el missatge amb una intenció determinada |
+| **Receptor** | Qui rep, descodifica i interpreta el missatge |
+| **Missatge** | Informació mitjançant signes |
+| **Referent** | Realitat de què tracta el missatge |
+| **Canal** | Via de transport del missatge: tradicionalment, la veu o el paper; modernament també la televisió, la ràdio, internet, etc. |
+| **Codi** | Conjunt de signes i de regles comunes per construir el missatge, compartit per l'emissor i el receptor (el català, el gallec, el castellà, etc.) |
+
+### Funcions del llenguatge (per element)
+
+| Element | Funció (sinònims) | Intenció de l'emissor | Exemple | Gèneres textuals |
+|---|---|---|---|---|
+| Emissor | **Emotiva** (o expressiva) | Opinar o manifestar els seus sentiments, les seves idees | Llenguatge valoratiu, connotatiu: *«... és molt simpàtic»* ⚠️; interjeccions d'alegria (ui!), de dolor (ai!, oi!) | Dietari personal, poesia, missatges ⚠️, lírica, crítica d'art, cartes subjectius d'amor |
+| Receptor | **D'incitació** (persuasiva, apel·lativa o conativa) | Influir sobre el receptor, sobre la opinió o conducta | Imperatiu: *«Fes-hi!»* ⚠️; vocatiu (quan cridem algú): *Núria!*; interjeccions d'alerta *(Compte!)* | Publicitari, article d'opinió, discurs polític |
+| Missatge | **Estètica** (o poètica) | Cridar l'atenció sobre la forma del missatge, creant bellesa o estranyesa | Figures estilístiques (ex. una frase amb al·literació de *p* i *ll*) ⚠️ | Literatura (poesia, narració, teatre...), publicitat, jocs de mots |
+| Referent | **Informativa** (referencial o representativa) | Informar objectivament sobre la realitat | Textos neutres, denotatius, sense traces ni de l'emissor ni del receptor; *«el sol s'ha posat a les 19.05 h»* ⚠️ | Article de diccionari, currículum, informe, objectius, resum d'un text, acta |
+| Canal | **De contacte** (o fàtica) | Obrir o tancar el canal o verificar si es manté obert | *«Hola!»*, *«Què em sents?»*, *«Em segueixes?»* | Diàleg o conversa (en certs moments) |
+| Codi | **Metalingüística** | Analitzar o aclarir aspectes del codi mateix | *«Què has dit?»*, *«"avortar" s'escriu amb v baixa»* ⚠️ | Text gramatical, aclariments sobre significats o significants |
+
+> ⚠️ Els exemples de la columna "Exemple" han quedat una mica barrejats per l'OCR (la imatge té moltes lletres estilizades). El sentit general és correcte, però si vols la redacció exacta, revisa'ls al apunt.
+
+---
+
+## 📊 Taula 2: Els tipus de text
+
+*(de `IMG-Els tipus de text.png` — aquesta ha sortit força neta)*
+
+| Tipus | Intenció | Estructura | Trets lingüístics bàsics | Gèneres (predominants) |
+|---|---|---|---|---|
+| **Descripció** | Dir com és una persona (física o psicològicament), un objecte, un lloc, un ambient, etc. | Ordenació en l'espai: de més general a més concret; de dalt a baix, d'esquerra a dreta, etc. | Abundància de verbs en present o en imperfet; verbs *ser, estar, tenir*...; abundància de noms amb els seus complements (adjectius...) | Retrat, avís sobre una persona o animal desapareguts, guia turística, inventari, testament |
+| **Narració** | Dir què fa o què passa: relata fets i accions | Ordenació en el temps; organització en **plantejament, nus i desenllaç** | Sovint verbs en passat i d'acció | Conte, novel·la, rondalla, còmic, acudit, notícia, biografia, crònica |
+| **Explicació** (o exposició) | Dir què és un concepte, informar-ne perquè s'entengui | Organització tripartida (**introducció, desenvolupament i conclusió**), amb presentació lògica i jerarquitzada de les idees | Sovint verbs atributius (*ser, estar*...); connectors lògics (causa, conseqüència...) | Fullet explicatiu, article de diccionari o d'enciclopèdia, llibre de text, examen, ponència, article científic |
+| **Argumentació** | Dir què opina algú sobre un tema per a convencer algú altre | Organització tripartida com l'explicació, però amb **tesi, arguments i contraarguments** | Verbs com *opinar, pensar, creure*...; connectors lògics | Carta al director/ra, article d'opinió, comentari crític, debat, text oratori (míting, arenga, sermó...), plec de càrrec o de descàrrec |
+| **Predicció** | Predir: dir què passarà o com serà | Ordenació per temes i cronològica, no jeràrquica | Verbs en futur (i condicional); construccions amb *potser*... | Previsió (meteorològica, econòmica...), profecia, horòscop |
+| **Instrucció** | Dir com s'ha de fer (dirigir, ordenar, aconsellar...) | Ordenació lògica i cronològica | Verbs en imperatiu, perífrasis d'obligació | Recepta culinària, manual d'ús d'un aparell |
+| **Conversa** | Construir un text entre dues o més persones amb intencions diverses: preguntar, agrair, prometre, excusar-se, amenaçar... | Organització tripartida: **inici, torns de paraula i cloenda** | Totes les modalitats (declarativa, interrogativa, exclamativa...) | Conversa (cara a cara, telefònica...), tertúlia, entrevista, interrogatori, diàleg (teatral, novel·lístic), xat |
+| **Text retòric** | Usar la llengua per a crear bellesa i aconseguir efectes (gaudi, humor, entreteniment) | Estructures molt variades (de vegades molt rígides, com certes formes poètiques: sonet, tanka...) | Ús freqüent de figures retòriques (símil, metàfora, metonímia, jocs de paraules...) | Text literari (sobretot el poètic), endevinalla, embarbussament, eslógan publicitari |
+
+---
+
+✅ Amb això ja tinc **tota** la informació del Tema 1: els 4 apunts + les dues taules + l'Excalidraw. Els fitxers intermedis de l'OCR els he deixat a `outputs/` (esborra'ls si no els vols).
+
+Vols que munti el **resum complet en una sola nota** (per exemple `Català/T1/Resum T1.md`) amb tot integrat?
+[Timestamp: 2026/10/14 17:25:11]

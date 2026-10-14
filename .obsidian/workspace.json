@@ -13,15 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Català/T1/1.- La comunicació.md",
+                "file": "Català/T1/2.- El text.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.- La comunicació"
+              "title": "2.- El text"
+            }
+          },
+          {
+            "id": "ad2ca7d3a2a3f4ff",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -245,13 +256,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf88b10c05a5f59c",
+  "active": "ad2ca7d3a2a3f4ff",
   "lastOpenFiles": [
+    "outputs/rows-IMG-Elements-i-funcions-de-la-comunicaci-png.txt",
+    "outputs/rows-IMG-Els-tipus-de-text-png.txt",
+    "outputs/ocr-rows.txt",
+    "outputs/ocr-rows.ps1",
+    "outputs/ocr-words.txt",
+    "outputs/ocr-words.ps1",
+    "Català/T1/2.- El text.md",
+    "outputs/ocr-result.txt",
+    "outputs/ocr-taulas.ps1",
+    "outputs",
+    "Català/T1/3.- Les propietats del text.md",
+    "Català/T1/1.- La comunicació.md",
     "copilot/copilot-conversations/agent__Em_pots_fer_un_resum_per_l'examen_de_català_Si@20261014_172219.md",
     "Català/T1/4.- Tipologies textuals.md",
-    "Català/T1/3.- Les propietats del text.md",
-    "Català/T1/2.- El text.md",
-    "Català/T1/1.- La comunicació.md",
     "Català/T1/_TEMA 1-La comunicació i el text.md",
     "Català/T1/EXC-Funcions del llenguatge.md",
     "Català/T1/IMG-Elements i funcions de la comunicació.png",
@@ -264,16 +284,8 @@
     "copilot/skills/miyo-search/SKILL.md",
     "copilot/skills/miyo-search/miyo-search.cmd",
     "copilot/skills/miyo-search/miyo-search.sh",
-    "copilot/skills/miyo-search",
     "copilot/skills/copilot-fetch-x/SKILL.md",
-    "copilot/skills/copilot-fetch-x/fetch-x.ps1",
-    "copilot/skills/copilot-fetch-x/fetch-x.cmd",
-    "copilot/skills/copilot-fetch-x/fetch-x.sh",
-    "copilot/skills/copilot-fetch-x",
     "copilot/skills/copilot-youtube-transcript/SKILL.md",
-    "copilot/skills/copilot-youtube-transcript/youtube-transcript.ps1",
-    "copilot/skills/copilot-youtube-transcript/youtube-transcript.cmd",
-    "copilot/skills/copilot-youtube-transcript/youtube-transcript.sh",
     "copilot/skills/copilot-read-pdf/SKILL.md",
     "copilot/skills/copilot-web-fetch/SKILL.md",
     "copilot/skills/copilot-web-search/SKILL.md",
@@ -285,7 +297,6 @@
     "Castellano/1.Variedad discursiva/Adecuación.md",
     "Castellano/1.Variedad discursiva/Corrección.md",
     "Castellano/1.Variedad discursiva/2. La tipología textual.md",
-    "copilot/copilot-conversations/agent__linkeame_estos_4_apartados_con_el_del_obsidian_porfavot@20261008_190023.md",
     "copilot/copilot-conversations/attachments/copilot-image-a4d1120bc91de6ce29a956d32facaec06131b3d51b02216cc6519250299894e7.png",
     "copilot/copilot-conversations/attachments/copilot-image-405a3e7f584d34dc0346e841be16a66883bfc91997ed56a11bf2b36a5f9d22cd.png"
   ]
