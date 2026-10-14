@@ -11,11 +11,21 @@ PLATÓ. La República, llibre VII 
 
 *En aquest fragment pertanyent al llibre VII de la República, Plató exposa la idea de bé a través del famós al·legoria de la caverna. Compara l'estança de la presó amb el món visible, la llum del foc amb el sol i la pujada a contemplar les coses de dalt amb l'ascensió de l'ànima cap el món intel·ligible. Al cim d'aquest món es troba la idea de bé, causa de tot el bell i recte, que genera la llum i el sol al món visible i la veritat i l'enteniment al món intel·ligible. Per això, qui vulgui actuar assenyadament ha de contemplar-la*
 
-Segons el professor:***En aquest fragment pertanyent al llibre VII de la República, Plató comença comparant el món idels sentits (visible) amb una presó i el coneixement amb un procés d'ascensió cap al món intel·ligible.
+Segons el professor:***En aquest fragment pertanyent al llibre VII de la República, Plató comença comparant el món dels sentits (visible) amb una presó i el coneixement amb un procés d'ascensió cap al món intel·ligible.
 L'últim grau de coneixement (noesi) és la contemplació de la idea de bé que Plató compara amb el sol i defineix com la idea sense la qual les altres no existirien.***
 
 2. Expliqueu breument (entre cinc i vint paraules en cada cas) el significat que tenen en el text el mot i l’expressió següents: [1 punt] 
 
 a) «ànima»  *Cosa atrapada dins d'un recipient, el cos humà.*
+correcció: 
+***-Part de l'ésser capaç d'ascendir al món que pertany: l'intel·ligible***.
+***-Part de l'ésser capaç de conèixer.***
 
 b) «món visible» *el món físic, on no tot és perfecte i estem tots els humans*.
+correcció:
+***-Realitat menys perfecte, oposada a les idees.***
+***-La realitat que es capta a través dels sentits. Condueix al grau més baix més baix de coneixement (doxa).***
+
+
+3. Expliqueu el sentit i la justificació, segons Plató, de la frase següent del text: «al cim del món cognoscible, i encara amb un gran esforç, s’hi veu la idea del bé.» (En la resposta, us heu de referir als aspectes del pensament de Plató que siguin pertinents, encara que no apareguin explícitament en el text.) [3 punts]
+
