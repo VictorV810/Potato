@@ -163,13 +163,3 @@ Un text no és correcte només perquè no tingui faltes d'ortografia. Altres err
 | **Text retòric**             | Usar la llengua per a crear bellesa i aconseguir determinats efectes (gaudi, humor, entreteniment...)                             | Estructures molt variades (de vegades molt rígides, com certes formes poètiques: sonet, tanka...)                       | Ús freqüent de figures retòriques (símil, metàfora, metonímia, jocs de paraules...)                                                        | Text literari (sobretot el poètic), endevinalla, embarbussament, eslògan publicitari                                                    |
 
 ---
-
-## Apunts del tema
-
-- [[1.- La comunicació]]
-- [[2.- El text]]
-- [[3.- Les propietats del text]]
-- [[4.- Tipologies textuals]]
-
-> [!note] Sobre aquest resum
-> Les taules d'«Elements i funcions de la comunicació» i «Els tipus de text» s'han reconstruït a partir de les imatges dels apunts mitjançant OCR. Els ⚠️ indiquen exemples on la lectura automàtica pot haver introduït errors: val la pena comprovar-los amb la imatge original.
