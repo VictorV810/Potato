@@ -30,7 +30,6 @@
   "defaultSaveFolder": "copilot/copilot-conversations",
   "defaultConversationTag": "copilot-conversation",
   "autosaveChat": true,
-  "autoAddActiveContentToContext": true,
   "defaultOpenArea": "view",
   "defaultSendShortcut": "shift+enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
@@ -331,7 +330,7 @@
   "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
   "inlineEditCommands": [],
   "projectList": [],
-  "lastDismissedVersion": "4.0.12",
+  "lastDismissedVersion": "4.0.14",
   "lastShownStartupVersion": "4.0.14",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
@@ -340,6 +339,7 @@
   "enableMiyo": true,
   "enableMiyoSearchSkill": true,
   "miyoSearchAll": false,
+  "miyoExtraSearchFolders": [],
   "relevantNotesLiveUpdate": true,
   "miyoServerUrl": "",
   "selfHostSearchProvider": "firecrawl",
@@ -714,6 +714,7 @@
       "minimax-m3"
     ]
   },
+  "autoAddActiveContentToContext": true,
   "autoIncludeTextSelection": false,
   "autoAddSelectionToContext": false,
   "autonomousAgentMaxIterations": 4,

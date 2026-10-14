@@ -27,7 +27,29 @@ case "${COPILOT_MIYO_SEARCH_SCOPE:-current}" in
     ;;
   current)
     [ -n "${COPILOT_MIYO_SEARCH_FOLDER:-}" ] || die "Miyo search could not enforce Current vault scope because the active vault identity is missing. Do not retry or run an unrestricted search." 4
-    OUT=$("$MIYO" search "$QUERY" -n 10 --folder "$COPILOT_MIYO_SEARCH_FOLDER" --json 2>&1) || die "Miyo search could not enforce Current vault scope. Update Miyo, open it, and retry. Do not run an unrestricted search. Details: $OUT" 1
+    # Ticked folders go first and the vault last, because a Miyo that searches one
+    # folder keeps only the last --folder. No folder name contains "/".
+    # https://github.com/logancyang/obsidian-copilot/issues/3508
+    set -f
+    IFS=/
+    set --
+    for NAME in ${COPILOT_MIYO_SEARCH_EXTRA_FOLDERS:-}; do
+      [ -z "$NAME" ] || set -- "$@" --folder "$NAME"
+    done
+    unset IFS
+    set +f
+    OUT=$("$MIYO" search "$QUERY" -n 10 "$@" --folder "$COPILOT_MIYO_SEARCH_FOLDER" --json 2>&1)
+    STATUS=$?
+    # A ticked folder this Miyo lacks fails the whole search, so retry with the vault alone.
+    # https://github.com/logancyang/obsidian-copilot/issues/3508
+    if [ "$STATUS" -ne 0 ] && [ $# -gt 0 ]; then
+      SKIPPED=$OUT
+      OUT=$("$MIYO" search "$QUERY" -n 10 --folder "$COPILOT_MIYO_SEARCH_FOLDER" --json 2>&1)
+      STATUS=$?
+      [ "$STATUS" -ne 0 ] || printf '%s
+' "Miyo search skipped the extra Miyo folders ticked in Copilot settings and searched only the active vault. Details: $SKIPPED" >&2
+    fi
+    [ "$STATUS" -eq 0 ] || die "Miyo search could not enforce Current vault scope. Update Miyo, open it, and retry. Do not run an unrestricted search. Details: $OUT" 1
     ;;
   *)
     die "Miyo search received an invalid Search scope. Do not retry or run an unrestricted search." 4

@@ -3,7 +3,7 @@ name: miyo-search
 description: Semantic (meaning-based) search over the user's Obsidian vault via the local Miyo app. For any vault-search intent, use it when builtin grep search is too slow or doesn't surface enough relevant notes, or when the user explicitly asks for Miyo search. Needs the Miyo desktop app installed and running.
 metadata:
   copilot-enabled-agents: opencode, claude, codex
-  copilot-builtin-version: "4"
+  copilot-builtin-version: "5"
 ---
 
 # Miyo vault search
@@ -53,7 +53,8 @@ unavailable. Read the JSON straight from stdout; do not pipe it through other
 tools (no `jq`, no `|`).
 
 Search scope comes from Copilot settings. **Current vault** applies Miyo's exact
-folder boundary for the active vault, including from Project chats.
+folder boundary for the active vault and any other Miyo folders ticked in Copilot
+settings, including from Project chats.
 **Unrestricted** searches every folder registered with Miyo.
 
 ## Reading the results
