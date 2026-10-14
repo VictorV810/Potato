@@ -37,3 +37,13 @@
 - Es creen dos bàndols: ciència-superstició, camp-ciutat, joventut-adult, anarquisme-poder... Els personatges s'hi situen.
 - El paper de la natura: El Modernisme vol una natura descontrolada, però aquí la natura s'ha de sotmetre a la ciència i és el món tradicional qui aposta per una natura mística.
 
+### 3.3. Acte I
+- Interior de la casa dels Amat (acotació inicial).
+- Cecília està a casa dels pares per vacances. Arriba el mestre Vergés i conversen sobre la festivitat, les supersticions i el món modern.
+- Arriben els pares de Cecília, Pere Amat i Juliana, i comença una forta discussió on es barregen elements (tutela, modernitat, ciutat, coneixement...).
+- Hi ha un Foraster al poble amb idees avançades i que qüestionen l'ordre. Les autoritats discuteixen si cal o no deixar-lo parlar en públic.
+- Cecília el coneix i se'n va a buscar-lo, l'abraça i li fa un petó.
+- Llavors, el mossèn que havia estat conciliador, recrimina a Juliana el poc control que ha tingut amb la filla. Els pares se'n lamenten, fins i tot, Amat la rebutja com a filla. Juliana plora i el mossèn intenta asserenar els ànims.
+- l'acte s'acaba amb el rebuig d'Amat a Cecília.
+
+
