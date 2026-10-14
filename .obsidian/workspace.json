@@ -13,26 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Català/T1/2.- El text.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.- El text"
-            }
-          },
-          {
-            "id": "ad2ca7d3a2a3f4ff",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "HOME"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -256,7 +245,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ad2ca7d3a2a3f4ff",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "outputs/rows-IMG-Elements-i-funcions-de-la-comunicaci-png.txt",
     "outputs/rows-IMG-Els-tipus-de-text-png.txt",
