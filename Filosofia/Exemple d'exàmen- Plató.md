@@ -29,5 +29,8 @@ correcció:
 
 3. Expliqueu el sentit i la justificació, segons Plató, de la frase següent del text: «al cim del món cognoscible, i encara amb un gran esforç, s’hi veu la idea del bé.» (En la resposta, us heu de referir als aspectes del pensament de Plató que siguin pertinents, encara que no apareguin explícitament en el text.) [3 punts]
 *Plató fa aquesta afirmació perquè considera que el procés de coneixement és el pas de la doxa (l'opinió a la que ens mena (porta) el món sensible) a l'episteme (el coneixement racional). L'últim pas d'aquest procés -que és del que ens parla aquest fragment- és la contemptació de la idea de Bé. Representada pel sol de fora la caverna és la idea mare, sense la qual les altres no poden existir.
-Per entendre aquesta resposta hauriem de començar*
+Per entendre aquesta resposta hauriem de començar analitzant el dualisme ontològic de Plató (...)*
+On ell distingeix 2 tipus de realitats, el món intel·ligible, on es troben les idees, la forma de les coses sensibles.
+
+*(...) El dualisme anterior està directament relacionat amb el dualisme epistemològic*
 
