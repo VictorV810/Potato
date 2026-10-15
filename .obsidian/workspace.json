@@ -225,7 +225,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 448
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -247,12 +248,12 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Català/T1/1.- La comunicació.md",
     "HOME.md",
     "Tema i rema.md",
     "Català/T1/3.- Les propietats del text.md",
     "copilot/copilot-conversations/agent__El_text_té_progressió_temàtica,_això_és_que_avança_sense@20261015_091520.md",
     "Català/T1/Resum T1.md",
-    "Català/T1/1.- La comunicació.md",
     "Català/T1/_TEMA 1-La comunicació i el text.md",
     "outputs/format-tables.ps1",
     "outputs/rows-IMG-Elements-i-funcions-de-la-comunicaci-png.txt",
