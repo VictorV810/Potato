@@ -503,6 +503,15 @@
       },
       "configuredModelId": "1424e638-9110-481d-a892-63a4e2b83a28",
       "configuredAt": 1791892283487
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/deepseek-v4.1-flash-free",
+        "displayName": "opencode/DeepSeek V4.1 Flash Free"
+      },
+      "configuredModelId": "dde08b7f-7ad7-40cf-b412-05506acc1774",
+      "configuredAt": 1792051357723
     }
   ],
   "backends": {
