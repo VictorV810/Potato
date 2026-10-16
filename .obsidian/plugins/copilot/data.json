@@ -489,29 +489,47 @@
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
-        "id": "opencode/step-5-preview-free",
-        "displayName": "opencode/Step 5 Preview Free"
-      },
-      "configuredModelId": "e4899446-3a0c-47fc-9f02-b6f06da2b6e8",
-      "configuredAt": 1791473208726
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
-        "id": "opencode/cat-jam-free",
-        "displayName": "opencode/Cat Jam Free"
-      },
-      "configuredModelId": "1424e638-9110-481d-a892-63a4e2b83a28",
-      "configuredAt": 1791892283487
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
         "id": "opencode/deepseek-v4.1-flash-free",
         "displayName": "opencode/DeepSeek V4.1 Flash Free"
       },
       "configuredModelId": "dde08b7f-7ad7-40cf-b412-05506acc1774",
       "configuredAt": 1792051357723
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/beam-free",
+        "displayName": "opencode/Beam Free"
+      },
+      "configuredModelId": "7cee983f-54ad-4dac-8952-382e5d75f380",
+      "configuredAt": 1792165094633
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/glm-5.3-flash-free",
+        "displayName": "opencode/GLM-5.3-Flash Free"
+      },
+      "configuredModelId": "96a374bb-4da0-4844-b83d-9c5bcbf46a8e",
+      "configuredAt": 1792165094634
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/ll-alpha-free",
+        "displayName": "opencode/LL Alpha Free"
+      },
+      "configuredModelId": "20a9b056-e9f2-44b0-adf8-0a619cbf9eef",
+      "configuredAt": 1792165094635
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/nemotron-3.5-super-vl-free",
+        "displayName": "opencode/Nemotron 3.5 Super VL Free"
+      },
+      "configuredModelId": "56d601ab-1fbf-4949-925a-66824ea388c4",
+      "configuredAt": 1792165094635
     }
   ],
   "backends": {
