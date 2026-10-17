@@ -225,8 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 264.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -248,6 +247,7 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/agent__no_puedo_combinar_el_subrayado_con_la_negrita@20261017_183830.md",
     "Castellano/1.Variedad discursiva/1. El texto.md",
     "Castellano/1.Variedad discursiva/Coherencia.md",
     "Castellano/1.Variedad discursiva/Cohesión.md",
@@ -284,7 +284,6 @@
     "Filosofia/3. Plató.md",
     "Català/T1/1.- La comunicació.md",
     "Tema i rema.md",
-    "Català/T1/3.- Les propietats del text.md",
     "Català/T1/IMG-Elements i funcions de la comunicació.png",
     "Elements i funcions de la comunicació.png",
     "Català/T1/IMG-Els tipus de text.png",
