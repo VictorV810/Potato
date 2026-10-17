@@ -15,3 +15,15 @@
 		- Elipsis
 	- Sustitución léxico-semántica
 	- De conexión
+
+### Deixis
+- Mecanismo por el que un elemento del texto se refiere a otro del contexto situacional o extralingüístico.
+- Son pronombres, adverbios, determinantes posesivos, demostrativos... y sirven para señalar la persona, el lugar, el tiempo u otra circunstancia, tomando siempre como referencia al emisor.
+- Ej: *<u>Aquí</u> se está muy bien. <u>Yo</u> soy aragonés.*
+
+> (IMPORTANTE: Cambian de significado en función de quién los pronuncie y en qué lugar y momento).
+
+### Anáfora
+- Propiedad que tienen algunos pronombres, determinantes y adverbios para reproducir un elemento mencionado con **anterioridad** (antecedente o referente).
+- Ej: Pilar y Antonio se conocieron en París. Él (Antonio) estaba haciendo un curso de francés y ella (Pilar) trabajaba en una librería. Ambos (Pilar y Antonio)
+coincidieron en una representación teatral.
