@@ -6,7 +6,7 @@ sessionId: "ses_eb54582c9ffevsuAOm9p1K0aV5"
 tags:
   - copilot-conversation
 agentLabel: "Combinar subrayado y negrita en Notion"
-usage: '{"usedTokens":15965,"contextWindow":200000,"updatedAt":1792255667490}'
+usage: '{"usedTokens":17000,"contextWindow":200000,"updatedAt":1792255741144}'
 ---
 
 **user**: no puedo combinar el subrayado con la negrita?
@@ -48,3 +48,15 @@ En modo lectura se verá **Según la <u>modalidad</u>:** con ambas cosas a la ve
 
 Si en algún momento quieres que el subrayado sea "markdown puro" (sin HTML), no hay sintaxis nativa para subrayado en Obsidian; lo más común es crear un snippet CSS que haga que `==resaltado==` se subraye en vez de resaltarse, pero para tu uso actual con `<b>` + `<u>` vas sobrado.
 [Timestamp: 2026/10/17 18:46:41]
+
+**user**: excluye el "Según la"
+[Timestamp: 2026/10/17 18:48:33]
+
+**ai**: Hecho. Ahora la línea queda:
+
+```html
+- Según la <font color="#ffffff"><b><u>modalidad</u>:</b></font> narración, descripción...
+```
+
+"Según la" queda como texto normal, y solo **<u>modalidad</u>:** conserva el color blanco, la negrita y el subrayado.
+[Timestamp: 2026/10/17 18:48:33]
