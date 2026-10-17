@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Castellano/1.Variedad discursiva/Cohesión.md",
+                "file": "Castellano/1.Variedad discursiva/2. La tipología textual.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cohesión"
+              "title": "2. La tipología textual"
             }
           }
         ]
@@ -248,10 +248,12 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Castellano/1.Variedad discursiva/Coherencia.md",
-    "Castellano/1.Variedad discursiva/2. La tipología textual.md",
     "Castellano/1.Variedad discursiva/1. El texto.md",
+    "Castellano/1.Variedad discursiva/Coherencia.md",
     "Castellano/1.Variedad discursiva/Cohesión.md",
+    "Castellano/1.Variedad discursiva/Corrección.md",
+    "Castellano/1.Variedad discursiva/Adecuación.md",
+    "Castellano/1.Variedad discursiva/2. La tipología textual.md",
     "HOME.md",
     "Castellano/Sin título.md",
     "copilot/copilot-conversations/agent__céntrame_la_tabla_en_funciones_del_lenguaje_con_center,_solo@20261017_165729.md",
@@ -269,8 +271,6 @@
     "copilot/skills/copilot-web-fetch/web-fetch.ps1",
     "copilot/skills/copilot-web-fetch/web-fetch.cmd",
     "copilot/skills/copilot-web-search/SKILL.md",
-    "Castellano/1.Variedad discursiva/Corrección.md",
-    "Castellano/1.Variedad discursiva/Adecuación.md",
     "Castellano/Conocimiento lingüístico/3. Orígenes del léxico castellano.md",
     "Castellano/Conocimiento lingüístico/2. La estructura y formación de las palabras.md",
     "Castellano/Conocimiento lingüístico/1. Los niveles de la lengua.md",

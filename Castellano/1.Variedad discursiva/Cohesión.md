@@ -42,7 +42,10 @@
 	- Yo el día 30 (<u>Salgo de vacaciones</u>).
 
 ### Procedimientos de sustitución Léxico-Semántica
-- Consiste en sustituir un elemento
+- Consiste en sustituir un elemento ya aparecido anteriormente por:
+	- Un sinónimo, antónimo, hiperónimo o un hipónimo.
+	- Una reducción nominal (elipsis pero dentro de un SN).
+	- Un R. Literario: Metáfora, metonimia, perífrasis...
 
 |        Concepto        | <center>Ejemplo</center>                                                                                                                                      |
 | :--------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
