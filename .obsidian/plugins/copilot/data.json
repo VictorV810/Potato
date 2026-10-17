@@ -348,7 +348,7 @@
   "parallelApiKey": "",
   "exaApiKey": "",
   "supadataApiKey": "",
-  "docProcessorBackend": "plus",
+  "enableMiyoDocumentProcessing": false,
   "enableLexicalBoosts": true,
   "suggestedDefaultCommands": true,
   "autonomousAgentEnabledToolIds": [
@@ -383,6 +383,7 @@
       }
     },
     "debugFullFrames": true,
+    "offerFeedbackCards": true,
     "notificationSound": true,
     "notificationSoundId": "piano",
     "welcomeDismissed": true,
@@ -431,15 +432,6 @@
       },
       "configuredModelId": "8e17f2c6-9ac5-4502-b1b5-bb6cbe251951",
       "configuredAt": 1788947205431
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
-        "id": "opencode/muse-spark-1.3-contributor-free",
-        "displayName": "opencode/Muse Spark 1.3 Free"
-      },
-      "configuredModelId": "190a6718-d242-4654-8c8f-46d2d00f99ca",
-      "configuredAt": 1788947205465
     },
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
@@ -512,15 +504,6 @@
       },
       "configuredModelId": "96a374bb-4da0-4844-b83d-9c5bcbf46a8e",
       "configuredAt": 1792165094634
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
-        "id": "opencode/ll-alpha-free",
-        "displayName": "opencode/LL Alpha Free"
-      },
-      "configuredModelId": "20a9b056-e9f2-44b0-adf8-0a619cbf9eef",
-      "configuredAt": 1792165094635
     },
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
@@ -713,6 +696,7 @@
       "minimax-m3"
     ]
   },
+  "docProcessorBackend": "plus",
   "autoAddActiveContentToContext": true,
   "autoIncludeTextSelection": false,
   "autoAddSelectionToContext": false,
@@ -727,6 +711,6 @@
   "selfHostUrl": "",
   "selfHostApiKey": "",
   "_keychainVaultId": "4373130c",
-  "settingsVersion": 14,
+  "settingsVersion": 15,
   "miyoConnectionMode": "local"
 }

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HOME.md",
+                "file": "Castellano/1.Variedad discursiva/1. El texto.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HOME"
+              "title": "1. El texto"
             }
           }
         ]
@@ -225,8 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 338.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -248,8 +247,25 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "HOME.md",
+    "Castellano/Sin título.md",
     "Castellano/1.Variedad discursiva/1. El texto.md",
+    "Castellano/1.Variedad discursiva/2. La tipología textual.md",
+    "copilot/copilot-conversations/agent__céntrame_la_tabla_en_funciones_del_lenguaje_con_center,_solo@20261017_165729.md",
+    "copilot/skills/copilot-fetch-x/SKILL.md",
+    "copilot/skills/copilot-fetch-x/fetch-x.ps1",
+    "copilot/skills/copilot-fetch-x/fetch-x.cmd",
+    "copilot/skills/copilot-fetch-x/fetch-x.sh",
+    "copilot/skills/copilot-fetch-x",
+    "copilot/skills/copilot-youtube-transcript/SKILL.md",
+    "copilot/skills/copilot-youtube-transcript/youtube-transcript.ps1",
+    "copilot/skills/copilot-youtube-transcript/youtube-transcript.cmd",
+    "copilot/skills/copilot-youtube-transcript/youtube-transcript.sh",
+    "copilot/skills/copilot-youtube-transcript",
+    "copilot/skills/copilot-web-fetch/SKILL.md",
+    "copilot/skills/copilot-web-fetch/web-fetch.ps1",
+    "copilot/skills/copilot-web-fetch/web-fetch.cmd",
+    "copilot/skills/copilot-web-search/SKILL.md",
+    "HOME.md",
     "Castellano/1.Variedad discursiva/Corrección.md",
     "Castellano/1.Variedad discursiva/Cohesión.md",
     "Castellano/1.Variedad discursiva/Coherencia.md",
@@ -268,23 +284,6 @@
     "Català/T1/1.- La comunicació.md",
     "Tema i rema.md",
     "Català/T1/3.- Les propietats del text.md",
-    "copilot/copilot-conversations/agent__El_text_té_progressió_temàtica,_això_és_que_avança_sense@20261015_091520.md",
-    "Català/T1/Resum T1.md",
-    "Català/T1/_TEMA 1-La comunicació i el text.md",
-    "outputs/format-tables.ps1",
-    "outputs/rows-IMG-Elements-i-funcions-de-la-comunicaci-png.txt",
-    "outputs/rows-IMG-Els-tipus-de-text-png.txt",
-    "outputs/ocr-rows.txt",
-    "outputs/ocr-rows.ps1",
-    "outputs/ocr-words.txt",
-    "outputs/ocr-words.ps1",
-    "Català/T1/2.- El text.md",
-    "outputs/ocr-result.txt",
-    "outputs/ocr-taulas.ps1",
-    "outputs",
-    "copilot/copilot-conversations/agent__Em_pots_fer_un_resum_per_l'examen_de_català_Si@20261014_172219.md",
-    "Català/T1/4.- Tipologies textuals.md",
-    "Català/T1/EXC-Funcions del llenguatge.md",
     "Català/T1/IMG-Elements i funcions de la comunicació.png",
     "Elements i funcions de la comunicació.png",
     "Català/T1/IMG-Els tipus de text.png",
