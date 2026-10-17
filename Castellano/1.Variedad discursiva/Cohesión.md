@@ -17,7 +17,7 @@
 	- De conexión
 
 ### Deixis
-- Mecanismo por el que un elemento del texto se refiere a otro del contexto situacional o extralingüístico.
+- Mecanismo por el que un elemento del texto se refiere a otro del contexto situacional o extralingüístico (fuera del texto)e.
 - Son pronombres, adverbios, determinantes posesivos, demostrativos... y sirven para señalar la persona, el lugar, el tiempo u otra circunstancia, tomando siempre como referencia al emisor.
 - Ej: *<u>Aquí</u> se está muy bien. <u>Yo</u> soy aragonés.*
 
@@ -25,5 +25,10 @@
 
 ### Anáfora
 - Propiedad que tienen algunos pronombres, determinantes y adverbios para reproducir un elemento mencionado con **anterioridad** (antecedente o referente).
-- Ej: Pilar y Antonio se conocieron en París. Él (Antonio) estaba haciendo un curso de francés y ella (Pilar) trabajaba en una librería. Ambos (Pilar y Antonio)
-coincidieron en una representación teatral.
+- Ej:
+	- **Pilar y Antonio** se conocieron en París. <u>Él</u> (Antonio) estaba haciendo un curso de francés y <u>ella</u> (Pilar) trabajaba en una librería. <u>Ambos</u> (Pilar y Antonio) coincidieron en una representación teatral.
+	- **La pelota**, <u>la</u> tengo.
+
+### Catáfora 
+- Relación que se da entre un elemento del texto y otro
+que aparecerá después.
