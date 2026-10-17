@@ -30,5 +30,26 @@
 	- **La pelota**, <u>la</u> tengo.
 
 ### Catáfora 
-- Relación que se da entre un elemento del texto y otro
-que aparecerá después.
+- Relación que se da entre un elemento del texto y otro que aparecerá **después**.
+- Ej:
+	- Cuando <u>lo</u> haya terminado, te <u>lo</u> mostraré, así que no me preguntes más por **el cuadro**.
+	- <u>La</u> tengo, **la pelota.**
+
+### Elipsis
+- **Supresión** de elementos lingüísticos porque pueden sobrentenderse por el contexto.
+- Ej: 
+	- El día 15 salgo de vacaciones.
+	- Yo el día 30 (<u>Salgo de vacaciones</u>).
+
+### Procedimientos de sustitución Léxico-Semántica
+- Consiste en sustituir un elemento
+
+|        Concepto        | <center>Ejemplo</center>                                                                                                                                      |
+| :--------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|      **Sinónimo**      | La **locura** de don Quijote tiene una base literaria. No es una **demencia** hereditaria, sino aprendida —y nunca mejor dicho— de los libros de caballerías. |
+|      **Antónimo**      | La **suciedad** se acumulaba en todas partes. Era evidente que faltaba **limpieza** en aquella fábrica.                                                       |
+|     **Hiperónimo**     | En ese parque hay **robles**, **álamos** y **olivos**, aunque la mayoría de los **árboles** están enfermos.                                                   |
+|      **Hipónimo**      | Algunas **legumbres** son indigestas. Mariano lo repetía todos los días que comía **judías** estofadas.                                                       |
+| **Perífrasis alusiva** | **Cervantes** nació en Alcalá de Henares; **el célebre autor del Quijote** será siempre recordado por su obra.                                                |
+|      **Metáfora**      | Los pilotos rodaban en el **circuito**. La **cinta gris** estaba complicada porque había llovido.                                                             |
+|     **Metonimia**      | Ramírez siempre dio muestra de una gran **inteligencia**. Sus amigos no tenían ninguna duda: era el mayor **cerebro** de la clase.                            |
