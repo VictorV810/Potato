@@ -17,7 +17,7 @@
 	- De conexión
 
 ### Deixis
-- Mecanismo por el que un elemento del texto se refiere a otro del contexto situacional o extralingüístico (fuera del texto)e.
+- Mecanismo por el que un elemento del texto se refiere a otro del contexto situacional o extralingüístico (fuera del texto).
 - Son pronombres, adverbios, determinantes posesivos, demostrativos... y sirven para señalar la persona, el lugar, el tiempo u otra circunstancia, tomando siempre como referencia al emisor.
 - Ej: *<u>Aquí</u> se está muy bien. <u>Yo</u> soy aragonés.*
 
