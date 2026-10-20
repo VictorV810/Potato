@@ -46,4 +46,20 @@
 - Llavors, el mossèn que havia estat conciliador, recrimina a Juliana el poc control que ha tingut amb la filla. Els pares se'n lamenten, fins i tot, Amat la rebutja com a filla. Juliana plora i el mossèn intenta asserenar els ànims.
 - l'acte s'acaba amb el rebuig d'Amat a Cecília.
 
+### 3.4. Acte II
+- Pati exterior de casa d'en Romanill. Acte circular amb el ramat d'ovelles amb simbolisme.
+- Inici amb una conversa entre gent del poble (Romanill, Manso, Vicenç i Bartomeu) amb idees diferents que reflexionen sobre què vol dir ser lliure, la política i els diners.
+- Tot i les amenaces d'Amat i Joan, Romanill deixa que el Foraster s'expliqui.
+- Arriba el Foraster, caracterització simbòlica, és presentat pel mestre. El Foraster espera Cecília, que no arriba.
+- El Foraster exposa les seves teories científiques, de millora de la vida al poble. És confrontat per la tradició, la religió i el poder.
+- La seva exposició s'acaba quan comença a ploure, cosa que és vista com un miracle per la gent després que el mossèn ho hagi dit. El fan fugir.
+- Apareix Cecília que s'ha escapat de casa, s'ha fet mal i vol veure el Foraster.
 
+- Acte circular, comença pastorant ovelles i acaba amb les ovelles tornant
+
+### 3.5. Acte III
+
+### 3.6. Les unitats
+- L'obra no té **unitat d'espai.** Se'n combinen dos, la casa d'en Pere Amat als actes I i III, i el pati de casa en Romanill a l'acte II
+- En canvi, sí que hi ha **unitat de temps:** tot passa al mateix dia: a l'acte I és primera hora de la tarda; l'acte II és amb una tarda avançada, i, finalment, a l'acte III fosqueja.
+- També hi ha **unitat d'acció,** l'obra té una única trama
