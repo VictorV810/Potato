@@ -62,4 +62,4 @@
 ### 3.6. Les unitats
 - L'obra no té **unitat d'espai.** Se'n combinen dos, la casa d'en Pere Amat als actes I i III, i el pati de casa en Romanill a l'acte II
 - En canvi, sí que hi ha **unitat de temps:** tot passa al mateix dia: a l'acte I és primera hora de la tarda; l'acte II és amb una tarda avançada, i, finalment, a l'acte III fosqueja.
-- També hi ha **unitat d'acció,** l'obra té una única trama
+- També hi ha **unitat d'acció,** l'obra té una única trama que és la doble revolta de Cecília contra tota la tradició.
