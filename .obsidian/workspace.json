@@ -13,15 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/4. Aristòtil.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4. Aristòtil"
+              "title": "HOME"
+            }
+          },
+          {
+            "id": "fcb57c979d427940",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-10-21 12.05.08.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-10-21 12.05.08.excalidraw"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -246,9 +259,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "fcb57c979d427940",
   "lastOpenFiles": [
     "HOME.md",
+    "Excalidraw/Drawing 2026-10-21 12.05.08.excalidraw.md",
+    "Filosofia/4. Aristòtil.md",
     "Català/T2/Joan Puig i Ferreter, Aigües Encantades.md",
     "Català/T2/4.- La Literatura d'Entreguerres.md",
     "Castellano/1.Variedad discursiva/1. El texto.md",
@@ -259,7 +274,6 @@
     "Castellano/Conocimiento lingüístico/3. Orígenes del léxico castellano.md",
     "Castellano/Conocimiento lingüístico/2. La estructura y formación de las palabras.md",
     "Castellano/Conocimiento lingüístico/1. Los niveles de la lengua.md",
-    "Filosofia/4. Aristòtil.md",
     "copilot/copilot-conversations/agent__¿Qué_és_el_multiperspectivismo_punto_de_vista_caleidoscópico_Búscame@20261017_191947.md",
     "copilot/copilot-conversations/agent__no_puedo_combinar_el_subrayado_con_la_negrita@20261017_183830.md",
     "Castellano/1.Variedad discursiva/Corrección.md",
@@ -284,7 +298,6 @@
     "Kip.jpg",
     "Filosofia/FILOSOFIA 2 BAT.md",
     "$676767676767676767676767$.md",
-    "Filosofia/Exemple d'exàmen- Plató.md",
     "Català/T1/IMG-Elements i funcions de la comunicació.png",
     "Elements i funcions de la comunicació.png",
     "Català/T1/IMG-Els tipus de text.png",
