@@ -58,8 +58,21 @@
 - Acte circular, comença pastorant ovelles i acaba amb les ovelles tornant
 
 ### 3.5. Acte III
+- De nou a casa dels Amat, menys informació.
+- Conversa entre Amat i Juliana. Ell no vol saber res de la filla, excepte si no és per       castigar-la. Ella té esperances de reconduir-la. Només déu pot impartir justícia.
+- Diferents personatges comenten l'actitud de Cecília. Es culpabilitza la ciutat i el coneixement. En canvi, Joan no està content de l'actitud del poble i es revolta contra el poder d'Amat i el mossèn.
+- Apareix Cecília i fa un discurs molt modern sobre el paper de la dona. Juliana li dona la raó, però no trenca amb Amat.
+- Arriba Vergés que és recriminat per Cecília a causa de la poca valentia. Ell voldria ser-ho, però reconeix que no pot i que només amb el seu suport podria fer el que li demana, educar la mainada.
+- Cecília veu que no farà res d'allò que diu, que se sent massa a gust en les aigües tranquil·les, ell es confessa feble.
+- Cecília marxa a buscar el Foraster per fugir amb ell.
 
 ### 3.6. Les unitats
 - L'obra no té **unitat d'espai.** Se'n combinen dos, la casa d'en Pere Amat als actes I i III, i el pati de casa en Romanill a l'acte II
 - En canvi, sí que hi ha **unitat de temps:** tot passa al mateix dia: a l'acte I és primera hora de la tarda; l'acte II és amb una tarda avançada, i, finalment, a l'acte III fosqueja.
 - També hi ha **unitat d'acció,** l'obra té una única trama que és la doble revolta de Cecília contra tota la tradició.
+
+### 3.7. Personatges
+- Els personatges es distribueixen per bàndols i amb alguns que es mouen entre tots dos (Vergés, el batlle (Joan), Manso).
+- Els bàndols s'estableixen a partir dels conflictes que exposa l'obra.
+- **Cecília:** És el personatge principal i que vertebra l'obra. Duu a terme una revolta doble, contra la família i contra les convencions socials. El resultat és dur, però ella se sent a gust amb la tria. És una mostra de l'heroi modernista (o superhome de Nietzsche).
+- **Pere Amat:** Cacic del poble, és qui realment mana. Home ancorat a la tradició, la religió, la jerarquia i que controla la població 
