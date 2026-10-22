@@ -20,21 +20,8 @@
               "icon": "lucide-file",
               "title": "HOME"
             }
-          },
-          {
-            "id": "fcb57c979d427940",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Filosofia/EXC-Filo/Reflexions sobre la moral.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Reflexions sobre la moral"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -259,10 +246,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fcb57c979d427940",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "HOME.md",
     "Filosofia/EXC-Filo/Reflexions sobre la moral.md",
+    "HOME.md",
     "Filosofia/3. Plató.md",
     "Filosofia/1. Presocràtics.md",
     "Filosofia/EXC-Filo/EXC-linea de temps.md",
