@@ -148,3 +148,9 @@ Negra)
 
 **ai**: Fet. He afegit tots els termes a la taula.
 [Timestamp: 2026/10/22 13:29:58]
+
+**user**: com puc fer la part de "definició" més gran que el de "termes històrics"?
+[Timestamp: 2026/10/22 13:57:22]
+
+**ai**: 
+[Timestamp: 2026/10/22 13:57:22]
