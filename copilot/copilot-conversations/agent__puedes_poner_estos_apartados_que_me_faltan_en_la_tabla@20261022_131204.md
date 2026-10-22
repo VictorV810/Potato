@@ -5,7 +5,7 @@ backendId: opencode
 sessionId: "ses_e9cb1e39fffeE0tVUXULa4qmaH"
 tags:
   - copilot-conversation
-usage: '{"usedTokens":17368,"contextWindow":200000,"updatedAt":1792668314087}'
+usage: '{"usedTokens":16751,"contextWindow":200000,"updatedAt":1792668618652}'
 agentLabel: "Completar taula Restauració Borbònica"
 ---
 
@@ -142,3 +142,9 @@ Negra)
 | Anarquisme i terrorisme (Mano Negra) | |
 ```
 [Timestamp: 2026/10/22 13:24:29]
+
+**user**: no, no estan en la nota, afageix-ho si us plau
+[Timestamp: 2026/10/22 13:29:58]
+
+**ai**: Fet. He afegit tots els termes a la taula.
+[Timestamp: 2026/10/22 13:29:58]
