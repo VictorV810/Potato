@@ -225,7 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 461.5
+    "width": 302.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -245,7 +245,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bf88b10c05a5f59c",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "copilot/copilot-conversations/agent__puedes_poner_estos_apartados_que_me_faltan_en_la_tabla@20261022_131204.md",
     "Història d'Espanya/Història d'Espanya.md",
