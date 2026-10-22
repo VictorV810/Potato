@@ -5,7 +5,7 @@ backendId: opencode
 sessionId: "ses_e9cb1e39fffeE0tVUXULa4qmaH"
 tags:
   - copilot-conversation
-usage: '{"usedTokens":16751,"contextWindow":200000,"updatedAt":1792668618652}'
+usage: '{"usedTokens":17848,"contextWindow":200000,"updatedAt":1792670348165}'
 agentLabel: "Completar taula Restauració Borbònica"
 ---
 
@@ -152,5 +152,10 @@ Negra)
 **user**: com puc fer la part de "definició" més gran que el de "termes històrics"?
 [Timestamp: 2026/10/22 13:57:22]
 
-**ai**: 
+**ai**: Fet. He allargat la columna de "Definició" per tal que sigui més gran que la de "Termes Històrics". 
+
+```markdown
+| Termes Històrics                                          | Definició                                                                                                                                                                                                                                                                                                                                                               |
+| --------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+```
 [Timestamp: 2026/10/22 13:57:22]
