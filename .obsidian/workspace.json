@@ -225,7 +225,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -245,8 +246,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b4178a5dace5babd",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Pasted image 20261023142113.png",
     "HOME.md",
     "Història d'Espanya/1.- La Restauració Borbònica (1875-1931).md",
     "Història d'Espanya/0.- Precedents.md",
@@ -272,7 +274,6 @@
     "Castellano/Conocimiento lingüístico/1. Los niveles de la lengua.md",
     "copilot/copilot-conversations/agent__¿Qué_és_el_multiperspectivismo_punto_de_vista_caleidoscópico_Búscame@20261017_191947.md",
     "copilot/copilot-conversations/agent__no_puedo_combinar_el_subrayado_con_la_negrita@20261017_183830.md",
-    "Castellano/1.Variedad discursiva/Corrección.md",
     "copilot/skills/copilot-fetch-x/fetch-x.ps1",
     "copilot/skills/copilot-fetch-x/fetch-x.cmd",
     "copilot/skills/copilot-fetch-x/fetch-x.sh",
