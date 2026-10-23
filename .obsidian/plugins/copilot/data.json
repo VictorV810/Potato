@@ -30,6 +30,7 @@
   "defaultSaveFolder": "copilot/copilot-conversations",
   "defaultConversationTag": "copilot-conversation",
   "autosaveChat": true,
+  "autoAttachActiveNote": true,
   "defaultOpenArea": "view",
   "defaultSendShortcut": "shift+enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
@@ -696,6 +697,6 @@
   "selfHostUrl": "",
   "selfHostApiKey": "",
   "_keychainVaultId": "4373130c",
-  "settingsVersion": 15,
+  "settingsVersion": 16,
   "miyoConnectionMode": "local"
 }
