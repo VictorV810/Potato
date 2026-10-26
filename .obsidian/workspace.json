@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Castellano/1.Variedad discursiva/2. La tipología textual.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2. La tipología textual"
+              "title": "HOME"
             }
           }
         ]
@@ -248,8 +248,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "HOME.md",
     "Castellano/1.Variedad discursiva/2. La tipología textual.md",
+    "HOME.md",
     "copilot/copilot-conversations/agent__puedes_copiarme_esta_tabla_a_mi_nota@20261023_142758.md",
     "copilot/copilot-conversations/attachments/copilot-image-f43c905e2d72c173931c4d52869c9e956156d19b744f424d1f75634f7d4d89df.png",
     "copilot/skills/json-canvas/SKILL.md",
