@@ -21,6 +21,7 @@ allò que ha de fer, si cadascuna de les parts de la seva naturalesa fa allò qu
 <p align="right">PLATÓ. República, IV</p>
 
 1. Expliqueu breument (entre seixanta i vuitanta paraules) les idees principals del text i com hi apareixen relacionades.
+*Plató, en aquest fragment del llibe IV de **la República**, expressa com a idea principal l'isomorfisme que hi ha entre les parts de l'ànima i les parts de la polis ideal. És per això que equipara una ciutat sàvia amb l'individu savi per concloure que l'individu *
 2. Expliqueu breument (entre cinc i quinze paraules en cada cas) el significat que
 tenen en el text els mots o les expressions següents:
 
