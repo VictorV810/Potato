@@ -240,8 +240,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -261,8 +260,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1a428742c4f8c3ed",
+  "active": "bf88b10c05a5f59c",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/agent__fes-me_els_exercicis_si_us_plau@20261026_141227.md",
     "Filosofia/Exemple d'exàmen- Plató.md",
     "Filosofia/Exemple 2 d'examen.md",
     "Filosofia/FILOSOFIA 2 BAT.md",
@@ -299,7 +299,6 @@
     "Història d'Espanya/Història d'Espanya.md",
     "Història d'Espanya/EXC-Antic règim vs Liberalisme.md",
     "Filosofia/EXC-Filo/Reflexions sobre la moral.md",
-    "Filosofia/3. Plató.md",
     "copilot/skills/copilot-fetch-x/fetch-x.ps1",
     "Kip.jpg",
     "Català/T1/IMG-Elements i funcions de la comunicació.png",
