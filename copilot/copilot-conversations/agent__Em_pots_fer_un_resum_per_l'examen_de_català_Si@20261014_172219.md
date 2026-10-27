@@ -248,7 +248,7 @@ Response in Catalan.</think>Fet! ✅ He creat la nota i l'he enllaçada des de l
 - Callouts de repàs: `> [!info] Per a l'examen`, `> [!tip] Consell d'en Enric` (paràgrafs 1-2-1) i `> [!warning]` (evitar mots crossa).
 - Els ⚠️ de les taules reconstruïdes per OCR queden marcats en el text, amb una nota final que ho explica.
 - Al final, la secció "Apunts del tema" amb els wikilinks a [[1.- La comunicació]], [[2.- El text]], [[3.- Les propietats del text]] i [[4.- Tipologies textuals]].
-- A l'índex [[_TEMA 1-La comunicació i el text]] he afegit `> 📄 **Resum complet del tema:** [[Resum T1]]`.
+- A l'índex [[_TEMA 1- La comunicació i el text]] he afegit `> 📄 **Resum complet del tema:** [[Resum T1]]`.
 
 Els fitxers intermedis de l'OCR i els scripts queden a `outputs/` — digues-me si vols que els esborri. I si mires les dues imatges i em confirmes els exemples marcats amb ⚠️ (sobretot el del llenguatge connotatiu, el de l'al·literació i el de "què has dit"), els deixo polits.
 [Timestamp: 2026/10/14 21:41:30]
