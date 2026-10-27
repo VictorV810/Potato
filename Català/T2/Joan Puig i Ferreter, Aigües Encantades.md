@@ -75,12 +75,12 @@
 - Els personatges es distribueixen per bàndols i amb alguns que es mouen entre tots dos (Vergés, el batlle (Joan), Manso).
 - Els bàndols s'estableixen a partir dels conflictes que exposa l'obra.
 - **Cecília:** És el personatge principal i que vertebra l'obra. Duu a terme una revolta doble, contra la família i contra les convencions socials. El resultat és dur, però ella se sent a gust amb la tria. És una mostra de l'heroi modernista (o superhome de Nietzsche).
-- **Pere Amat:** Cacic del poble, és qui realment mana. Home ancorat a la tradició, la religió, la jerarquia i que controla la població amb el poder econòmica i amb la ignorància i la superstició. És intransigent.
+- **Pere Amat:** Cacic del poble, és qui realment mana. Home ancorat a la tradició, la religió, la jerarquia i que controla la població amb el poder econòmic i amb la ignorància i la superstició. És intransigent.
 - **Juliana:** Dona d'Amat. Dona sotmesa al poder del marit, sent estima per la filla malgrat tot però no pot donar-li suport. El seu objectiu és reconduir Cecília per evitar el conflicte.
 - **Foraster:** Caracterització simbòlica (aspecte nòrdic). És enginyer i coneix la ciència que pot portar millores al poble. La superstició podrà amb ell i prefereix salvar-se a imposar la seva visió. Panteista.
 - **Vergés:** Mestre del poble. No té descripció física. És un sofista (cobra per ensenyar i diu lo que el receptor vol escoltar) i s'acomoda al discurs oficial, malgrat que confia en la ciència i se sent atret per Cecília, però ni aquests condicionaments el mouen de la seva posició acomodada. Discurs final.
 - **Joan:** Alcalde, sotmès als dictats d'Amat. Se sent a gust per deixar parlar al foraster i fins i tot es convenç de les bondats de tot allò que diu.
 - **Trinitat:** Dona de Joan. Persona sotmesa al món rural i a les supersticions. Bastant planer. Fa com **Bràulia**, vetllar per tal que el marit no es desviï.
 - **Mossèn Gregori:** Exemple dels valors tradicionals, de la religió. Intenta ser conciliador però el seu discurs és implacable i intransigent.
-- **Vicenç:** Veterinari del poble. Convençut cientifista i valedor de del Foraster. Tot i que en aparença forma part del grup dirigent, se'n desmarca.
+- **Vicenç:** Veterinari del poble. Convençut cientifista i valedor del Foraster. Tot i que en aparença forma part del grup dirigent, se'n desmarca.
 - **Romanill, Bràulia, Bartomeu, Manso:** Secundaris. Partidaris del Foraster, de visions modernes i de revolta contra el poder establert. Ara bé, després de la pluja miraculosa, Manso canvia de bàndol.
