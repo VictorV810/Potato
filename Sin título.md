@@ -1,0 +1,16 @@
+## 1. Introducció a la fonètica
+- La unitat mínima de la llengua i que no té significat és el **fonema** que es realitza en el **so** i s'escriu amb les **grafies** o lletres.
+- Els fonemes i sons es transcriuen gràcies a les grafies que ofereix l'**AFI**. Mentre que els fonemes s'escriuen entre barres obliqües /d/ els sons ho fan entre claudàtors [d].
+- La grafia **d** té diferents sons que els parlants associen a un sol fonema. Cada un dels sons en aquest cas, les variants, s'anomena **al·lòfon:**
+	- ***D**ard [d] mo**d**a [] 
+
+## 2. Fonètica vocàlica
+- Cada llengua té el seu sistema de fonemes vocàlics i aquests poden variar si és posició tònica o àtona. En català passa, tenim un sistema vocàlic tònic i un altre d'àton, alhora que cada dialecte condiciona aquest sistema.
+- Les vocals es caracteritzen pel grau d'obertura i lloc d'articulació (grau d'avançament). A més, totes són sonores:
+
+### 2.1 Fenòmens de contacte vocàlic
+#### 2.1.1. Contacte vocàlic a dins d'un mot
+- Quan les vocals estan en contacte en un mateix mot podem tenir un **hiat** (plaent, família) i els diferents tipus de **diftongs** i els **triftongs**.
+- Per tal que hi hagi un diftong és necessari que apareguin els al·lòfons [j], [w], de la /i/ i de la /u/, que són considerats sons consonàntics.
+
+#### 2.1.2. 
