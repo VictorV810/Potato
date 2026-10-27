@@ -13,4 +13,9 @@
 - Quan les vocals estan en contacte en un mateix mot podem tenir un **hiat** (plaent, família) i els diferents tipus de **diftongs** i els **triftongs**.
 - Per tal que hi hagi un diftong és necessari que apareguin els al·lòfons [j], [w], de la /i/ i de la /u/, que són considerats sons consonàntics.
 
-#### 2.1.2. 
+#### 2.1.2. Contactes sintàctics (entre mots)
+- **sinalefa** o **diftong sintàctic:** Per tenir-la cal que els vocals *i*, *u* siguin àtones, si són tòniques llavors ja no es pot tenir sinalefa.
+	- Pa integral -> 'Pajnte'yral
+- **Elisió:** Es produeix, en general, pel contacte de dues vocals àtones. És un fenomen de registres informals. A vegades és possible trobar la possibilitat d'elisió o sinalefa
+	- Una aixeta oberta (no tinc lletres especials)
+- Algunes elisions tenen representació gràfica com ara les contraccions (al, del, pel) i l'apostrofació (recordeu les regles)
