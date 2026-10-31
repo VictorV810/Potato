@@ -437,15 +437,6 @@
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
-        "id": "opencode/nemotron-3-ultra-free",
-        "displayName": "opencode/Nemotron 3 Ultra Free"
-      },
-      "configuredModelId": "9c609e78-eedb-4705-8ad0-95f8e6222eb5",
-      "configuredAt": 1788947205466
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
         "id": "opencode/nemotron-3.5-lightning-free",
         "displayName": "opencode/Nemotron 3.5 Lightning Free"
       },
