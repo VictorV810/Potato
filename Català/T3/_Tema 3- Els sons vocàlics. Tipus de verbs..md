@@ -22,6 +22,6 @@
 
 
 
-- Diftongs: _hiena_: <u>ie</u> (creixent); _iguana_: <u>ua</u> (creixent); _seien_: <u>ie</u> (creixent); _lleial_: <u>ia</u> (creixent); _pingüí_: <u>üí</u> (creixent).
+- Diftongs: _Dalmau_: <u>au</u> (decreixent); _feia_: <u>ia</u> (creixent); _ioga_: <u>io</u> (creixent); _quarts_: <u>ua</u> (creixent); _queia_: <u>ia</u> (creixent).
     
-- Hiats: _seien_: e-i; _companyia_: <u>ia</u>; _lleial_: e-i.
+	- Hiats: _feia_: e-i; _dues_: <u>ue</u>; _queia_: e-i.
