@@ -1,9 +1,9 @@
 {
-  "version": 4,
+  "version": 5,
   "separateMobile": false,
   "homepages": {
     "Main Homepage": {
-      "value": "HOME",
+      "value": "HOME.md",
       "kind": "File",
       "openOnStartup": true,
       "openMode": "Replace all open notes",
