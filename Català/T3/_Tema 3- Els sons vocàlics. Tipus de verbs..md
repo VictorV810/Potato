@@ -19,3 +19,9 @@
 - **Elisió:** Es produeix, en general, pel contacte de dues vocals àtones. És un fenomen de registres informals. A vegades és possible trobar la possibilitat d'elisió o sinalefa
 	- Una aixeta oberta (no tinc lletres especials)
 - Algunes elisions tenen representació gràfica com ara les contraccions (al, del, pel) i l'apostrofació (recordeu les regles)
+
+
+
+- Diftongs: _hiena_: <u>ie</u> (creixent); _iguana_: <u>ua</u> (creixent); _seien_: <u>ie</u> (creixent); _lleial_: <u>ia</u> (creixent); _pingüí_: <u>üí</u> (creixent).
+    
+- Hiats: _seien_: e-i; _companyia_: <u>ia</u>; _lleial_: e-i.
