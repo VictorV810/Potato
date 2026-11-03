@@ -13,30 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Castellano/1.Variedad discursiva/2. La tipología textual.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2. La tipología textual"
-            }
-          },
-          {
-            "id": "1537fcaa29830735",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Castellano/1.Variedad discursiva/Modelo de texto argumentativo.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Modelo de texto argumentativo"
+              "title": "HOME"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -261,10 +246,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1537fcaa29830735",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Castellano/1.Variedad discursiva/Esquema texto argumentativo.excalidraw.md",
     "Castellano/1.Variedad discursiva/Modelo de texto argumentativo.md",
+    "Castellano/1.Variedad discursiva/Esquema texto argumentativo.excalidraw.md",
     "Castellano/1.Variedad discursiva/2. La tipología textual.md",
     "copilot/copilot-conversations/agent__genérame_o_búscame_un_texto_argumento_donde_pueda_estudiarlo_porque@20261102_214242.md",
     "copilot/skills/obsidian-markdown/SKILL.md",
