@@ -389,7 +389,6 @@
     "offerFeedbackCards": true,
     "notificationSound": true,
     "notificationSoundId": "piano",
-    "welcomeDismissed": true,
     "skills": {
       "folder": "copilot/skills"
     },
