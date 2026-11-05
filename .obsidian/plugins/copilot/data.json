@@ -332,7 +332,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": "4.0.14",
-  "lastShownStartupVersion": "4.0.17",
+  "lastShownStartupVersion": "4.0.18",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -498,6 +498,24 @@
       },
       "configuredModelId": "4167e5c6-bc9b-4774-8b09-71e303fdebd6",
       "configuredAt": 1792662013763
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/crouton-alpha-free",
+        "displayName": "opencode/Crouton Alpha Free"
+      },
+      "configuredModelId": "d17376ec-4894-4aab-81d2-448e8c8f65eb",
+      "configuredAt": 1793876567532
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/pulse-alpha-free",
+        "displayName": "opencode/Pulse Alpha Free"
+      },
+      "configuredModelId": "95f92aec-d0e7-4436-9b7b-f110cf003904",
+      "configuredAt": 1793876567534
     }
   ],
   "backends": {
