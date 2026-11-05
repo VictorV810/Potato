@@ -23,4 +23,5 @@
 	- La persiana **s'apuja** cada matí.
 	- **Pujaré** la tele - **Apujaré** la tele.
 - Els verbs **dinar, sopar, esmorzar, berenar** són intransitius. Si volem indicar la cosa menjada cal fer perífrasis:
-- (*)
+- `*`En Joan dina macarrons.
+- Per dinar, en Joan menja macarrons.
