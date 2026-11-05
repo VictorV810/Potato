@@ -11,10 +11,14 @@
             "id": "a342fde1ee5cde42",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Castellano/1.Variedad discursiva/Coherencia.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "Coherencia"
             }
           }
         ]
@@ -221,7 +225,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 407
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -243,9 +248,10 @@
   },
   "active": "a342fde1ee5cde42",
   "lastOpenFiles": [
+    "Castellano/1.Variedad discursiva/2. La tipología textual.md",
+    "Filosofia/5. Filosofia Hel·lenística.md",
     "HOME.md",
     "copilot/copilot-conversations/agent__puedes_hacer_que_no_se_me_abra_home_nada_mas@20261105_164541.md",
-    "Filosofia/5. Filosofia Hel·lenística.md",
     "Català/T3/Tipus de Verbs.md",
     "copilot/copilot-conversations/agent__porque_me_falla_el_plugin_de_discord_rp@20261105_121031.md",
     "copilot/skills/json-canvas/SKILL.md",
@@ -267,7 +273,6 @@
     "copilot/skills/obsidian-markdown/references",
     "copilot/skills/obsidian-markdown",
     "Català/T3/_Tema 3- Els sons vocàlics. Tipus de verbs..md",
-    "Castellano/1.Variedad discursiva/2. La tipología textual.md",
     "Castellano/1.Variedad discursiva/Modelo de texto argumentativo.md",
     "Castellano/1.Variedad discursiva/Esquema texto argumentativo.excalidraw.md",
     "copilot/copilot-conversations/agent__genérame_o_búscame_un_texto_argumento_donde_pueda_estudiarlo_porque@20261102_214242.md",
