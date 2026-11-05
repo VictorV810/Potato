@@ -8,17 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "a342fde1ee5cde42",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "HOME.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "HOME"
+              "title": "Nueva pestaña"
             }
           }
         ]
@@ -225,8 +221,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 407
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -246,10 +241,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "a342fde1ee5cde42",
   "lastOpenFiles": [
-    "Filosofia/5. Filosofia Hel·lenística.md",
     "HOME.md",
+    "copilot/copilot-conversations/agent__puedes_hacer_que_no_se_me_abra_home_nada_mas@20261105_164541.md",
+    "Filosofia/5. Filosofia Hel·lenística.md",
     "Català/T3/Tipus de Verbs.md",
     "copilot/copilot-conversations/agent__porque_me_falla_el_plugin_de_discord_rp@20261105_121031.md",
     "copilot/skills/json-canvas/SKILL.md",
@@ -285,7 +281,6 @@
     "Filosofia/Exemple 2 d'examen.md",
     "copilot/copilot-conversations/agent__fes-me_els_exercicis_si_us_plau@20261026_141227.md",
     "Filosofia/Exemple d'exàmen- Plató.md",
-    "Filosofia/FILOSOFIA 2 BAT.md",
     "copilot/copilot-conversations/attachments/copilot-image-f43c905e2d72c173931c4d52869c9e956156d19b744f424d1f75634f7d4d89df.png",
     "Català/T1/IMG-Elements i funcions de la comunicació.png",
     "Elements i funcions de la comunicació.png",

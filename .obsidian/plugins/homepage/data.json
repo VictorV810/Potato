@@ -5,7 +5,7 @@
     "Main Homepage": {
       "value": "HOME.md",
       "kind": "File",
-      "openOnStartup": true,
+      "openOnStartup": false,
       "openMode": "Replace all open notes",
       "manualOpenMode": "Keep open notes",
       "view": "Default view",

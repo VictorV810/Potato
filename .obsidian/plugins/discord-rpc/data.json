@@ -1,19 +1,19 @@
 {
   "clientId": "1567886129901076631",
-  "showVaultName": true,
+  "showVaultName": false,
   "showFileName": true,
-  "showFileExtension": true,
+  "showFileExtension": false,
   "usePerFileTimer": false,
   "customVaultName": "",
   "showConnectionNotices": true,
   "swapImages": false,
   "buttons": [
     {
-      "label": "",
+      "label": "botón 1",
       "url": ""
     },
     {
-      "label": "",
+      "label": "botón 2",
       "url": ""
     }
   ],
@@ -22,7 +22,7 @@
   "idleTimeoutMinutes": 10,
   "idleAction": "afk",
   "excludePatterns": "",
-  "noFileText": "No file open",
+  "noFileText": "No tengo nada abierto discord",
   "customDetailsFormat": "",
-  "customStateFormat": ""
+  "customStateFormat": "{wordCount}"
 }
