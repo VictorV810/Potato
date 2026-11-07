@@ -510,11 +510,20 @@
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
-        "id": "opencode/pulse-alpha-free",
-        "displayName": "opencode/Pulse Alpha Free"
+        "id": "opencode/iceman-free",
+        "displayName": "opencode/Iceman Free"
       },
-      "configuredModelId": "95f92aec-d0e7-4436-9b7b-f110cf003904",
-      "configuredAt": 1793876567534
+      "configuredModelId": "e53d727b-656c-43c5-b746-4c7c2f8757c7",
+      "configuredAt": 1794053349631
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/inkling-2-small-free",
+        "displayName": "opencode/Inkling 2 Small Free"
+      },
+      "configuredModelId": "86396348-7382-4211-abf6-a511ff901e36",
+      "configuredAt": 1794053349633
     }
   ],
   "backends": {
