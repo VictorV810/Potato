@@ -8,18 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a342fde1ee5cde42",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Pasted image 20261023142113.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261023142113"
-            }
-          },
-          {
             "id": "15cc7b407b1160d6",
             "type": "leaf",
             "state": {
@@ -33,8 +21,7 @@
               "title": "Qüestionari"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
