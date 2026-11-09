@@ -1,3 +1,5 @@
+#### Apartat 1: L’economia espanyola en el context europeu
+
 1) Quina és la **tendència econòmica europea** a principis del segle XX?
 *tendència expansiva comuna a tot Europa occidental*
 2) Enumera les **etapes de l’economia espanyola** d’aquest moment i escriu 2 frases de síntesi per cadascuna.
@@ -7,9 +9,21 @@
 - *3ª Etapa (1924-1930): **Creixement econòmic***
 - *4ª Etapa (final terç s.XX): **Gran depressió***
 
-1) Explica en 2-3 línies (què són, quan, importància): La **Hispanosuiza i Telefònica**.
-***Hispanosuiza:** una empresa d'automoció i enginyeria catalana fundada el 1904, que destacà en la producció d'automòbils de luxe i competició*
+3) Explica en 2-3 línies (què són, quan, importància): La **Hispanosuiza i Telefònica**.
+***Hispanosuiza:** una empresa d'automoció i enginyeria catalana fundada l'any 1904 a Barcelona, que destacà en la producció d'automòbils de luxe i competició. Alfons XIII es fa client i accionista de l'empresa*
+***Telefònica:** una empresa de comunicacions fundada l'any 1924 a Madrid. Les encarregades de posar en contacte als qui volien establir comunicació telefònica eren les telefonistes, practicament todes dones, a les que popularment se les denominava «las chicas del cable».*
+
+4) Què significa dur a terme una **política proteccionista**?
+*protegir la producció nacional davant la competència dels productes estrangers.*
+5) En 1 frase, quin és el **balanç de l’economia espanyola a principi del segle XX**?
+*És positiu. El progrés econòmic és lent però continu*
+
+#### Apartat 2: Les transformacions agràries i els seus 
+
+6) **Productes principals** i **tendència agrària espanyola** a inicis del segle XX.
+
+7) Enumera els **factors del creixement agrari** a l’Espanya del 1 r terç del segle XX (esquemàticament).
+8) Enumera els **problemes i limitacions del sector agrari** (esquemàticament).
+9) On es donen els **conflictes socials** més rellevants en el camp espanyol i per què?
 
 
-3) Què significa dur a terme una **política proteccionista**?
-4) En 1 frase, quin és el **balanç de l’economia espanyola a principi del segle XX**?
