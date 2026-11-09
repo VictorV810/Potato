@@ -25,10 +25,19 @@
 6) **Productes principals** i **tendència agrària espanyola** a inicis del segle XX.
 *Els productes principals encara són la tríada mediterrània (cereal, vinya i olivera).
 La tendència agrària espanyola creix gradualment.*
-7) Enumera els **factors del creixement agrari** a l’Espanya del 1 r terç del segle XX (esquemàticament).
-- 
-6) Enumera els **problemes i limitacions del sector agrari** (esquemàticament).
 
-7) On es donen els **conflictes socials** més rellevants en el camp espanyol i per què?
+7) Enumera els **factors del creixement agrari** a l’Espanya del 1r terç del segle XX (esquemàticament).
+* *Augment de la superfície conreada per la recuperació de terres abandonades durant la crisi de finals del segle XIX.*
+- *Ampliació de nous cultius intensius (fruiters, productes hortícoles, plantes industrials) destinats al mercat urbà i a l’exportació.*
+- *Adopció d’innovacions tècniques com la mecanització, la renovació de les eines, l’ús d’adobs artificials, l’extensió del regadiu (amb l’adopció de motors de bombament elèctric) i l’ús de noves llavors.*
+- *Expansió i especialització de la ramaderia, afavorides per la producció de plantes farratgeres i la introducció de races noves.*
+- *Emigració interna i externa dels excedents de mà d’obra, millores en els transports, urbanització, industrialització.*
 
+8) Enumera els **problemes i limitacions del sector agrari** (esquemàticament).
+- *El sector agrari té un pes excessiu en l'economia espanyola.*
+- *Ús de polítiques proteccionistes*
+- *(...)* 
+
+9) On es donen els **conflictes socials** més rellevants en el camp espanyol i per què?
+*Al sud de la península on es repartien les terres de manera desigualada.*
 

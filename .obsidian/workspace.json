@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Qüestionari.md",
+                "file": "HOME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Qüestionari"
+              "title": "HOME"
             }
           }
         ]
@@ -248,8 +248,8 @@
   },
   "active": "15cc7b407b1160d6",
   "lastOpenFiles": [
-    "Pasted image 20261023142113.png",
     "Qüestionari.md",
+    "Pasted image 20261023142113.png",
     "Kip.jpg",
     "Filosofia/4. Aristòtil.md",
     "Filosofia/3. Plató.md",
