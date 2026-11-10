@@ -30,4 +30,25 @@
 - Els verbs **ser** i **haver-hi** indiquen la presència o existència d'algú o alguna cosa:
 	- Que hi ha l'abric a l'armari? No, no hi és.
 	- Que hi ha el senyor Pou? Sí que hi és.
-- En general, s'usa **haver-hi**
+- En general, s'usa **haver-hi** quan el SN se situa després del verb, mentre que si és abans, se sol fer servir **ser**.
+- En el cas d'**estar** sempre porta una indicació temporal (explícita o implícita) de durada o permanència:
+	- La mireia estarà dues hores seguides al magatzem.
+	- Aquest any la Mireia està al magatzem.
+	- La Mireia està a Saragossa com a delegada de l'empresa.
+	- La Mireia s'està a Saragossa.
+	- Millor estar a l'hospital que no ser-hi.
+![[Pasted image 20261110141513.png|697]]
+
+## 4. Verbs anar, venir, portar, emportar-se
+- El verb **venir** s'usa per al desplaçament de l'emissor cap al receptor i viceversa:
+	- -Ara no podré **venir** perquè tenim reunió. -D'acord, **vine** quan acabeu.
+- En canvi, el verb **anar** indica un desplaçament a un lloc diferent al de l'emissor o receptor i s'indica sempre el punt d'arribada o bé es fa doble pronominal:
+	- Demà **aniré** a l'escola.
+	- Si no hi estic a gust, **me'n vaig.**
+- En el cas del verb **portar** (i dur), el que s'indica és allò que es porta per deixar-lo en un altre lloc:
+	- -Vols que et porti les claus al despatx? -No cal que me les portis.
+- Pel que fa a **emportar-se** (i endur-se) el que s'indica és treure d'un lloc (i és sempre pronominal):
+	- M'emporto les claus del despatx.
+	- Cadascú s'emportarà un llibre a casa.
+	- Menjar per emportar-se.
+![[Pasted image 20261110142546.png]]
