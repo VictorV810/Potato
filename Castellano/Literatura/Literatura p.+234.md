@@ -1,4 +1,4 @@
-# El Lenguaje Literario
+# El Lenguaje Literario 
 **DEFINICIÓN:** Lenguaje artístico usado en la literatura que pretende proporcionar
 **placer estético** al lector, oyente o espectador mediante combinaciones sorprendentes de palabras que **se alejan del uso práctico de la lengua**.
 
@@ -26,3 +26,8 @@
 -  Suele emplear un **registro culto y cuidado**, sobre todo en la poesía.
 - La **ambigüedad** deriva del lenguaje connotativo, ya que la polisemia aumenta la capacidad de sugerir emociones y sensaciones.
 - Los recursos lingüísticos del texto literario son muy diversos y afectan a todos los niveles de la lengua: **fónico, gramatical y léxico-semántico**. (FIGURAS RETÓRICAS)
+
+
+Apuntes Figuras retóricas:
+Todas las anáforas son paralelismos, pero no todos los paralelismos son anáforas
+elipsis=zeugma
