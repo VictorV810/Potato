@@ -17,4 +17,4 @@
 
 ## Literatura
 
-- [[Literatura/1. Creación literaria|1. Creación literaria]]
+- [[Literatura|1. Creación literaria]]
