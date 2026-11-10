@@ -31,3 +31,10 @@
 Apuntes Figuras retóricas:
 Todas las anáforas son paralelismos, pero no todos los paralelismos son anáforas
 elipsis=zeugma
+
+palíndromo:
+Reconocer (se escribe igual al revés)
+
+la ruta natural
+
+anita la gorda lagartona no traga la droga latina
