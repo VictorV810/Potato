@@ -332,7 +332,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": "4.0.14",
-  "lastShownStartupVersion": "4.0.18",
+  "lastShownStartupVersion": "4.0.19",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -501,15 +501,6 @@
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
-        "id": "opencode/crouton-alpha-free",
-        "displayName": "opencode/Crouton Alpha Free"
-      },
-      "configuredModelId": "d17376ec-4894-4aab-81d2-448e8c8f65eb",
-      "configuredAt": 1793876567532
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
         "id": "opencode/iceman-free",
         "displayName": "opencode/Iceman Free"
       },
@@ -533,6 +524,15 @@
       },
       "configuredModelId": "39e53063-a42e-42c8-b250-c9e0dd02471c",
       "configuredAt": 1794239021657
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/minimax-m3.1-flash-free",
+        "displayName": "opencode/MiniMax M3.1 Flash Free"
+      },
+      "configuredModelId": "2eab8897-0037-4ed4-9207-7dc1fd4f133d",
+      "configuredAt": 1794303417091
     }
   ],
   "backends": {
