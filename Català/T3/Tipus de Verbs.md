@@ -25,3 +25,9 @@
 - Els verbs **dinar, sopar, esmorzar, berenar** són intransitius. Si volem indicar la cosa menjada cal fer perífrasis:
 - `*`En Joan dina macarrons.
 - Per dinar, en Joan menja macarrons.
+
+## 3. Verbs de localització, presentació
+- Els verbs **ser** i **haver-hi** indiquen la presència o existència d'algú o alguna cosa:
+	- Que hi ha l'abric a l'armari? No, no hi és.
+	- Que hi ha el senyor Pou? Sí que hi és.
+- En general, s'usa **haver-hi**
