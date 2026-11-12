@@ -44,27 +44,27 @@ La tendència agrària espanyola creix gradualment.*
 #### Apartat 3: El desenvolupament industrial i les finances
 
 10) Què impulsa els canvis en la indústria espanyola de principis de segle XX?
-- *noves fonts d'energia (petroli i electricitat)*
-- *innovacions tècniques de la segona revolució industrial*
+- *noves fonts d'energia (petroli i electricitat)*.
+- *innovacions tècniques de la segona revolució industrial*.
 
 10) Quines són les noves fonts d’energia?
-*Electricitat, gas i petroli*
+*Electricitat, gas i petroli*.
 
 12) Quina és la tendència de la producció?
-*En creixement moderat, amb oscilacions*
+*En creixement moderat, amb oscil·lacions.*
 
 13) Nous sectors de la diversificació industrial espanyola en aquest moment.
-*Indústria química, elèctrica, mecànica i construcció d'obres públiques 
+*Indústria química, elèctrica, mecànica i construcció d'obres públiques.
 
 14) Els 2 focus tradicionals: quins eren? Continuen essent rellevants?
-*Eren Catalunya i Biscaia, segueixen essent rellevants, fins i tot diversifiquen el teixit industrial*
+*Eren Catalunya i Biscaia, segueixen essent rellevants, fins i tot diversifiquen el teixit industrial*.
 
 15) Mapa pàg.20: Quin % de la indústria espanyola suposa Catalunya el 1900?
-*En més d'un 30%*
+*En més d'un 30%*.
 
 16) Taula pàg.22: Quins són els sectors industrials amb més presència a Espanya entre 1900-1929? I a Catalunya?
-- *A Espanya: El sector alimentari i el tèxtil, seguit del sector metal·lúrgic i el químic*
-- *A Catalunya: El sector tèxtil, seguit del metal·lúrgic i l'alimentari
+- *A Espanya: El sector alimentari i el tèxtil, seguit del sector metal·lúrgic i el químic*.
+- *A Catalunya: El sector tèxtil, seguit del metal·lúrgic i l'alimentari.
 
 17) Esquematitza quines són les limitacions de la indústria espanyola a inicis de segle XX.
 - *No es va aconseguir superar el retard i arribar als nivells d’Europa.*
@@ -74,8 +74,35 @@ La tendència agrària espanyola creix gradualment.*
 - *En alguns sectors: oligopolis * i monopolis * que dificulten la competència i la innovació.*
 
 18) Quin és el mitjà de transport indispensable pel creixement econòmic espanyol d’inicis del segle XX?
-*El ferrocarril*
+*El ferrocarril.*
+
 19) Quin és el nou mitjà de transport urbà? Pista: un d’ells va atropellar Antoni Gaudí.
+*La tramvia.*
 
 20) Pel que fa a comunicacions, seran uns anys daurats. Enumera nous avenços. Quin serà el mitjà de comunicació per excel·lència al segle XX?
+- *Correu postal*
+- *Telègraf*
+- *Teletip*
+- *Telegrafia sense fils*
+- *Telèfon, mitjà de comunicació per exelència*
+
 21) Què estableix la Llei d’ordenació bancària de 1921?
+*Estableix la divisió de funcions entre la banca privada i el Banc d’Espanya (que assumirà les tasques pròpies d’un banc central: emissió i instrument de la política monetària del govern).*
+
+#### Apartat 4: Els canvis demogràfics i socials
+
+22) Quines classes socials s’ampliaran durant el primer terç del segle XX?
+*Classes mitjanes i proletariat industrial*.
+23) Sintetitza en què consisteix la transició demogràfica que es produeix a l’Espanya de principis del XX. Utilitza els termes: Taxa natalitat, taxa mortalitat, esperança de vida, creixement natural.
+*La taxa de natalitat i la taxa de mortalitat decreixen de manera simultània, diferent a altres paisos europeus, en què la mortalitat disminueix primer. Però el creixement natural sempre és positiu. Gran part del decreixement de la taxa de mortalitat és  *
+24) Tendència i destins de la migració a Ultramar.
+
+25) Què passarà amb la qüestió de l’èxode rural a inicis del ssegle XX? Relaciona-ho amb el creixement urbà.
+
+26) Mapa pàg.43: Quines són les zones més densament poblades d’Espanya 1900-1930?
+
+27) Explica com és la societat espanyola d’inicis del XX. Quin és el gran canvi modernitzador d’aquesta societat?
+
+28) Quin continua essent el grup social més nombrós?
+
+29) Condicions socials dels obrers i conquestes o millores socials/laborals a inicis del XX (recordeu la Vaga de la Canadenca).
