@@ -47,19 +47,35 @@ La tendència agrària espanyola creix gradualment.*
 - *noves fonts d'energia (petroli i electricitat)*
 - *innovacions tècniques de la segona revolució industrial*
 
-11) Quines són les noves fonts d’energia?
- *electricitat, gas i petroli*
+10) Quines són les noves fonts d’energia?
+*Electricitat, gas i petroli*
 
 12) Quina és la tendència de la producció?
- *un creixement moderat, amb oscilacions*
+*En creixement moderat, amb oscilacions*
+
 13) Nous sectors de la diversificació industrial espanyola en aquest moment.
+*Indústria química, elèctrica, mecànica i construcció d'obres públiques 
 
 14) Els 2 focus tradicionals: quins eren? Continuen essent rellevants?
+*Eren Catalunya i Biscaia, segueixen essent rellevants, fins i tot diversifiquen el teixit industrial*
+
 15) Mapa pàg.20: Quin % de la indústria espanyola suposa Catalunya el 1900?
+*En més d'un 30%*
 
 16) Taula pàg.22: Quins són els sectors industrials amb més presència a Espanya entre 1900-1929? I a Catalunya?
+- *A Espanya: El sector alimentari i el tèxtil, seguit del sector metal·lúrgic i el químic*
+- *A Catalunya: El sector tèxtil, seguit del metal·lúrgic i l'alimentari
+
 17) Esquematitza quines són les limitacions de la indústria espanyola a inicis de segle XX.
+- *No es va aconseguir superar el retard i arribar als nivells d’Europa.*
+- *Es desenvolupen més la indústria pesant i la bàsica que no pas la de consum.*
+- *Empres espanyoles eren de mida relativament petita i de poca competitivitat *. Producció orientada al mercat interior.*
+- *Elevat proteccionisme, que redueix al mínim les inversions en la renovació tecnològica de l’equipament industrial. Per això sovint hi hagué descens de la productivitat industrial.*
+- *En alguns sectors: oligopolis * i monopolis * que dificulten la competència i la innovació.*
+
 18) Quin és el mitjà de transport indispensable pel creixement econòmic espanyol d’inicis del segle XX?
+*El ferrocarril*
 19) Quin és el nou mitjà de transport urbà? Pista: un d’ells va atropellar Antoni Gaudí.
+
 20) Pel que fa a comunicacions, seran uns anys daurats. Enumera nous avenços. Quin serà el mitjà de comunicació per excel·lència al segle XX?
 21) Què estableix la Llei d’ordenació bancària de 1921?
