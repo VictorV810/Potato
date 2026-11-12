@@ -41,3 +41,25 @@ La tendència agrària espanyola creix gradualment.*
 9) On es donen els **conflictes socials** més rellevants en el camp espanyol i per què?
 *Al sud de la península on es repartien les terres de manera desigualada.*
 
+#### Apartat 3: El desenvolupament industrial i les finances
+
+10) Què impulsa els canvis en la indústria espanyola de principis de segle XX?
+- *noves fonts d'energia (petroli i electricitat)*
+- *innovacions tècniques de la segona revolució industrial*
+
+11) Quines són les noves fonts d’energia?
+ *electricitat, gas i petroli*
+
+12) Quina és la tendència de la producció?
+ *un creixement moderat, amb oscilacions*
+13) Nous sectors de la diversificació industrial espanyola en aquest moment.
+
+14) Els 2 focus tradicionals: quins eren? Continuen essent rellevants?
+15) Mapa pàg.20: Quin % de la indústria espanyola suposa Catalunya el 1900?
+
+16) Taula pàg.22: Quins són els sectors industrials amb més presència a Espanya entre 1900-1929? I a Catalunya?
+17) Esquematitza quines són les limitacions de la indústria espanyola a inicis de segle XX.
+18) Quin és el mitjà de transport indispensable pel creixement econòmic espanyol d’inicis del segle XX?
+19) Quin és el nou mitjà de transport urbà? Pista: un d’ells va atropellar Antoni Gaudí.
+20) Pel que fa a comunicacions, seran uns anys daurats. Enumera nous avenços. Quin serà el mitjà de comunicació per excel·lència al segle XX?
+21) Què estableix la Llei d’ordenació bancària de 1921?
