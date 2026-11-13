@@ -93,16 +93,24 @@ La tendència agrària espanyola creix gradualment.*
 
 22) Quines classes socials s’ampliaran durant el primer terç del segle XX?
 *Classes mitjanes i proletariat industrial*.
-23) Sintetitza en què consisteix la transició demogràfica que es produeix a l’Espanya de principis del XX. Utilitza els termes: Taxa natalitat, taxa mortalitat, esperança de vida, creixement natural.
-*La taxa de natalitat i la taxa de mortalitat decreixen de manera simultània, diferent a altres paisos europeus, en què la mortalitat disminueix primer. Però el creixement natural sempre és positiu. Gran part del decreixement de la taxa de mortalitat és  *
-24) Tendència i destins de la migració a Ultramar.
 
-25) Què passarà amb la qüestió de l’èxode rural a inicis del ssegle XX? Relaciona-ho amb el creixement urbà.
+23) Sintetitza en què consisteix la transició demogràfica que es produeix a l’Espanya de principis del XX. Utilitza els termes: Taxa natalitat, taxa mortalitat, esperança de vida, creixement natural.
+*La taxa de natalitat i la taxa de mortalitat decreixen de manera simultània, diferent a altres paisos europeus, en què la mortalitat disminueix primer. Però el creixement natural sempre és positiu. Gran part del decreixement de la taxa de mortalitat és degut al gran descens de la mortalitat infantil, que conseqüentment augmenta l'esperança de vida.*
+
+24) Tendència i destins de la migració a Ultramar.
+*Gran augment degut a WWI, van a latinoamerica.*
+
+25) Què passarà amb la qüestió de l’èxode rural a inicis del segle XX? Relaciona-ho amb el creixement urbà.
+*Segueix igual o empitjora degut als baixos salaris i l'atractiu de la indústria.*
 
 26) Mapa pàg.43: Quines són les zones més densament poblades d’Espanya 1900-1930?
+*Barcelona, Madrid, Biscaia, Guipúzcoa i Galícia en general.*
 
 27) Explica com és la societat espanyola d’inicis del XX. Quin és el gran canvi modernitzador d’aquesta societat?
+*presenta trets de modernitat i mostres del declivi amb el passat com la noblesa.*
 
 28) Quin continua essent el grup social més nombrós?
+*La pagesia.*
 
 29) Condicions socials dels obrers i conquestes o millores socials/laborals a inicis del XX (recordeu la Vaga de la Canadenca).
+*Jornada laboral de 8 hores.*
