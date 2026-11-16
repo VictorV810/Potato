@@ -533,6 +533,15 @@
       },
       "configuredModelId": "2eab8897-0037-4ed4-9207-7dc1fd4f133d",
       "configuredAt": 1794303417091
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/hy4-flash-free",
+        "displayName": "opencode/Hy4 flash Free"
+      },
+      "configuredModelId": "72122941-516e-40ea-82d1-b2c17475ccf6",
+      "configuredAt": 1794833717872
     }
   ],
   "backends": {
