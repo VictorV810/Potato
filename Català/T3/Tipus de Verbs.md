@@ -52,3 +52,21 @@
 	- Cadascú s'emportarà un llibre a casa.
 	- Menjar per emportar-se.
 ![[Pasted image 20261110142546.png]]
+
+## 5. Els participis
+- El **participi** és una forma no personal dels verbs que serveix per construir els temps compostos: he cantat, hauré cregut, havia somniat...
+- També es pot fer servir com a adjectiu:
+	- Nois **cansats**. (CN)
+	- La noia està **cansada**. (Atr)
+	- Van arribar **cansats** a casa. (Cpred)
+- El participi en temps compostos concorda amb el CD si aquest precedeix el verb (no és obligatori, pero és recomanable):
+	- Has vist les claus? -No les he **vistes**.
+	- Aquestes llaminadures, les he **pagades** jo.
+> CD + temps compost
+No les he vist
+No les he vistes (queda millor)
+
+![[Pasted image 20261117141836.png]]
+(estudiar participi irregular)
+
+Coure -> cuit o cogut (té 2 participis amb diferents significats)
