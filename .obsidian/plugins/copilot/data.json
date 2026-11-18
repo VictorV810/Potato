@@ -474,15 +474,6 @@
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
-        "id": "opencode/glm-5.3-flash-free",
-        "displayName": "opencode/GLM-5.3-Flash Free"
-      },
-      "configuredModelId": "96a374bb-4da0-4844-b83d-9c5bcbf46a8e",
-      "configuredAt": 1792165094634
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
         "id": "opencode/nemotron-3.5-super-vl-free",
         "displayName": "opencode/Nemotron 3.5 Super VL Free"
       },
