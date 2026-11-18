@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Català/T3/Tipus de Verbs.md",
+                "file": "Filosofia/Pàgines de filosofia.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tipus de Verbs"
+              "title": "Pàgines de filosofia"
+            }
+          },
+          {
+            "id": "1d754958e32871a9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "exercici filosofia.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "exercici filosofia"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -225,8 +240,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 411.3607177734375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -246,11 +260,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "15cc7b407b1160d6",
+  "active": "1d754958e32871a9",
   "lastOpenFiles": [
+    "Filosofia/5. Filosofia Hel·lenística.md",
+    "exercici filosofia.md",
+    "copilot/copilot-conversations/agent__utilitza_miyo_per_respondre_aquestes_preguntes_si_us_plau@20261118_114450.md",
+    "Filosofia/Pàgines de filosofia.md",
+    "Filosofia/FILOSOFIA 2 BAT.md",
+    "Filosofia/Exemple d'exàmen- Plató.md",
+    "Filosofia/Exemple 2 d'examen.md",
+    "Català/T3/Tipus de Verbs.md",
     "Pasted image 20261117141836.png",
     "Català/T3/_Tema 3- Els sons vocàlics. Tipus de verbs..md",
-    "Català/T3/Tipus de Verbs.md",
     "Castellano/Conocimiento lingüístico/3. Orígenes del léxico castellano.md",
     "copilot/copilot-conversations/agent__ordename_bien_el_apartado_de_préstamos_léxicos_o_extranjerismos_porfa@20261117_105049.md",
     "Castellano/Literatura/Literatura p.+234.md",
@@ -258,7 +279,6 @@
     "Castellano/Conocimiento lingüístico/1. Los niveles de la lengua.md",
     "Castellano/Conocimiento lingüístico/2. La estructura y formación de las palabras.md",
     "Bloque 1 - Variedad discursiva.md",
-    "Filosofia/5. Filosofia Hel·lenística.md",
     "Història d'Espanya/Qüestionari.md",
     "Història d'Espanya/EXC-Antic règim vs Liberalisme.md",
     "Història d'Espanya/Història d'Espanya.md",
@@ -273,11 +293,6 @@
     "Filosofia/3. Plató.md",
     "Filosofia/2. Sòcrates i els sofistes.md",
     "Filosofia/1. Presocràtics.md",
-    "Castellano/1.Variedad discursiva/Coherencia.md",
-    "Castellano/1.Variedad discursiva/2. La tipología textual.md",
-    "copilot/copilot-conversations/agent__puedes_hacer_que_no_se_me_abra_home_nada_mas@20261105_164541.md",
-    "copilot/copilot-conversations/agent__porque_me_falla_el_plugin_de_discord_rp@20261105_121031.md",
-    "copilot/skills/json-canvas/SKILL.md",
     "copilot/skills/json-canvas/LICENSE",
     "copilot/skills/json-canvas/references",
     "copilot/skills/json-canvas",
@@ -292,7 +307,6 @@
     "Català/T1/IMG-Elements i funcions de la comunicació.png",
     "Elements i funcions de la comunicació.png",
     "Català/T1/IMG-Els tipus de text.png",
-    "copilot/copilot-conversations/attachments/copilot-image-a4d1120bc91de6ce29a956d32facaec06131b3d51b02216cc6519250299894e7.png",
-    "copilot/copilot-conversations/attachments/copilot-image-405a3e7f584d34dc0346e841be16a66883bfc91997ed56a11bf2b36a5f9d22cd.png"
+    "copilot/copilot-conversations/attachments/copilot-image-a4d1120bc91de6ce29a956d32facaec06131b3d51b02216cc6519250299894e7.png"
   ]
 }

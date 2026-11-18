@@ -1,0 +1,3 @@
+- Davant les dificultats per a aconseguir el que es vol, la renúncia estoica a tot desig és la millor solució?
+*És bona idea la renúncia perquè si el patiment neix del desig d'allò que no depèn de nosaltres. Deixar-ho pot evitar la frustració, l'angoixa i la dependència dels resultats incerts. Però una renúncia total  *
+- La renúncia estoica, et sembla positiva o negativa segons el que es desitgi, o bé consideres que s'hauria d'aplicar a qualsevol desig?
