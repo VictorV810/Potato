@@ -524,6 +524,15 @@
       },
       "configuredModelId": "72122941-516e-40ea-82d1-b2c17475ccf6",
       "configuredAt": 1794833717872
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/tidepool-alpha-free",
+        "displayName": "opencode/Tidepool Alpha Free"
+      },
+      "configuredModelId": "b27c25d3-00b7-4bd1-9ba6-43dbcc812692",
+      "configuredAt": 1795084486279
     }
   ],
   "backends": {
