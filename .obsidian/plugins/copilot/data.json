@@ -332,7 +332,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": "4.0.20",
-  "lastShownStartupVersion": "4.0.20",
+  "lastShownStartupVersion": "4.1.0",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -497,15 +497,6 @@
       },
       "configuredModelId": "e53d727b-656c-43c5-b746-4c7c2f8757c7",
       "configuredAt": 1794053349631
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
-        "id": "opencode/longcat-2.5-free",
-        "displayName": "opencode/LongCat 2.5 Free"
-      },
-      "configuredModelId": "39e53063-a42e-42c8-b250-c9e0dd02471c",
-      "configuredAt": 1794239021657
     },
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
