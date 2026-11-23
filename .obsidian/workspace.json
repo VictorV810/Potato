@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Català/T3/Tipus de Verbs.md",
+                "file": "Filosofia/3. Plató.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tipus de Verbs"
+              "title": "3. Plató"
             }
           }
         ],
@@ -254,7 +254,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 378.95379638671875
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -274,8 +275,12 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "bf88b10c05a5f59c",
+  "active": "a9f27404e2fc20b3",
   "lastOpenFiles": [
+    "Filosofia/Exemple d'exàmen- Plató.md",
+    "Filosofia/FILOSOFIA 2 BAT.md",
+    "Filosofia/Pàgines de filosofia.md",
+    "Català/T3/Tipus de Verbs.md",
     "Català/T3/_Tema 3- Els sons vocàlics. Tipus de verbs..md",
     "copilot/copilot-conversations/agent__actualizame_obsidian_a_la_ultima_versión_porfavor@20261122_235918.md",
     "copilot/skills/obsidian-markdown/SKILL.md",
@@ -301,11 +306,7 @@
     "Castellano/1.Variedad discursiva/2. La tipología textual.md",
     "Castellano/1.Variedad discursiva/1. El texto.md",
     "Castellano/Conocimiento lingüístico/2. La estructura y formación de las palabras.md",
-    "Castellano/Conocimiento lingüístico/1. Los niveles de la lengua.md",
     "deepseek_mermaid_20261120_edc43c.svg",
-    "Excalidraw/Drawing 2026-11-20 14.27.55.excalidraw.md",
-    "Excalidraw/Drawing 2026-11-20 14.26.39.excalidraw.md",
-    "Excalidraw/Drawing 2026-11-20 14.25.27.excalidraw.md",
     "Pasted image 20261117141836.png",
     "Pasted image 20261110142546.png",
     "Pasted image 20261110141513.png",
