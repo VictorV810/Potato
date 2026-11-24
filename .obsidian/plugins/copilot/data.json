@@ -515,15 +515,6 @@
       },
       "configuredModelId": "b27c25d3-00b7-4bd1-9ba6-43dbcc812692",
       "configuredAt": 1795084486279
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
-        "id": "opencode/qwen4-max-free",
-        "displayName": "opencode/Qwen4 Max Free"
-      },
-      "configuredModelId": "96bb199f-e190-4af7-b977-73b005d0ec59",
-      "configuredAt": 1795439503678
     }
   ],
   "backends": {
