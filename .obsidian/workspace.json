@@ -25,12 +25,14 @@
             "id": "1e871877dd744b37",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Filosofia/EXC-Filo/EXC-Esquema Plató.md"
+                "file": "Filosofia/3. Plató.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "EXC-Esquema Plató"
+              "icon": "lucide-file",
+              "title": "3. Plató"
             }
           }
         ],
@@ -261,10 +263,11 @@
   },
   "active": "1e871877dd744b37",
   "lastOpenFiles": [
-    "Filosofia/EXC-Filo/EXC-Fragments de La República de Plató.md",
-    "Filosofia/EXC-Filo/EXC-Les parts de l'anima.md",
-    "Filosofia/3. Plató.md",
     "Filosofia/EXC-Filo/EXC-Esquema Plató.md",
+    "Filosofia/3. Plató.md",
+    "Filosofia/EXC-Filo/EXC-Fragments de La República de Plató.md",
+    "Filosofia/EXC-Filo/Isomorfisme.md",
+    "Filosofia/EXC-Filo/EXC-Les parts de l'anima.md",
     "Filosofia/EXC-Filo/EXC-Esquema dels Presocràtics.md",
     "Filosofia/EXC-Filo/EXC-Dualisme Antropològic.md",
     "Filosofia/EXC-Filo/EXC-Al·legoria de la línia.md",
@@ -289,7 +292,6 @@
     "copilot/skills/obsidian-markdown/references",
     "copilot/skills/obsidian-markdown",
     "Català/T2/_TEMA 2- La literatura catalana de preguerra.md",
-    "Català/T2/Joan Puig i Ferreter, Aigües Encantades.md",
     "deepseek_mermaid_20261120_edc43c.svg",
     "Pasted image 20261117141836.png",
     "Pasted image 20261110142546.png",
