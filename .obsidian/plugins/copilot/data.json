@@ -515,6 +515,15 @@
       },
       "configuredModelId": "b27c25d3-00b7-4bd1-9ba6-43dbcc812692",
       "configuredAt": 1795084486279
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/seaglass-alpha-free",
+        "displayName": "opencode/Seaglass Alpha Free"
+      },
+      "configuredModelId": "42736a1d-f071-4e86-9a7f-348b95422174",
+      "configuredAt": 1795727465717
     }
   ],
   "backends": {
