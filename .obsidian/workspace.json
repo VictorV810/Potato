@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Castellano/Contenidos 1R trimestre.md",
+                "file": "Castellano/1.Variedad discursiva/1. El texto.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Contenidos 1R trimestre"
+              "title": "1. El texto"
             }
           }
         ]
@@ -248,12 +248,13 @@
   },
   "active": "df01d7c5dd1cd0d6",
   "lastOpenFiles": [
+    "Castellano/1.Variedad discursiva/2. La tipología textual.md",
+    "Castellano/Contenidos 1R trimestre.md",
     "Castellano/Esquema de la tipología textual según el ámbito de uso.md",
     "Castellano/Literatura/Literatura p.+234.md",
     "Castellano/Conocimiento lingüístico/1. Los niveles de la lengua.md",
     "Castellano/Conocimiento lingüístico/2. La estructura y formación de las palabras.md",
     "Castellano/Conocimiento lingüístico/3. Orígenes del léxico castellano.md",
-    "Castellano/1.Variedad discursiva/2. La tipología textual.md",
     "Castellano/1.Variedad discursiva/1. El texto.md",
     "Filosofia/3. Plató.md",
     "Filosofia/EXC-Filo/EXC-Esquema Plató.md",
@@ -274,7 +275,6 @@
     "copilot/skills/obsidian-markdown/SKILL.md",
     "copilot/skills/obsidian-markdown/LICENSE",
     "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
-    "copilot/skills/obsidian-markdown/references/EMBEDS.md",
     "copilot/skills/obsidian-markdown/references",
     "copilot/skills/obsidian-markdown",
     "deepseek_mermaid_20261120_edc43c.svg",
