@@ -225,8 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 311.4013671875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -246,8 +245,9 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "df01d7c5dd1cd0d6",
+  "active": "bf88b10c05a5f59c",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/agent__puedo_copiar_todo_mi_obsidian_(con_los_plugins_y_todo)@20261128_145802.md",
     "copilot/copilot-conversations/agent__ajuda'm_a_posar_tots_els_termes_en_h4_porfa@20261128_130514.md",
     "Història d'Espanya/EXC-Antic règim vs Liberalisme.md",
     "Història d'Espanya/Qüestionari.md",
@@ -273,7 +273,6 @@
     "copilot/copilot-conversations/agent__puedes_hacer_una_tabla_en_el_ejercicio@20261124_111115.md",
     "Castellano/Norma lingüística/1. Repaso de norma lingüística.md",
     "Filosofia/Pàgines de filosofia.md",
-    "Filosofia/Exemple d'exàmen- Plató.md",
     "copilot/skills/obsidian-markdown/LICENSE",
     "copilot/skills/obsidian-markdown/references",
     "copilot/skills/obsidian-markdown",
