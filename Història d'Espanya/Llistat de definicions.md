@@ -143,4 +143,115 @@ Base social: cercles tradicionalistes. Amb el canvi de segle reorganització i d
 #### Anarquisme i terrorisme (Mano Negra)
 
 
-# Tema 5:
+# Tema 5: El regnat d’Alfons XIII. La crisi de la Restauració
+#### Alfons XIII
+
+1
+
+#### Regeneracionisme
+#### La cuartelada de 1905 i la Llei de jurisdiccions de 1906
+#### Maura i el regeneracionisme conservador
+
+1.1.
+
+#### Llei electoral de 1907
+#### Conferència d’Algesires 1906
+#### Protectorat espanyol al Marroc. El Rif
+#### La setmana Tràgica
+#### Barranco del Lobo
+#### Vaga general 26 juliol 1909
+#### Francesc ferrer i Guàrdia
+#### Canalejas i el regeneracionisme liberal: Llei de cadenat
+
+1.2.
+
+#### Llei de mancomunitats
+#### Unión republicana 1903
+
+2.1.
+
+#### Republicanisme moderat: Partit reformista (Melquíades Álvarez)
+#### Republicanisme radical: Partit radical (Lerroux)
+#### La Lliga Regionalista (Cambó, Prat de la Riba)
+#### Centre Nacionalista Republicà
+#### Solidaritat Catalana
+
+2.2
+
+#### Mancomunitat de Catalunya
+#### L’anarquisme a ppis segle XX
+#### Sindicat Solidaritat obrera 1907
+#### CNT (4.2. Moderats-Salvador Seguí/ Radicals-Durruti)
+
+2.3
+
+#### Socialisme a ppis segle XX
+#### Eduardo Dato
+
+3.1
+
+#### Conseqüències impacte Primera Guerra Mundial a Espanya
+#### Juntes de Defensa
+
+3.2
+
+#### Assemblea de Parlamentaris, Barcelona 1917
+#### Vaga agost 1917
+#### Partit Comunista d’Espanya (PCE)
+
+4.1
+
+#### Acció Catalana, 1922
+#### Unió de Rabassaires, 1922 (Lluís Companys)
+#### Estat català (Francesc Macià)
+#### Sindicats Lliures
+
+4.2
+
+#### Trienni Bolxevic 1918-20
+
+4.3
+
+#### La Vaga de la Canadenca 1919
+#### Desastre d’Annual i conseqüències (Expedient Picasso)
+
+4.4.
+
+#### Dictadura de Primo de Rivera
+
+5
+
+#### Cop d’Estat 13 setembre 1923
+
+5.1
+
+#### Directori Militar 1923-25
+
+5.2
+
+#### Directori Civil 1925-30
+#### Unión Patriòtica 1924
+#### Assemblea Nacional Consultiva 1926
+#### Campsa
+#### Telefònica
+#### Exposició Sevilla i Barcelona
+#### Organització Corporativa Nacional
+
+5.3
+
+#### Sanjuanada
+
+5.4.
+
+#### Alianza Republicana
+#### Derecha Liberal Republicana
+#### Esquerra Republicana de Catalunya
+#### 1931
+#### FAI
+#### Pacte de San Sebastià 1930
+
+5.5
+
+#### Almirall Aznar
+#### Eleccions municipals 12 abril 1931
+#### Proclamació Segona República 114 d’abril 1931
