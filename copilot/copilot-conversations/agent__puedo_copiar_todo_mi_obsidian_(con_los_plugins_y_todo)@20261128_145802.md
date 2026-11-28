@@ -61,7 +61,7 @@ Lo que he visto en tu configuración:
 - **Auto commit-and-sync cada 15 min**, con push activado (`autoSaveInterval: 15`, `disablePush: false`) y **pull cada 15 min**. O sea que, con Obsidian abierto, los cambios se commitean y se suben a GitHub solos.
 - Ahora mismo **no hay commits pendientes de subir** (`origin/main` está al día).
 - Sí se sube la configuración: de 226 archivos versionados, 63 están dentro de `.obsidian` (plugins, temas, ajustes, workspace). No tienes `.gitignore`, así que prácticamente todo se versiona; conviene revisar que no haya tokens o claves en los `data.json`.
-- **Hay cambios sin commitear en este momento**: `workspace.json`, la nota [[Història d'Espanya/1.- La Restauració Borbònica (1875-1931)]], un `.svg` borrado y una conversación nueva de Copilot. Se subirán en el próximo ciclo de 15 min; si cierras Obsidian antes, puedes forzar el comando **Vault backup** de Obsidian Git.
+- **Hay cambios sin commitear en este momento**: `workspace.json`, la nota [[Llistat de definicions]], un `.svg` borrado y una conversación nueva de Copilot. Se subirán en el próximo ciclo de 15 min; si cierras Obsidian antes, puedes forzar el comando **Vault backup** de Obsidian Git.
 - Al intentar abrir el repo sin autenticarme, GitHub devuelve 404: parece privado (o ya no existe con ese nombre). Confírmalo en GitHub, porque si fuera público, tus apuntes estarían expuestos.
 
 Para el otro dispositivo, entonces, tienes dos opciones: **clonar el repo** (`git clone https://github.com/VictorV810/Potato.git`) —necesitarás Git y授权 en GitHub, y luego reconfigurar la ruta de Copilot/OpenCode y las credenciales de Git— o simplemente **copiar la carpeta**, que es más directo e incluye lo que aún no se haya subido.

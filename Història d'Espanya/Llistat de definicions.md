@@ -1,4 +1,4 @@
-## llistat de definicions:
+# Tema 3: La Restauració Borbònica (1875-1931)
 #### Antonio Cánovas del Castillo
 Dirigent del partit Conservador.
 
@@ -112,9 +112,13 @@ Escriptors i Intel·lectuals molt importants en aquell moment (no cal saber noms
 Perden la guerra 3ª carlina l'any 1876, deixen la guerra i s'obren a la política. Cándido Nocedal és nomenat representant de Carles a Espanya. Apropa el carlisme al catolicisme intransigent.
 L'any 1885 es divideix en:
 #### Partit Integrista (Cándido Nocedal)
-Seguidors de Nocedal, poca rellevància i es dissol l'any 1891
+Seguidors de Nocedal, poca rellevància i es dissol l'any 1896
 #### Juntes Tradicionalistes
+Sector pròpiament carlí.
+Base social: cercles tradicionalistes. Amb el canvi de segle reorganització i divisió interna.
+
 #### Nacionalisme català
+
 #### Renaixença
 #### Republicanisme federal català (Valentí Almirall)
 #### Unió Catalanista
@@ -139,4 +143,4 @@ Seguidors de Nocedal, poca rellevància i es dissol l'any 1891
 #### Anarquisme i terrorisme (Mano Negra)
 
 
-
+# Tema 5:
