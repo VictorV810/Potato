@@ -160,6 +160,7 @@ nou corrent ideològic que denunciava el sistema polític oligàrquic i planteja
 - Cuartelada: **Enfrontament entre militars i catalanistes**: militars assalten la revista satírica Cu-cut! I la redacció de La Veu de Catalunya, Acusades de ridiculitzar l’exèrcit.
 - Llei de jurisdiccions: els delictes contra l’exèrcit i la pàtria serien jutjats per tribunals militars. (Aprovada sota pressió militar, augmentava el poder dels militars.)
 
+1.1.
 #### Maura i el regeneracionisme conservador
 - el conservador volia dur a terme reformes per:
 	- Convertir el poble en el protagonista del canvi democràtic.
@@ -169,12 +170,19 @@ nou corrent ideològic que denunciava el sistema polític oligàrquic i planteja
 	- **Afavorir política econòmica:** d’intervenció estatal, de protecció i foment de la indústria nacional.
 	- **Mesures socials:** creació de l’Instituto Nacional de Previsión, Llei de descans, legalització de la vaga.
 
-1.1.
-
 #### Llei electoral de 1907
+Proclama el vot secret i obligatori. Volia:
+* fer una neteja electoral (no ho va aconseguir), atraure classes mitjanes, erradicar el caciquisme.
+
 #### Conferència d’Algesires 1906
+Espanya i França fixen les seves àrees d'infuència sobre el Marroc (i el protectorat*).
+
 #### Protectorat espanyol al Marroc. El Rif
+**Protectorat**: territori colonial on ja existia un estat amb administració pròpia, respectat per la potència colonial (en teoria), però a la pràctica governava i exercia el control polític i militar.
+
 #### La setmana Tràgica
+
+
 #### Barranco del Lobo
 #### Vaga general 26 juliol 1909
 #### Francesc ferrer i Guàrdia
