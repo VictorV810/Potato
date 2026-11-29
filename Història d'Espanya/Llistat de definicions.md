@@ -163,7 +163,11 @@ nou corrent ideològic que denunciava el sistema polític oligàrquic i planteja
 #### Maura i el regeneracionisme conservador
 - el conservador volia dur a terme reformes per:
 	- Convertir el poble en el protagonista del canvi democràtic.
-	- Tornar la confiança en les institucions
+	- Tornar la confiança en les institucions.
+	- Evitar la revolució des de baix. 
+- Les seves reformes no van tenir suport d'altres partits, pero els seus programes van sortir endevant, com:
+	- **Afavorir política econòmica:** d’intervenció estatal, de protecció i foment de la indústria nacional.
+	- **Mesures socials:** creació de l’Instituto Nacional de Previsión, Llei de descans, legalització de la vaga.
 
 1.1.
 
