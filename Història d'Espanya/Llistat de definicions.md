@@ -145,12 +145,25 @@ Base social: cercles tradicionalistes. Amb el canvi de segle reorganització i d
 
 # Tema 5: El regnat d’Alfons XIII. La crisi de la Restauració
 #### Alfons XIII
+- Neix al Palau Reial de Madrid el 17 de maig de 1886.
+- Fill pòstum d'Alfons XII d'Espanya i de l'arxiduquessa Maria Cristina d'Àustria.
+- Rei d'Espanya (1902-1931).
+- Cap de la casa reial espanyola (1931-1941).
+- Mor a Roma el 28 de febrer de 1941.
 
 1
 
 #### Regeneracionisme
+nou corrent ideològic que denunciava el sistema polític oligàrquic i plantejava unes propostes per la modernització política, social i econòmica d’Espanya.
+
 #### La cuartelada de 1905 i la Llei de jurisdiccions de 1906
+- Cuartelada: **Enfrontament entre militars i catalanistes**: militars assalten la revista satírica Cu-cut! I la redacció de La Veu de Catalunya, Acusades de ridiculitzar l’exèrcit.
+- Llei de jurisdiccions: els delictes contra l’exèrcit i la pàtria serien jutjats per tribunals militars. (Aprovada sota pressió militar, augmentava el poder dels militars.)
+
 #### Maura i el regeneracionisme conservador
+- el conservador volia dur a terme reformes per:
+	- Convertir el poble en el protagonista del canvi democràtic.
+	- Tornar la confiança en les institucions
 
 1.1.
 
