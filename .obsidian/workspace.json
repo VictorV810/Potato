@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Història d'Espanya/Llistat de definicions.md",
+                "file": "Història d'Espanya/Qüestionari.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Llistat de definicions"
+              "title": "Qüestionari"
             }
           }
         ]
@@ -248,8 +248,8 @@
   },
   "active": "df01d7c5dd1cd0d6",
   "lastOpenFiles": [
-    "Història d'Espanya/Qüestionari.md",
     "Història d'Espanya/Llistat de definicions.md",
+    "Història d'Espanya/Qüestionari.md",
     "Història d'Espanya/Història d'Espanya.md",
     "Filosofia/EXC-Filo/EXC-Dualisme Antropològic.md",
     "Excalidraw/Drawing 2026-11-20 14.27.55.excalidraw.md",
