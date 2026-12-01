@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/4. Aristòtil.md",
+                "file": "Filosofia/3. Plató.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4. Aristòtil"
+              "title": "3. Plató"
             }
           }
         ]
@@ -248,8 +248,8 @@
   },
   "active": "df01d7c5dd1cd0d6",
   "lastOpenFiles": [
-    "Filosofia/3. Plató.md",
     "Filosofia/4. Aristòtil.md",
+    "Filosofia/3. Plató.md",
     "Filosofia/-Bloc 1 - Filosofia antiga (Índex).md",
     "Català/T3/Tipus de Verbs.md",
     "Català/T3/_Tema 3- Els sons vocàlics. Tipus de verbs..md",
