@@ -1,0 +1,18 @@
+{
+  "scope": "note",
+  "globalEnabled": false,
+  "pageSize": "a4",
+  "marginMm": 25.4,
+  "gapPx": 24,
+  "propertiesMode": "sidebar",
+  "calloutStyle": "cards",
+  "background": "plain",
+  "toolbarScope": "paginated",
+  "hiddenControls": [],
+  "commandButtons": [
+    {
+      "commandId": "better-export-pdf:export-current-file-to-pdf",
+      "icon": "file-down"
+    }
+  ]
+}

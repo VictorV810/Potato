@@ -219,14 +219,25 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "1c1dda53cf2529fe",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Pneumàtica Tecno/Dossier Pneumàtica.md"
+              },
+              "icon": "lucide-info",
+              "title": "Propiedades del archivo"
+            }
           }
         ],
         "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -247,7 +258,7 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "5ce2d0a3a542672a",
+  "active": "bf88b10c05a5f59c",
   "lastOpenFiles": [
     "copilot/copilot-conversations/agent__como_hago_que_se_vean_las_paginas_en_este_documento,@20261203_170156.md",
     "copilot/skills/json-canvas/SKILL.md",

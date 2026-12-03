@@ -2,12 +2,12 @@
 epoch: 1796313716638
 mode: agent
 backendId: opencode
-sessionId: ses_dc35dd4adffe2CE01xsPXq3Y4T
+sessionId: "ses_dc35dd4adffe2CE01xsPXq3Y4T"
 model: '{"baseModelId":"opencode/big-pickle","effort":null}'
 tags:
   - copilot-conversation
-topic: Veure pàgines al Dossier Pneumàtica
-usage: '{"usedTokens":34798,"contextWindow":200000,"updatedAt":1796314214462}'
+topic: "Veure pàgines al Dossier Pneumàtica"
+usage: '{"usedTokens":51606,"contextWindow":200000,"updatedAt":1796314900722}'
 lastAccessedAt: 1796314249434
 ---
 
@@ -73,3 +73,54 @@ Después:
 Un aviso: Pagewise es de los plugins que todavía no pasó la revisión manual de Obsidian, así que al activarlo puede saltarte una advertencia. Es normal, elegí confiar en el plugin.
 <!-- copilot-message {"tools":["$reg = Invoke-RestMethod \"https://raw.githubusercontent.com/obsidianmd/obsidian-releases/master/community-plugins.json\" $reg | Where-Object { $_.id -in @(\"pagewise\",\"better-export-pdf\") } | Select-Object id,name,author,repo,description | ConvertTo-Json -Depth 4 (execute)","$repos = @(\"l1xnan/obsidian-better-export-pdf\",\"ttangents/obsidian-pagewise\") foreach ($r in $repos) { try { $rel = Invoke-RestMethod -Uri \"https://api.github.com/repos/$r/releases/latest\" -Headers @{ \"User-Agent\" = \"obsidian-copilot\" } Write-Output \"== $r tag=$($rel.tag_name)\" $rel.assets | ForEach-Object { Write-Output (\" {0} {1} bytes {2}\" -f $_.name, $_.size, $_.browser_download_url) } } catch { Write-Output \"ERROR $r : $($_.Exception.Message)\" } } (execute)","$ErrorActionPreference = \"Stop\" $base = \".obsidian\\plugins\" $plan = @( @{ id=\"better-export-pdf\"; tag=\"2.1.0\"; repo=\"l1xnan/obsidian-better-export-pdf\"; files=@(\"main.js\",\"manifest.json\",\"styles.css\") }, @{ id=\"pagewise\"; tag=\"0.40.0\"; repo=\"ttangents/obsidian-pagewise\"; files=@(\"main.js\",\"manifest.json\",\"styles.css\") } ) foreach ($p in $plan) { $dir = Join-Path $base $p.id New-Item -ItemType Directory -Force -Path $dir | Out-Null foreach ($f in $p.files) { $url = \"https://github.com/$($p.repo)/releases/download/$($p.tag)/$f\" Invoke-WebRequest -Uri $url -OutFile (Join-Path $dir $f) -UseBasicParsing } Write-Output \"--- $($p.id) ---\" Get-ChildItem -LiteralPath $dir | Select-Object Name, Length | Format-Table -AutoSize Get-Content (Join-Path $dir \"manifest.json\") } (execute)","edit (edit): .obsidian/community-plugins.json","$p = Join-Path $env:LOCALAPPDATA \"Obsidian\\Obsidian.exe\" if (Test-Path $p) { (Get-Item $p).VersionInfo | Select-Object ProductVersion, FileVersion | Format-List } else { Write-Output \"no exe at $p\" } Get-ChildItem (Join-Path $env:LOCALAPPDATA \"Obsidian\") -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Name (execute)","$proc = Get-Process -Name \"Obsidian\" -ErrorAction SilentlyContinue | Select-Object -First 1 if ($proc) { Write-Output \"Path: $($proc.Path)\" if ($proc.Path) { (Get-Item $proc.Path).VersionInfo | Select-Object ProductVersion, FileVersion | Format-List } } else { Write-Output \"Obsidian no está corriendo\" } Get-Content \".obsidian\\community-plugins.json\" (execute)","foreach ($id in @(\"better-export-pdf\",\"pagewise\")) { $m = Get-Content \".obsidian\\plugins\\$id\\manifest.json\" -Raw | ConvertFrom-Json $js = Get-Content \".obsidian\\plugins\\$id\\main.js\" -TotalCount 1 Write-Output (\"{0}: v{1} | main.js empieza con: {2}\" -f $id, $m.version, $js.Substring(0, [Math]::Min(40, $js.Length))) } $null = Get-Content \".obsidian\\community-plugins.json\" -Raw | ConvertFrom-Json Write-Output \"community-plugins.json válido\" (execute)"]} -->
 [Timestamp: 2026/12/03 17:09:03]
+
+**user**: no encuentro el pagewise para activarlo
+<!-- copilot-message {"notes":["Pneumàtica Tecno/Dossier Pneumàtica.md"]} -->
+[Timestamp: 2026/12/03 17:16:30]
+
+**ai**: Pagewise ya está instalado **y activo** — no hace falta activarlo desde Community plugins. Te lo confirmo: el plugin cargó y creó su `data.json` a las 17:12, con la paginación ya configurada en "solo esta nota".
+
+Lo que no encontrás es la entrada en Ajustes. Está en otro lado:
+
+- **Ajustes → barra lateral izquierda**, buscá una entrada propia llamada **Pagewise** (aparece junto a Templater, Dataview, etc., no dentro de "Plugins de la comunidad"). Ahí están las opciones de tamaño de hoja, márgenes y alcance.
+
+Para activar la vista de páginas en la nota:
+
+1. Abrí [[Dossier Pneumàtica]].
+2. **Ctrl+P** → escribí `paginated` → "Pagewise: Toggle paginated view for this note".
+   - O el ícono de **libro** en la cinta izquierda ("Toggle paginated view (Pagewise)"). Si no lo ves, hacé clic en el `»` al final de la cinta.
+3. Pasá a **vista de lectura** (Ctrl+E). En modo edición la nota sigue siendo una hoja larga, es normal.
+
+Si ni el comando ni el ícono aparecen, recargá con **Ctrl+R** y probá de nuevo. Decime qué ves en el menú Ctrl+P al escribir "pagewise" y seguimos desde ahí.
+<!-- copilot-message {"tools":["Write-Output \"--- community-plugins.json ---\" Get-Content \".obsidian\\community-plugins.json\" -Raw Write-Output \"--- carpeta pagewise ---\" if (Test-Path \".obsidian\\plugins\\pagewise\") { Get-ChildItem \".obsidian\\plugins\\pagewise\" | Select-Object Name, Length | Format-Table -AutoSize } else { Write-Output \"NO EXISTE la carpeta\" } Write-Output \"--- proceso Obsidian ---\" $p = Get-Process -Name Obsidian -ErrorAction SilentlyContinue if ($p) { Write-Output (\"corriendo, inicio: \" + ($p | Sort-Object StartTime | Select-Object -First 1).StartTime) } else { Write-Output \"no está corriendo\" } Write-Output \"--- mtime archivos ---\" Get-ChildItem \".obsidian\\plugins\\pagewise\",\"\\.obsidian\\community-plugins.json\" -ErrorAction SilentlyContinue | Select-Object FullName, LastWriteTime (execute)","Write-Output \"--- data.json pagewise ---\" Get-Content \".obsidian\\plugins\\pagewise\\data.json\" -Raw Write-Output \"--- fechas detalladas ---\" Get-Item \".obsidian\\plugins\\pagewise\\data.json\" | Select-Object CreationTime, LastWriteTime | Format-List Get-Process -Name Obsidian -ErrorAction SilentlyContinue | Sort-Object StartTime | Select-Object -First 1 -Property StartTime | Format-List Write-Output \"--- comandos en main.js ---\" Select-String -Path \".obsidian\\plugins\\pagewise\\main.js\" -Pattern 'addCommand\\(\\{[^}]{0,200}' -AllMatches | ForEach-Object { $_.Matches.Value } | Select-Object -First 10 (execute)","$js = Get-Content \".obsidian\\plugins\\pagewise\\main.js\" -Raw [regex]::Matches($js, 'addRibbonIcon\\([^;]{0,160}') | ForEach-Object { $_.Value } Write-Output \"--- nombres con paginat ---\" [regex]::Matches($js, '\"[^\"]{0,60}[Pp]aginat[^\"]{0,60}\"') | ForEach-Object { $_.Value } | Sort-Object -Unique | Select-Object -First 25 Write-Output \"--- ids de comando ---\" [regex]::Matches($js, 'id:\"[^\"]{1,60}\",\\s*name:\"[^\"]{1,90}\"') | ForEach-Object { $_.Value } | Sort-Object -Unique | Select-Object -First 25 (execute)"]} -->
+[Timestamp: 2026/12/03 17:16:30]
+
+**user**: era mi problema, no veía el icono. Pero este plugin no separa por paginas
+<!-- copilot-message {"notes":["Pneumàtica Tecno/Dossier Pneumàtica.md"]} -->
+[Timestamp: 2026/12/03 17:20:29]
+
+**ai**: Pagewise sí pagina, pero **solo en vista de lectura**. En modo edición (Live Preview) muestra una sola hoja larga a propósito, para que puedas escribir sin cortes. Por eso parece que no separa.
+
+Probá así:
+
+1. Abrí [[Dossier Pneumàtica]].
+2. **Ctrl+E** para pasar a vista de lectura.
+3. Deberías ver hojas A4 apiladas, con sombra, espacio entre ellas y el número de página al pie de cada una.
+
+Si en vista de lectura sigue todo continuo:
+
+- Mirá el ícono de libro: tiene que quedar **marcado** mientras la nota está paginada. Click una vez para apagarlo y otra para prenderlo, ya estando en vista de lectura.
+- El modo "solo esta nota" se desactiva al cambiar de nota, así que si saltaste a otra y volviste, puede haberse apagado. Volvé a activarlo.
+
+Tené en cuenta que Pagewise no crea páginas reales en el archivo: simula los cortes insertando espacios, para que veas dónde caería cada página. El PDF real lo sigue armando la exportación.
+
+Para ver las páginas **reales** del PDF antes de entregarlo, usá Better Export PDF → **Export to PDF**: ahí tenés la vista previa paginada y la numeración en el pie. Si querés, te configuro esa exportación en A4 con números de página.
+<!-- copilot-message {"tools":["Write-Output \"--- nota ---\" Get-Item \"Pneumàtica Tecno\\Dossier Pneumàtica.md\" | Select-Object Length, LastWriteTime | Format-List Get-Content \"Pneumàtica Tecno\\Dossier Pneumàtica.md\" -Raw | Select-Object -First 1 Write-Output \"--- data.json ---\" Get-Content \".obsidian\\plugins\\pagewise\\data.json\" -Raw (execute)","$js = Get-Content \".obsidian\\plugins\\pagewise\\main.js\" -Raw Write-Output \"--- paginator ---\" $i = $js.IndexOf(\"src/pagination/paginator.ts\") if ($i -ge 0) { $js.Substring($i, [Math]::Min(3000, $js.Length - $i)) } (execute)","$js = Get-Content \".obsidian\\plugins\\pagewise\\main.js\" -Raw foreach ($needle in @('\"background\"','backgroundMode','\"plain\"','\"sheets\"','\"paper\"','Reading view','reading view','markdown-reading-view','markdown-preview-view')) { Write-Output \"===== $needle =====\" $idx = 0 $count = 0 while (($idx = $js.IndexOf($needle, $idx)) -ge 0 -and $count -lt 3) { $start = [Math]::Max(0, $idx - 200) Write-Output $js.Substring($start, [Math]::Min(400, $js.Length - $start)).Replace(\"`n\",\" \") Write-Output \"---\" $idx += $needle.Length $count++ } } (execute)","$js = Get-Content \".obsidian\\plugins\\pagewise\\main.js\" -Raw $i = $js.IndexOf(\"src/pagination/controller.ts\") Write-Output $js.Substring($i, [Math]::Min(4500, $js.Length - $i)) (execute)","Select-String -Path \".obsidian\\plugins\\pagewise\\styles.css\" -Pattern \"pagewise-(active|paginated|page|sheet)\" | Select-Object -First 40 | ForEach-Object { $_.Line.Trim() } (execute)","$css = Get-Content \".obsidian\\plugins\\pagewise\\styles.css\" -Raw $i = $css.IndexOf(\".pagewise-active .pagewise-break,\") Write-Output $css.Substring($i, [Math]::Min(1800, $css.Length - $i)) Write-Output \"===== sizer =====\" $j = $css.IndexOf('.pagewise-active .markdown-preview-view .markdown-preview-sizer') Write-Output $css.Substring([Math]::Max(0,$j-700), 1200) (execute)"]} -->
+[Timestamp: 2026/12/03 17:20:29]
+
+**user**: porqué al dejar un espacio sin escribir (porque escribo más abajo) se me comprime luego en modo lectura?
+<!-- copilot-message {"notes":["Pneumàtica Tecno/Dossier Pneumàtica.md"]} -->
+[Timestamp: 2026/12/03 17:27:43]
+
+**ai**: 
+[Timestamp: 2026/12/03 17:27:43]
