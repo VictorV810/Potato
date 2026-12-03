@@ -7,7 +7,7 @@ model: '{"baseModelId":"opencode/big-pickle","effort":null}'
 tags:
   - copilot-conversation
 topic: "Veure pàgines al Dossier Pneumàtica"
-usage: '{"usedTokens":51606,"contextWindow":200000,"updatedAt":1796314900722}'
+usage: '{"usedTokens":52749,"contextWindow":200000,"updatedAt":1796315278124}'
 lastAccessedAt: 1796314249434
 ---
 
@@ -20,7 +20,7 @@ lastAccessedAt: 1796314249434
 ## Opción recomendada: Pagewise
 
 1. Ajustes → Plugins de la comunidad → Explorar → buscá **Pagewise** → Instalar y activar (pide Obsidian 1.13.1 o superior).
-2. Abrí [[Dossier Pneumàtica]] y ejecutá el comando **"Toggle paginated view for this note"** (o el ícono de libro en la barra lateral).
+2. Abrí [[Dossier Pneumàtica - Qingyi Lin]] y ejecutá el comando **"Toggle paginated view for this note"** (o el ícono de libro en la barra lateral).
 3. En Ajustes → Pagewise, elegí **"This note only"**, no "All notes". Eso se reinicia al cerrar la nota, así que no toca el resto del vault.
 4. Pasá a **vista de lectura**: la nota se ve como hojas A4 con cortes y numeración. En Live Preview seguís escribiendo como siempre, en una sola hoja larga.
 
@@ -66,7 +66,7 @@ Tu Obsidian es 1.15.1, así que cumple el requisito de Pagewise (1.13.1+). Los a
 
 Después:
 
-1. Abrí [[Dossier Pneumàtica]] → comando **"Toggle paginated view for this note"** (o el ícono de libro). Pasá a vista de lectura para ver las hojas.
+1. Abrí [[Dossier Pneumàtica - Qingyi Lin]] → comando **"Toggle paginated view for this note"** (o el ícono de libro). Pasá a vista de lectura para ver las hojas.
 2. Ajustes → **Pagewise** → elegí **"This note only"** para que no afecte al resto del vault.
 3. Para el PDF: usá **Export to PDF** de Better Export PDF, que te muestra la vista previa real de las páginas y te deja poner numeración en el pie.
 
@@ -86,7 +86,7 @@ Lo que no encontrás es la entrada en Ajustes. Está en otro lado:
 
 Para activar la vista de páginas en la nota:
 
-1. Abrí [[Dossier Pneumàtica]].
+1. Abrí [[Dossier Pneumàtica - Qingyi Lin]].
 2. **Ctrl+P** → escribí `paginated` → "Pagewise: Toggle paginated view for this note".
    - O el ícono de **libro** en la cinta izquierda ("Toggle paginated view (Pagewise)"). Si no lo ves, hacé clic en el `»` al final de la cinta.
 3. Pasá a **vista de lectura** (Ctrl+E). En modo edición la nota sigue siendo una hoja larga, es normal.
@@ -103,7 +103,7 @@ Si ni el comando ni el ícono aparecen, recargá con **Ctrl+R** y probá de nuev
 
 Probá así:
 
-1. Abrí [[Dossier Pneumàtica]].
+1. Abrí [[Dossier Pneumàtica - Qingyi Lin]].
 2. **Ctrl+E** para pasar a vista de lectura.
 3. Deberías ver hojas A4 apiladas, con sombra, espacio entre ellas y el número de página al pie de cada una.
 
@@ -122,5 +122,21 @@ Para ver las páginas **reales** del PDF antes de entregarlo, usá Better Export
 <!-- copilot-message {"notes":["Pneumàtica Tecno/Dossier Pneumàtica.md"]} -->
 [Timestamp: 2026/12/03 17:27:43]
 
-**ai**: 
+**ai**: Porque en vista de lectura el Markdown no es un lienzo fijo: los saltos de línea vacíos consecutivos se colapsan en un solo espacio de párrafo. Escribas 1, 3 o 10 líneas en blanco, el render las trata igual. Y Pagewise encima recalcula los cortes según el contenido real, así que cualquier hueco hecho con Enter desaparece.
+
+Si querés dejar un espacio vertical de verdad (que se respete en lectura y en el PDF), usá un bloque HTML con altura fija en su propia línea:
+
+```html
+<div style="height: 6cm;"></div>
+```
+
+Eso sí ocupa 6 cm reales. Podés ajustar el valor (`2cm`, `120px`, etc.).
+
+Un par de cosas a tener en cuenta:
+
+- Para que un título empiece en página nueva no uses líneas en blanco: usá un salto de página real (`<div class="break-page"></div>` con el snippet de impresión) o directamente el salto de página de Better Export PDF.
+- Si lo que querés es un salto de línea dentro de un mismo párrafo, terminá la línea con dos espacios o con `\`.
+- No abuses de los bloques con altura fija: si después agregás texto arriba, ese espacio puede empujar contenido a otra página y descuadrar el diseño.
+
+¿Querés que te deje en la nota un bloque de espacio listo para usar en el lugar donde lo necesitás?
 [Timestamp: 2026/12/03 17:27:43]
