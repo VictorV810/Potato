@@ -670,6 +670,7 @@
       "deepseek-v4.1-flash"
     ]
   },
+  "copilotPlusModelChoices": {},
   "connectors": [],
   "customConnectors": [],
   "docProcessorBackend": "plus",
@@ -687,6 +688,6 @@
   "selfHostUrl": "",
   "selfHostApiKey": "",
   "_keychainVaultId": "4373130c",
-  "settingsVersion": 16,
+  "settingsVersion": 17,
   "miyoConnectionMode": "local"
 }
