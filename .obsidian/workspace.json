@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filosofia/4. Aristòtil.md",
+                "file": "Filosofia/Bloc 1/3. Plató.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4. Aristòtil"
+              "title": "3. Plató"
+            }
+          },
+          {
+            "id": "3e540d1ead010118",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Filosofia Mediaval.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Filosofia Mediaval"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -246,13 +261,17 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "df01d7c5dd1cd0d6",
+  "active": "3e540d1ead010118",
   "lastOpenFiles": [
-    "Filosofia/3. Plató.md",
-    "Filosofia/4. Aristòtil.md",
-    "Filosofia/Exemple d'exàmen- Plató.md",
-    "Filosofia/Exemple 2 d'examen.md",
-    "Filosofia/-Bloc 1 - Filosofia antiga (Índex).md",
+    "Filosofia/Bloc 1/3. Plató.md",
+    "Filosofia Mediaval.md",
+    "Filosofia/Bloc 1/1. Presocràtics.md",
+    "Filosofia/Bloc 1/-Bloc 1 - Filosofia antiga (Índex).md",
+    "Filosofia/Bloc 1",
+    "Filosofia/Bloc 1/5. Filosofia Hel·lenística.md",
+    "Filosofia/Bloc 1/4. Aristòtil.md",
+    "Filosofia/Bloc 1/Exemple d'exàmen- Plató.md",
+    "Filosofia/Bloc 1/Exemple 2 d'examen.md",
     "Català/T3/Tipus de Verbs.md",
     "Català/T3/_Tema 3- Els sons vocàlics. Tipus de verbs..md",
     "Català/T2/Joan Puig i Ferreter, Aigües Encantades.md",
@@ -276,9 +295,6 @@
     "Bloque 1 - Variedad discursiva.md",
     "copilot/copilot-conversations/agent__puedo_copiar_todo_mi_obsidian_(con_los_plugins_y_todo)@20261128_145802.md",
     "copilot/copilot-conversations/agent__ajuda'm_a_posar_tots_els_termes_en_h4_porfa@20261128_130514.md",
-    "Història d'Espanya/EXC-Antic règim vs Liberalisme.md",
-    "Castellano/1.Variedad discursiva/2. La tipología textual.md",
-    "Castellano/1.Variedad discursiva/Cohesión.md",
     "copilot/skills/obsidian-markdown/LICENSE",
     "copilot/skills/obsidian-markdown/references",
     "copilot/skills/obsidian-markdown",
@@ -289,7 +305,6 @@
     "copilot/skills/obsidian-bases/LICENSE",
     "copilot/skills/obsidian-bases/references",
     "copilot/skills/obsidian-bases",
-    "Català/T3",
     "copilot/copilot-conversations/attachments/copilot-image-f43c905e2d72c173931c4d52869c9e956156d19b744f424d1f75634f7d4d89df.png",
     "Català/T1/IMG-Elements i funcions de la comunicació.png",
     "Elements i funcions de la comunicació.png",
