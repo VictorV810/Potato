@@ -332,7 +332,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": "4.0.20",
-  "lastShownStartupVersion": "4.1.0",
+  "lastShownStartupVersion": "4.1.1",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -461,15 +461,6 @@
       },
       "configuredModelId": "dde08b7f-7ad7-40cf-b412-05506acc1774",
       "configuredAt": 1792051357723
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
-        "id": "opencode/beam-free",
-        "displayName": "opencode/Beam Free"
-      },
-      "configuredModelId": "7cee983f-54ad-4dac-8952-382e5d75f380",
-      "configuredAt": 1792165094633
     },
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
@@ -675,11 +666,8 @@
     ],
     "defaultEnabledIds": [
       "copilot-plus-flash",
-      "glm-5.2",
       "glm-5.3-flash",
-      "deepseek-v4-pro",
-      "deepseek-v4.1-flash",
-      "minimax-m3"
+      "deepseek-v4.1-flash"
     ]
   },
   "connectors": [],
