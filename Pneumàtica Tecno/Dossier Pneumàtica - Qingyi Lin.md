@@ -64,7 +64,10 @@ En una aplicació real pot ser en qualsevol porta, un exemple concret serien les
 Perquè una porta del magatzem? Perquè els treballadors al portar un carro amb productes manipulin la porta ràpidament i amb facilitat, no com les manetes.
 
 ### 2. Obrir i tancar la porta amb 2 botons
-![[Pasted image 20261203175432.png]]
+![[2 botons.png]]
 
 <u>Resum del sistema</u>:
-El funcionament és el mateix que el sistema anterior, només s'han tret 2 botons. Per assolir el mateix funcionament, s'han posat 2 rodets mecànics
+El funcionament és el mateix que el sistema anterior, només s'han tret 2 botons. Per assolir el mateix funcionament, s'han posat 2 rodets mecànics que detecten la posició del pistó.
+
+L'aplicació real seria el mateix que en el sistema anterior, ja que fan lo mateix.
+
