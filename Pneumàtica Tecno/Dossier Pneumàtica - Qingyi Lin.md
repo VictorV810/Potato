@@ -67,7 +67,13 @@ Perquè una porta del magatzem? Perquè els treballadors al portar un carro amb 
 ![[2 botons.png]]
 
 <u>Resum del sistema</u>:
-El funcionament és el mateix que el sistema anterior, només s'han tret 2 botons. Per assolir el mateix funcionament, s'han posat 2 rodets mecànics que detecten la posició del pistó.
+El funcionament és el mateix que el circuit anterior, només s'han tret 2 botons. Per assolir el mateix funcionament, s'han posat 2 rodets mecànics que detecten la posició del pistó.
 
 L'aplicació real seria el mateix que en el sistema anterior, ja que fan lo mateix.
 
+
+### 3. Sistema d'emergència
+![[Botó d'emergència.png]]
+
+<u>Resum del sistema</u>:
+S'implanta a un circuit (he agafat l'anterior, d'obrir i tancar portes amb 2 botons) un sistema d'emergència, on en aquest cas deixa el pistó/porta oberta (1) i els altres botons deixen de  
