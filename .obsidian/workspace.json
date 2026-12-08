@@ -11,12 +11,14 @@
             "id": "5ce2d0a3a542672a",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Pneumàtica Tecno/A+ B+ B- A- amb 3-2 intuïtiu.png"
+                "file": "Pneumàtica Tecno/Dossier Pneumàtica - Qingyi Lin.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "A+ B+ B- A- amb 3-2 intuïtiu"
+              "icon": "lucide-file",
+              "title": "Dossier Pneumàtica - Qingyi Lin"
             }
           }
         ]
@@ -257,8 +259,9 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "c6a29f338607b9cb",
+  "active": "5ce2d0a3a542672a",
   "lastOpenFiles": [
+    "Filosofia/Bloc 1/3. Plató.md",
     "Pneumàtica Tecno/Dossier Pneumàtica - Qingyi Lin.md",
     "Pneumàtica Tecno/A+ B+ B- A- amb 3-2 intuïtiu.png",
     "Pneumàtica Tecno/Botó d'emergència.png",
@@ -286,7 +289,6 @@
     "Català/Pasted image 20261117141836.png",
     "Català/Pasted image 20261110142546.png",
     "Català/Pasted image 20261110141513.png",
-    "Filosofia/Bloc 1/3. Plató.md",
     "Filosofia/Bloc 1/1. Presocràtics.md",
     "Filosofia/Bloc 1/-Bloc 1 - Filosofia antiga (Índex).md",
     "Filosofia/Bloc 1",

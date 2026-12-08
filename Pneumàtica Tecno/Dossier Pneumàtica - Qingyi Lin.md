@@ -82,3 +82,4 @@ Una possible aplicació en la vida real seria en un hotel (Hotel Ibis si es requ
 Com a solució temporal es donaria als usuaris la clau (tradicional) de la porta.
 
 ### 4. Circuit A+ B+ B- A- amb 3/2 intuïtiu
+![[A+ B+ B- A- amb 3-2 intuïtiu.png]]
