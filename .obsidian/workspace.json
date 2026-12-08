@@ -37,12 +37,14 @@
             "id": "a5845ac17069e06b",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Pneumàtica Tecno/Drawing 2026-12-08 21.46.24.excalidraw.md"
+                "file": "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-08 21.46.24.excalidraw"
+              "icon": "lucide-file",
+              "title": "Pneumàtica - Qingyi Lin"
             }
           }
         ],
@@ -286,11 +288,12 @@
   },
   "active": "a5845ac17069e06b",
   "lastOpenFiles": [
+    "Pneumàtica Tecno/E-F ABCBCA.md",
     "Pneumàtica Tecno/E-F ABBA.md",
-    "Pneumàtica Tecno/Drawing 2026-12-08 21.46.24.excalidraw.md",
+    "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
+    "Pasted image 20261208222652.png",
     "Pneumàtica Tecno/Botó d'emergència.png",
     "Pneumàtica Tecno/A+ B+ B- A- amb 3-2 intuïtiu.png",
-    "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
     "Pasted image 20261208214434.png",
     "Filosofia/Bloc 1/5. Filosofia Hel·lenística.md",
     "Filosofia/Filosofia Mediaval.md",
@@ -319,7 +322,6 @@
     "Castellano/Bloque 1 - Variedad discursiva.md",
     "Castellano/Pasted image 20261023142113.png",
     "Català/Pasted image 20261117141836.png",
-    "Català/Pasted image 20261110142546.png",
     "Filosofia/Bloc 1/1. Presocràtics.md",
     "Filosofia/Bloc 1/-Bloc 1 - Filosofia antiga (Índex).md",
     "Filosofia/Bloc 1",

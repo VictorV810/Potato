@@ -102,7 +102,11 @@ Una aplicació interessant seria un semàfor on:
 - A- dona el pas als cotxes
 
 ### 5. Circuit A+ B+ C+ B- C- A-
+#### Diagrama espai-fase
+![[E-F ABCBCA]]
+
+#### Resolució de SP mitjançant teoria de grups
 ![[Pasted image 20261208214434.png]]
 <u>Resum del sistema</u>:
-Aquest circuit segueix la sequència A+ B+ C+ B- C- A-
+Aquest circuit segueix la sequència A+ B+ C+ B- C- A-, corregeix les senyals permanents dividint en 3 grups (1 grup per cada pistó/porta).
 
