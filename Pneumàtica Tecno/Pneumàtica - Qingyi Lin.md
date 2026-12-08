@@ -83,5 +83,9 @@ Com a solució temporal es donaria als usuaris la clau (tradicional) de la porta
 
 ### 4. Circuit A+ B+ B- A- amb 3/2 intuïtiu
 ![[A+ B+ B- A- amb 3-2 intuïtiu.png]]
+
+#### Diagrama espai fase:
+![[E-F ABBA]]
+
 <u>Resum del sistema</u>:
-Aquest circuit fa la seqüència A+ B+ B- A- gràcies amb els rodets mecànics. Es corregeix les senyals permanents afegint 2 vàlvules 3/2
+Aquest circuit fa la seqüència A+ B+ B- A- gràcies amb els rodets mecànics. Es corregeix les senyals permanents (en a1 i b0) afegint 2 vàlvules 3/2 respectivament.
