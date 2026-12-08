@@ -1,59 +1,10 @@
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
 ### Índex
-
-
-
-
-
-
-
-
-
-
+1. Obrir i tancar la porta amb 4 botons
+2. Obrir i tancar la porta amb 2 botons
+3. Sistema d'emergència
+4. Circuit A+ B+ B- A-
+5. Circuit A+ B+ C+ B- C- A-
+6. Circuit A+ B+ A- B- (elect)
 ### 1. Obrir i tancar la porta amb 4 botons:
 ![[4 botons.png]]
 
@@ -122,4 +73,8 @@ Es podria aplicar aquest circuit per a una estació d'ensamblatge, es podria apl
 <u>Resum del sistema</u>:
 Aquest circuit fa la sequència A+ B+ A- B- a partir de electropneumàtica en vers de pneumàtica. El circuit elèctric també hi ha elements que treballen en funció de la posició dels pistons i els relés, que activen les vàlvules si hi passa corrent en ell.
 
-La aplicació en la vida real és el típic braç robòtic d'una planta d'ensamblatge
+La aplicació en la vida real és el típic braç robòtic d'una planta d'ensamblatge, podria ser un braç robòtic que mou les caixes de pomes de l'empresa "Giropoma", on:
+- A+ puja verticalment el braç per agafar la caixa.
+- B+ mou horitzontalment per moure la caixa.
+- A- baixa verticalment per deixar la caixa en un punt d'interés.
+- B- mou horitzontalment por tornar a la zona de les caixes.
