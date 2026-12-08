@@ -1,4 +1,4 @@
-
+![[A+ B+ B- A- amb 3-2 intuïtiu.png]]
   
   
   

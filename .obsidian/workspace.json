@@ -11,14 +11,12 @@
             "id": "5ce2d0a3a542672a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Pneumàtica Tecno/Dossier Pneumàtica - Qingyi Lin.md",
-                "mode": "source",
-                "source": false
+                "file": "Pneumàtica Tecno/A+ B+ B- A- amb 3-2 intuïtiu.png"
               },
-              "icon": "lucide-file",
-              "title": "Dossier Pneumàtica - Qingyi Lin"
+              "icon": "lucide-image",
+              "title": "A+ B+ B- A- amb 3-2 intuïtiu"
             }
           }
         ]
@@ -259,10 +257,11 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "5ce2d0a3a542672a",
+  "active": "c6a29f338607b9cb",
   "lastOpenFiles": [
-    "Pneumàtica Tecno/Botó d'emergència.png",
     "Pneumàtica Tecno/Dossier Pneumàtica - Qingyi Lin.md",
+    "Pneumàtica Tecno/A+ B+ B- A- amb 3-2 intuïtiu.png",
+    "Pneumàtica Tecno/Botó d'emergència.png",
     "Pneumàtica Tecno/2 botons.png",
     "Pneumàtica Tecno/4 botons.png",
     "copilot/copilot-conversations/agent__como_hago_que_se_vean_las_paginas_en_este_documento,@20261203_170156.md",
@@ -304,7 +303,6 @@
     "Català/T2/1.- El Modernisme.md",
     "copilot/skills/obsidian-markdown/LICENSE",
     "copilot/skills/obsidian-markdown/references",
-    "deepseek_mermaid_20261120_edc43c.svg",
-    "copilot/copilot-conversations/attachments/copilot-image-f43c905e2d72c173931c4d52869c9e956156d19b744f424d1f75634f7d4d89df.png"
+    "deepseek_mermaid_20261120_edc43c.svg"
   ]
 }
