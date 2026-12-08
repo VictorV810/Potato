@@ -81,11 +81,14 @@ S'implanta a un circuit (he agafat l'anterior, d'obrir i tancar portes amb 2 bot
 Una possible aplicació en la vida real seria en un hotel (Hotel Ibis si es requereix un hotel en específic). Les portes de les habitacions s'obririen amb un botó a cada costat sempre que el client porti la clau d'accés (la targeta típica que utilitzen els hotels). Si hi ha una averia en el circuit, per evitar que els clients es quedin atrapats dins de les habitacions, el personal activarà l'interruptor d'emergència i totes les portes s'obriràn. 
 Com a solució temporal es donaria als usuaris la clau (tradicional) de la porta.
 
-### 4. Circuit A+ B+ B- A- amb 3/2 intuïtiu
-![[A+ B+ B- A- amb 3-2 intuïtiu.png]]
-
+### 4. Circuit A+ B+ B- A-
 #### Diagrama espai fase:
 ![[E-F ABBA]]
 
+#### Resolució de SP mitjançant vàlvules 3/2
+![[A+ B+ B- A- amb 3-2 intuïtiu.png]]
 <u>Resum del sistema</u>:
-Aquest circuit fa la seqüència A+ B+ B- A- gràcies amb els rodets mecànics. Es corregeix les senyals permanents (en a1 i b0) afegint 2 vàlvules 3/2 respectivament.
+Aquest circuit fa la seqüència A+ B+ B- A- gràcies amb els rodets mecànics. Es corregeix les senyals permanents (en a1 i b0) afegint 2 vàlvules 3/2 a on es produeixen els conflictes.
+
+#### Resolució de SP mitjançant teoria de grups
+![[Pasted image 20261208181055.png]]
