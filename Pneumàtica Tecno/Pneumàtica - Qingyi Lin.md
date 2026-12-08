@@ -94,3 +94,5 @@ Aquest circuit fa la seqüència A+ B+ B- A- gràcies amb els rodets mecànics. 
 ![[Pasted image 20261208181055.png]]
 <u>Resum del sistema</u>:
 Aquest circuit també fa la seqüència A+ B+ B- A-. En aquest cas es corregeix les senyals permanents (en a1 i b0) dividint en 2 grups, un obre i l'altre tanca la "porta" evitant els conflictes.
+
+Una aplicació interessant seria 

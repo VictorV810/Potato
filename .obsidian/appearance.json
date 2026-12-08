@@ -11,6 +11,6 @@
     "blue-topaz-custom-bg",
     "font-bold-comic-sans"
   ],
-  "textFontFamily": "Comic Sans MS,Times New Roman,Papyrus",
+  "textFontFamily": "Arial,Times New Roman,Comic Sans MS,Papyrus",
   "theme": "obsidian"
 }
