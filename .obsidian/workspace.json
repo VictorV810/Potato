@@ -37,6 +37,18 @@
             "id": "a5845ac17069e06b",
             "type": "leaf",
             "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Pneumàtica Tecno/E-F ABBA.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "E-F ABBA"
+            }
+          },
+          {
+            "id": "c51af179087edef2",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
                 "file": "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
@@ -48,7 +60,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -286,13 +298,15 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "a5845ac17069e06b",
+  "active": "c51af179087edef2",
   "lastOpenFiles": [
+    "Pneumàtica Tecno/E-F ABAB.md",
+    "Pneumàtica Tecno/E-F ABBA.md",
     "Pneumàtica Tecno/E-F ABCBCA.md",
+    "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
+    "Pasted image 20261208225239.png",
     "Pneumàtica Tecno/Botó d'emergència.png",
     "Pneumàtica Tecno/ABCCBA teoria de grups.png",
-    "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
-    "Pneumàtica Tecno/E-F ABBA.md",
     "Pneumàtica Tecno/A+ B+ B- A- teoria de grups.png",
     "Pneumàtica Tecno/A+ B+ B- A- amb 3-2 intuïtiu.png",
     "Pasted image 20261208222652.png",
@@ -321,7 +335,6 @@
     "Filosofia/exercici filosofia.md",
     "Castellano/Bloque 1 - Variedad discursiva.md",
     "Castellano/Pasted image 20261023142113.png",
-    "Català/Pasted image 20261117141836.png",
     "Filosofia/Bloc 1/1. Presocràtics.md",
     "Filosofia/Bloc 1/-Bloc 1 - Filosofia antiga (Índex).md",
     "Filosofia/Bloc 1",

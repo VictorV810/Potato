@@ -111,5 +111,15 @@ Una aplicació interessant seria un semàfor on:
 Aquest circuit segueix la sequència A+ B+ C+ B- C- A-, corregeix les senyals permanents dividint en 3 grups (1 grup per cada pistó/porta), on cada grup obre i tanca la porta.
 
 Es podria aplicar aquest circuit per a una estació d'ensamblatge, es podria aplicar en la Nestlé per ensamblar productes com un envàs amb pols de cafè. Per exemple:
-- A com 
+- **A** com és el que més temps està actiu, serà l'elevador del producte per emplenar-ho.
+- **B** i **C** seràn braços neumàtics que aplicaràn la tapa al envàs i el que aplicarà l'etiqueta al recipient.
 
+### 6. Circuit A+ B+ A- B-
+#### Diagrama espai fase
+![[E-F ABAB]]
+#### Circuit electromecànic
+![[Pasted image 20261208225239.png]]
+<u>Resum del sistema</u>:
+Aquest circuit fa la sequència A+ B+ A- B- a partir de electropneumàtica en vers de pneumàtica. El circuit elèctric també hi ha elements que treballen en funció de la posició dels pistons i els relés, que activen les vàlvules si hi passa corrent en ell.
+
+La aplicació en la vida real és el típic braç robòtic d'una planta d'ensamblatge
