@@ -73,8 +73,8 @@ L'aplicació real seria el mateix que en el sistema anterior, ja que fan lo mate
 
 
 ### 3. Sistema d'emergència
-![[Botó d'emergència.png]]
 
+![[Botó d'emergència.png]]
 <u>Resum del sistema</u>:
 S'implanta a un circuit (he agafat l'anterior, d'obrir i tancar portes amb 2 botons) un sistema d'emergència, on en aquest cas deixa el pistó/porta oberta (1) i els altres botons deixen de ser efectius fins que es torni a prémer el botó d'emergència.
 
@@ -83,3 +83,5 @@ Com a solució temporal es donaria als usuaris la clau (tradicional) de la porta
 
 ### 4. Circuit A+ B+ B- A- amb 3/2 intuïtiu
 ![[A+ B+ B- A- amb 3-2 intuïtiu.png]]
+<u>Resum del sistema</u>:
+Aquest circuit fa la seqüència A+ B+ B- A- gràcies amb els rodets mecànics. Es corregeix les senyals permanents afegint 2 vàlvules 3/2

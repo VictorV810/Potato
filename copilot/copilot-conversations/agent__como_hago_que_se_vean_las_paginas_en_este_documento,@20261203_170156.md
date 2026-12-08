@@ -20,7 +20,7 @@ lastAccessedAt: 1796314249434
 ## Opción recomendada: Pagewise
 
 1. Ajustes → Plugins de la comunidad → Explorar → buscá **Pagewise** → Instalar y activar (pide Obsidian 1.13.1 o superior).
-2. Abrí [[Dossier Pneumàtica - Qingyi Lin]] y ejecutá el comando **"Toggle paginated view for this note"** (o el ícono de libro en la barra lateral).
+2. Abrí [[Pneumàtica - Qingyi Lin]] y ejecutá el comando **"Toggle paginated view for this note"** (o el ícono de libro en la barra lateral).
 3. En Ajustes → Pagewise, elegí **"This note only"**, no "All notes". Eso se reinicia al cerrar la nota, así que no toca el resto del vault.
 4. Pasá a **vista de lectura**: la nota se ve como hojas A4 con cortes y numeración. En Live Preview seguís escribiendo como siempre, en una sola hoja larga.
 
@@ -66,7 +66,7 @@ Tu Obsidian es 1.15.1, así que cumple el requisito de Pagewise (1.13.1+). Los a
 
 Después:
 
-1. Abrí [[Dossier Pneumàtica - Qingyi Lin]] → comando **"Toggle paginated view for this note"** (o el ícono de libro). Pasá a vista de lectura para ver las hojas.
+1. Abrí [[Pneumàtica - Qingyi Lin]] → comando **"Toggle paginated view for this note"** (o el ícono de libro). Pasá a vista de lectura para ver las hojas.
 2. Ajustes → **Pagewise** → elegí **"This note only"** para que no afecte al resto del vault.
 3. Para el PDF: usá **Export to PDF** de Better Export PDF, que te muestra la vista previa real de las páginas y te deja poner numeración en el pie.
 
@@ -86,7 +86,7 @@ Lo que no encontrás es la entrada en Ajustes. Está en otro lado:
 
 Para activar la vista de páginas en la nota:
 
-1. Abrí [[Dossier Pneumàtica - Qingyi Lin]].
+1. Abrí [[Pneumàtica - Qingyi Lin]].
 2. **Ctrl+P** → escribí `paginated` → "Pagewise: Toggle paginated view for this note".
    - O el ícono de **libro** en la cinta izquierda ("Toggle paginated view (Pagewise)"). Si no lo ves, hacé clic en el `»` al final de la cinta.
 3. Pasá a **vista de lectura** (Ctrl+E). En modo edición la nota sigue siendo una hoja larga, es normal.
@@ -103,7 +103,7 @@ Si ni el comando ni el ícono aparecen, recargá con **Ctrl+R** y probá de nuev
 
 Probá así:
 
-1. Abrí [[Dossier Pneumàtica - Qingyi Lin]].
+1. Abrí [[Pneumàtica - Qingyi Lin]].
 2. **Ctrl+E** para pasar a vista de lectura.
 3. Deberías ver hojas A4 apiladas, con sombra, espacio entre ellas y el número de página al pie de cada una.
 
