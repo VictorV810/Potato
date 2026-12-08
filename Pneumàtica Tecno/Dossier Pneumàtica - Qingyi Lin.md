@@ -78,4 +78,7 @@ L'aplicació real seria el mateix que en el sistema anterior, ja que fan lo mate
 <u>Resum del sistema</u>:
 S'implanta a un circuit (he agafat l'anterior, d'obrir i tancar portes amb 2 botons) un sistema d'emergència, on en aquest cas deixa el pistó/porta oberta (1) i els altres botons deixen de ser efectius fins que es torni a prémer el botó d'emergència.
 
-Una possible aplicació en la vida real seria en un hotel (Hotel Ibis si es requereix un hotel en específic). Les portes de les habitacions s'obririen amb un botó a cada costat sempre que el client porti la clau d'accés. Si hi ha una averia en el circuit, per evitar que els clients es quedin atrapats dins de les habitacions, el personal activarà l'interruptor d'emergència i 
+Una possible aplicació en la vida real seria en un hotel (Hotel Ibis si es requereix un hotel en específic). Les portes de les habitacions s'obririen amb un botó a cada costat sempre que el client porti la clau d'accés (la targeta típica que utilitzen els hotels). Si hi ha una averia en el circuit, per evitar que els clients es quedin atrapats dins de les habitacions, el personal activarà l'interruptor d'emergència i totes les portes s'obriràn. 
+Com a solució temporal es donaria als usuaris la clau (tradicional) de la porta.
+
+### 4. Circuit A+ B+ B- A- amb 3/2 intuïtiu
