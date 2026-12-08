@@ -1,4 +1,4 @@
-![[A+ B+ B- A- amb 3-2 intuïtiu.png]]
+
   
   
   
@@ -91,7 +91,7 @@ Com a solució temporal es donaria als usuaris la clau (tradicional) de la porta
 Aquest circuit fa la seqüència A+ B+ B- A- gràcies amb els rodets mecànics. Es corregeix les senyals permanents (en a1 i b0) afegint 2 vàlvules 3/2 a on es produeixen els conflictes.
 
 #### Resolució de SP mitjançant teoria de grups
-![[Pasted image 20261208181055.png]]
+![[A+ B+ B- A- teoria de grups.png]]
 <u>Resum del sistema</u>:
 Aquest circuit també fa la seqüència A+ B+ B- A-. En aquest cas es corregeix les senyals permanents (en a1 i b0) dividint en 2 grups, un obre i l'altre tanca la "porta" evitant els conflictes.
 
@@ -106,7 +106,10 @@ Una aplicació interessant seria un semàfor on:
 ![[E-F ABCBCA]]
 
 #### Resolució de SP mitjançant teoria de grups
-![[Pasted image 20261208214434.png]]
+![[ABCCBA teoria de grups.png]]
 <u>Resum del sistema</u>:
-Aquest circuit segueix la sequència A+ B+ C+ B- C- A-, corregeix les senyals permanents dividint en 3 grups (1 grup per cada pistó/porta).
+Aquest circuit segueix la sequència A+ B+ C+ B- C- A-, corregeix les senyals permanents dividint en 3 grups (1 grup per cada pistó/porta), on cada grup obre i tanca la porta.
+
+Es podria aplicar aquest circuit per a una estació d'ensamblatge, es podria aplicar en la Nestlé per ensamblar productes com un envàs amb pols de cafè. Per exemple:
+- A com 
 
