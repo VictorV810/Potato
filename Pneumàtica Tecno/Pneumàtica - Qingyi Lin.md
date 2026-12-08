@@ -95,4 +95,14 @@ Aquest circuit fa la seqüència A+ B+ B- A- gràcies amb els rodets mecànics. 
 <u>Resum del sistema</u>:
 Aquest circuit també fa la seqüència A+ B+ B- A-. En aquest cas es corregeix les senyals permanents (en a1 i b0) dividint en 2 grups, un obre i l'altre tanca la "porta" evitant els conflictes.
 
-Una aplicació interessant seria 
+Una aplicació interessant seria un semàfor on:
+- A+ talla el pas als cotxes
+- B+ dona pas als vianants
+- B- talla el pas als vianants
+- A- dona el pas als cotxes
+
+### 5. Circuit A+ B+ C+ B- C- A-
+![[Pasted image 20261208214434.png]]
+<u>Resum del sistema</u>:
+Aquest circuit segueix la sequència A+ B+ C+ B- C- A-
+
