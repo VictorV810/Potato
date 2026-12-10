@@ -4,63 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a3b44ee054631c97",
+        "id": "10c3b06fb7466881",
         "type": "tabs",
         "children": [
           {
-            "id": "5ce2d0a3a542672a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Pneumàtica - Qingyi Lin"
-            }
-          },
-          {
-            "id": "986ca46a1cd07284",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Pneumàtica Tecno/E-F ABBA.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "E-F ABBA"
-            }
-          },
-          {
-            "id": "a5845ac17069e06b",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Pneumàtica Tecno/E-F ABBA.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "E-F ABBA"
-            }
-          },
-          {
-            "id": "c51af179087edef2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Pneumàtica - Qingyi Lin"
-            }
-          },
-          {
-            "id": "b148aa40aae6546c",
+            "id": "5c2cb6517191348f",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -71,36 +19,9 @@
               },
               "icon": "lucide-file",
               "title": "Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI"
-            }
-          },
-          {
-            "id": "d6de4b1458e709a3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI"
-            }
-          },
-          {
-            "id": "81bef16756d42b01",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Català/T4/4.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "4"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -338,21 +259,26 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "81bef16756d42b01",
+  "active": "5c2cb6517191348f",
   "lastOpenFiles": [
+    "Català/T3/Tipus de Verbs.md",
+    "Català/T3/Pasted image 20261110141513.png",
+    "Català/T3/_Tema 3- Els sons vocàlics. Tipus de verbs..md",
+    "Català/T3/Pasted image 20261117141836.png",
+    "Català/T3/Pasted image 20261110142546.png",
+    "Pneumàtica Tecno/E-F ABBA.md",
+    "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
     "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
+    "HOME.md",
+    "Català/T4/Dibuixos-img",
+    "Català/T4/Dibuixos-img/tipus de subordinades.png",
+    "Català/T4/Dibuixos-img/1.md",
+    "Català/T4/Dibuixos-img/Tipus de coordinades.png",
+    "Català/T4/Dibuixos-img/4.md",
     "Excalidraw/Drawing 2026-11-20 14.27.55.excalidraw.md",
     "Excalidraw/Drawing 2026-11-20 14.25.27.excalidraw.md",
-    "Català/T4/4.md",
-    "Català/Pasted image 20261117141836.png",
-    "Català/Pasted image 20261110142546.png",
-    "Català/Pasted image 20261110141513.png",
-    "Català/T4/Tipus de coordinades.png",
-    "Català/T4/1.md",
-    "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
     "Català/T4",
     "copilot/copilot-conversations/agent__cómo_puedo_hacer_espacios_en_blanco_para_que_al_exportar@20261208_231825.md",
-    "Pneumàtica Tecno/E-F ABBA.md",
     "Pneumàtica Tecno/E-F ABAB.md",
     "Pneumàtica Tecno/E-F ABCBCA.md",
     "Pasted image 20261208225239.png",
@@ -360,7 +286,6 @@
     "Pneumàtica Tecno/ABCCBA teoria de grups.png",
     "Pneumàtica Tecno/A+ B+ B- A- teoria de grups.png",
     "Pneumàtica Tecno/A+ B+ B- A- amb 3-2 intuïtiu.png",
-    "Pasted image 20261208222652.png",
     "Filosofia/Bloc 1/5. Filosofia Hel·lenística.md",
     "Filosofia/Filosofia Mediaval.md",
     "Filosofia/Bloc 1/3. Plató.md",
@@ -377,14 +302,9 @@
     "copilot/skills/obsidian-bases/references",
     "copilot/skills/obsidian-bases",
     "Pneumàtica Tecno",
-    "HOME.md",
     "Filosofia/exercici filosofia.md",
     "Castellano/Bloque 1 - Variedad discursiva.md",
     "Filosofia/Bloc 1/1. Presocràtics.md",
-    "Filosofia/Bloc 1/-Bloc 1 - Filosofia antiga (Índex).md",
-    "Filosofia/Bloc 1",
-    "Filosofia/Bloc 1/4. Aristòtil.md",
-    "Filosofia/Bloc 1/Exemple d'exàmen- Plató.md",
-    "copilot/skills/obsidian-markdown/LICENSE"
+    "Filosofia/Bloc 1"
   ]
 }

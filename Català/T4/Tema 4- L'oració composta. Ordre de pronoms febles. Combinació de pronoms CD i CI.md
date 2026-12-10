@@ -4,8 +4,7 @@
 - Cada una de les parts s'anomena **proposició** i està unida a les altres per mitjà de connectors gramaticals o altres elements.
 	- Els meus amics van tornar quan es va fer fosc
 	- M'agrada cantar a la dutxa
-
-
+![[1|800]]
 
 - Segons la relació semàntica que s'estableix entre les proposicions tenim les diferents tipus d'oracions compostes (coordinades, juxtaposades i subordinades).
 
@@ -30,3 +29,9 @@
 
 - Les proposicions subordinades equivalen a tres categories gramaticals que alhora són els tres tipus de subordinades (nom, adjectiu i adverbi). A més, les proposicions subordinades tenen una funció sintàctica que afecta a la principal.
 	- *Caminar pel parc* és aconsellable per a la salut. (Subj.)
+
+![[4|800]]
+
+#### 4.1. Tipus de subordinades
+![[tipus de subordinades.png]]
+
