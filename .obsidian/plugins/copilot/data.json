@@ -31,6 +31,7 @@
   "defaultConversationTag": "copilot-conversation",
   "autosaveChat": true,
   "autoAttachActiveNote": true,
+  "noteSelectionToolbar": true,
   "defaultOpenArea": "view",
   "defaultSendShortcut": "shift+enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
@@ -366,10 +367,6 @@
   ],
   "reasoningEffort": "low",
   "verbosity": "medium",
-  "memoryFolderName": "copilot/memory",
-  "enableRecentConversations": true,
-  "maxRecentConversations": 30,
-  "enableSavedMemory": true,
   "quickCommandIncludeNoteContext": true,
   "autoAcceptEdits": false,
   "diffViewMode": "split",
@@ -474,15 +471,6 @@
     {
       "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
       "info": {
-        "id": "opencode/flint-40b-free",
-        "displayName": "opencode/Flint 40B Free"
-      },
-      "configuredModelId": "4167e5c6-bc9b-4774-8b09-71e303fdebd6",
-      "configuredAt": 1792662013763
-    },
-    {
-      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
-      "info": {
         "id": "opencode/iceman-free",
         "displayName": "opencode/Iceman Free"
       },
@@ -542,6 +530,15 @@
       },
       "configuredModelId": "c0da43c8-c02c-436f-8319-44dad28441dc",
       "configuredAt": 1796748902129
+    },
+    {
+      "providerId": "7336d796-0ce5-434b-bcfd-2ea73d1aaf17",
+      "info": {
+        "id": "opencode/flint-v1.1-free",
+        "displayName": "opencode/Flint 1.1 Free"
+      },
+      "configuredModelId": "f55c738f-8832-40ab-bcd5-2e4c342e76e5",
+      "configuredAt": 1796898735434
     }
   ],
   "backends": {
