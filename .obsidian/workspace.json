@@ -77,16 +77,30 @@
             "id": "d6de4b1458e709a3",
             "type": "leaf",
             "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI"
+            }
+          },
+          {
+            "id": "81bef16756d42b01",
+            "type": "leaf",
+            "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Català/T4/1.md"
+                "file": "Català/T4/4.md"
               },
               "icon": "excalidraw-icon",
-              "title": "1"
+              "title": "4"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -324,11 +338,17 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "d6de4b1458e709a3",
+  "active": "81bef16756d42b01",
   "lastOpenFiles": [
     "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
-    "Català/T4/1.md",
+    "Excalidraw/Drawing 2026-11-20 14.27.55.excalidraw.md",
+    "Excalidraw/Drawing 2026-11-20 14.25.27.excalidraw.md",
+    "Català/T4/4.md",
+    "Català/Pasted image 20261117141836.png",
+    "Català/Pasted image 20261110142546.png",
+    "Català/Pasted image 20261110141513.png",
     "Català/T4/Tipus de coordinades.png",
+    "Català/T4/1.md",
     "Pneumàtica Tecno/Pneumàtica - Qingyi Lin.md",
     "Català/T4",
     "copilot/copilot-conversations/agent__cómo_puedo_hacer_espacios_en_blanco_para_que_al_exportar@20261208_231825.md",
@@ -343,11 +363,7 @@
     "Pasted image 20261208222652.png",
     "Filosofia/Bloc 1/5. Filosofia Hel·lenística.md",
     "Filosofia/Filosofia Mediaval.md",
-    "Excalidraw/Drawing 2026-11-20 14.25.27.excalidraw.md",
-    "Excalidraw/Drawing 2026-11-20 14.27.55.excalidraw.md",
     "Filosofia/Bloc 1/3. Plató.md",
-    "Pneumàtica Tecno/2 botons.png",
-    "Pneumàtica Tecno/4 botons.png",
     "copilot/copilot-conversations/agent__como_hago_que_se_vean_las_paginas_en_este_documento,@20261203_170156.md",
     "copilot/skills/json-canvas/SKILL.md",
     "copilot/skills/json-canvas/LICENSE",
@@ -360,7 +376,6 @@
     "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
     "copilot/skills/obsidian-bases/references",
     "copilot/skills/obsidian-bases",
-    "Kip.jpg",
     "Pneumàtica Tecno",
     "HOME.md",
     "Filosofia/exercici filosofia.md",

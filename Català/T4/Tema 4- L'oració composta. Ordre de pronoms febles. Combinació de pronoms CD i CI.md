@@ -17,3 +17,16 @@
 
 #### 2.1 Tipus de coordinades
 ![[Tipus de coordinades.png]]
+
+### 3. Oracions juxtaposades
+- A les oracions juxtaposades les proposicions s'uneixen per mitjà de signes de puntuació. La relació que s'estableix entre aquestes pot ser de coordinació o subordinació
+	- Llegeixo el diari, m'adono d'una notícia bomba, no puc deixar de pensar-hi. (relació copulativa).
+	- Vaig callar: no volia un nou conflicte. (relació subordinada final).
+- Sovint, tant en la coordinació com en la subordinació, hi apareixen signes de puntuació, però no es tracta d'oracions juxtaposades.
+
+### 4. Oracions subordinades
+- En les oracions subordinades, una de les proposicions, que s'anomena subordinada, depèn sintàcticament de l'altra, que s'anomena principal. Aquesta darrera ha de tenir sempre el verb conjugat en mode indicatiu.
+	- Recorda *que has de portar les begudes.* (CD)
+
+- Les proposicions subordinades equivalen a tres categories gramaticals que alhora són els tres tipus de subordinades (nom, adjectiu i adverbi). A més, les proposicions subordinades tenen una funció sintàctica que afecta a la principal.
+	- *Caminar pel parc* és aconsellable per a la salut. (Subj.)
