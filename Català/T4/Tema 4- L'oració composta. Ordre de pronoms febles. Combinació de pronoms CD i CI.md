@@ -11,7 +11,7 @@
 ### 2. Oracions coordinades
 - Les oroacions coordinades són aquelles que uneixen informacions i proposicionns amb un mateix valor sintàctic a través de conjuncions:
 	- El convidat **parlava** i em **mirava** alhora
-	- *Ni* **volia** carn *ni* tampo **volia** verdures.
+	- *Ni* **volia** carn *ni* tampoc **volia** verdures.
 - Segons el significat d'aquesta unió i de la conjunció tenim diferents tipus de coordinades.
 
 #### 2.1 Tipus de coordinades
