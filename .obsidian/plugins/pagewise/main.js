@@ -23,7 +23,7 @@ __export(main_exports, {
   default: () => PagewisePlugin
 });
 module.exports = __toCommonJS(main_exports);
-var import_obsidian10 = require("obsidian");
+var import_obsidian11 = require("obsidian");
 
 // src/toolbar/extensionApi.ts
 var READY_EVENT = "pagewise:ready";
@@ -859,6 +859,7 @@ function pagewiseVeil(homeCardsVeil) {
 var MAX_ID2 = 200;
 var MAX_LABEL2 = 120;
 var MAX_BACKGROUNDS = 200;
+var MAX_IDS = 8;
 var IMAGE_URL = /^(?:data:image\/(?:webp|png|jpeg|gif|avif|svg\+xml);base64,[A-Za-z0-9+/=]+|app:\/\/[^\s"'()\\]+)$/;
 function readBackgrounds(raw) {
   if (!Array.isArray(raw)) return [];
@@ -886,9 +887,15 @@ function readBackground(entry) {
   const veilLight = share(veil.light);
   const veilDark = share(veil.dark);
   if (!id || !label || !light || !dark || veilLight === null || veilDark === null) return null;
+  const ids = [id];
+  for (const other of Array.isArray(raw.ids) ? raw.ids.slice(0, MAX_IDS) : []) {
+    const valid = text(other, MAX_ID2);
+    if (valid && valid !== PLAIN && !ids.includes(valid)) ids.push(valid);
+  }
   return {
     id,
     label,
+    ids,
     tiles: { light, dark },
     veil: { light: pagewiseVeil(veilLight), dark: pagewiseVeil(veilDark) }
   };
@@ -1550,7 +1557,7 @@ function obsidianLinkIndex(app) {
 }
 
 // src/toolbar/noteToolbar.ts
-var import_obsidian9 = require("obsidian");
+var import_obsidian10 = require("obsidian");
 
 // src/toolbar/controls.ts
 var OVERFLOW_RANK = {
@@ -1795,6 +1802,9 @@ function fillHighlightMenu(menu, commands) {
   });
 }
 
+// src/toolbar/backgroundPalette.ts
+var import_obsidian9 = require("obsidian");
+
 // src/appearance/patternStyle.ts
 var PATTERN_PROPERTIES = {
   tileLight: "--pagewise-pattern-light",
@@ -1808,13 +1818,16 @@ function showPattern(el, background) {
     Object.values(PATTERN_PROPERTIES).forEach((name) => el.style.removeProperty(name));
     return;
   }
-  const tileLight = `url("${background.tiles.light}")`;
-  if (el.getAttribute(PATTERN_ATTRIBUTE) === background.id && el.style.getPropertyValue(PATTERN_PROPERTIES.tileLight) === tileLight) return;
+  const values = [
+    [PATTERN_PROPERTIES.tileLight, `url("${background.tiles.light}")`],
+    [PATTERN_PROPERTIES.tileDark, `url("${background.tiles.dark}")`],
+    [PATTERN_PROPERTIES.veilLight, percent(background.veil.light)],
+    [PATTERN_PROPERTIES.veilDark, percent(background.veil.dark)]
+  ];
+  const same = values.every(([name, value]) => el.style.getPropertyValue(name) === value);
+  if (el.getAttribute(PATTERN_ATTRIBUTE) === background.id && same) return;
   el.setAttribute(PATTERN_ATTRIBUTE, background.id);
-  el.style.setProperty(PATTERN_PROPERTIES.tileLight, tileLight);
-  el.style.setProperty(PATTERN_PROPERTIES.tileDark, `url("${background.tiles.dark}")`);
-  el.style.setProperty(PATTERN_PROPERTIES.veilLight, percent(background.veil.light));
-  el.style.setProperty(PATTERN_PROPERTIES.veilDark, percent(background.veil.dark));
+  values.forEach(([name, value]) => el.style.setProperty(name, value));
 }
 function percent(share) {
   return `${(share * 100).toFixed(1)}%`;
@@ -1867,6 +1880,7 @@ var BackgroundPalette = class {
         const face = button.createDiv({ cls: "pagewise-swatch" });
         showPattern(face, background);
         button.createDiv({ cls: "pagewise-swatch-label", text: label });
+        (0, import_obsidian9.setTooltip)(button, label);
         button.addEventListener("click", () => this.pick(id));
         return { id, button };
       });
@@ -2595,7 +2609,7 @@ var PaneToolbar = class {
         const press = id === "properties" ? (keyboard) => void this.toggleProperties(keyboard) : () => this.togglePalette();
         const button = this.button(label, press);
         button.classList.add(`pagewise-toolbar-${id}`);
-        (0, import_obsidian9.setIcon)(button, resolveIcon(icon));
+        (0, import_obsidian10.setIcon)(button, resolveIcon(icon));
         const unavailable = id === "background" && actions.backgrounds().status === "absent";
         if (config.hidden.has(id) || unavailable) button.detach();
         else {
@@ -2671,7 +2685,7 @@ var PaneToolbar = class {
       }
       if (label && button.getAttribute("aria-label") !== label) {
         button.setAttribute("aria-label", label);
-        (0, import_obsidian9.setTooltip)(button, label, { placement: "bottom" });
+        (0, import_obsidian10.setTooltip)(button, label, { placement: "bottom" });
       }
     });
   }
@@ -2775,7 +2789,7 @@ var PaneToolbar = class {
   /** Right-click on the bar offers its settings. */
   showCustomizeMenu(event) {
     event.preventDefault();
-    const menu = new import_obsidian9.Menu();
+    const menu = new import_obsidian10.Menu();
     menu.addItem((item) => item.setTitle("Customize toolbar\u2026").setIcon("settings").onClick(() => this.actions.openSettings()));
     menu.showAtMouseEvent(event);
   }
@@ -2886,7 +2900,7 @@ var PaneToolbar = class {
     run();
     this.updateControls();
     this.el.win.setTimeout(() => {
-      if (!this.el.isConnected || this.app.workspace.getActiveViewOfType(import_obsidian9.MarkdownView) !== this.view) return;
+      if (!this.el.isConnected || this.app.workspace.getActiveViewOfType(import_obsidian10.MarkdownView) !== this.view) return;
       if (this.el.ownerDocument.activeElement?.closest(DOM.focusOwners)) return;
       if (keyboard || !this.editorHasFocus()) this.focusNote();
     }, 0);
@@ -2899,7 +2913,7 @@ var PaneToolbar = class {
    */
   activatePane() {
     const { workspace } = this.app;
-    if (workspace.getActiveViewOfType(import_obsidian9.MarkdownView) !== this.view) {
+    if (workspace.getActiveViewOfType(import_obsidian10.MarkdownView) !== this.view) {
       workspace.setActiveLeaf(this.view.leaf, { focus: true });
     }
   }
@@ -2953,7 +2967,7 @@ var PaneToolbar = class {
       button.classList.add("has-menu");
       button.append(iconSpan(button, "pagewise-toolbar-icon", icon), iconSpan(button, "pagewise-toolbar-chevron", ["chevron-down"]));
     } else {
-      (0, import_obsidian9.setIcon)(button, resolveIcon(icon));
+      (0, import_obsidian10.setIcon)(button, resolveIcon(icon));
     }
     return button;
   }
@@ -2961,14 +2975,14 @@ var PaneToolbar = class {
     const button = this.button(label, (keyboard) => {
       if (!button.classList.contains(DISABLED_CLASS)) this.runCommand(run, keyboard);
     });
-    (0, import_obsidian9.setIcon)(button, resolveIcon(icon));
+    (0, import_obsidian10.setIcon)(button, resolveIcon(icon));
     return button;
   }
   /** `keyboard` is true when Enter or Space pressed the button rather than a pointer. */
   button(label, onPress) {
     const button = this.el.createEl("button", { cls: `${BUTTON_CLASS} clickable-icon`, attr: { type: "button", "aria-label": label } });
     button.tabIndex = -1;
-    (0, import_obsidian9.setTooltip)(button, label, { placement: "bottom" });
+    (0, import_obsidian10.setTooltip)(button, label, { placement: "bottom" });
     button.addEventListener("click", (event) => {
       event.preventDefault();
       onPress(event.detail === 0);
@@ -2981,7 +2995,7 @@ function shows(el) {
 }
 function iconSpan(owner, className, icon) {
   const span = owner.createSpan({ cls: className });
-  (0, import_obsidian9.setIcon)(span, resolveIcon(icon));
+  (0, import_obsidian10.setIcon)(span, resolveIcon(icon));
   return span;
 }
 
@@ -3060,6 +3074,8 @@ var HomeCardsBackgrounds = class {
     this.onChange = onChange;
     this.warn = warn;
     this.api = null;
+    /** Version 1, kept when version 2 is in use, for the case where version 2 cannot list. */
+    this.fallback = null;
     this.current = [];
     this.state = "absent";
     this.warnedVersion = false;
@@ -3068,7 +3084,8 @@ var HomeCardsBackgrounds = class {
   /** Listens for Home Cards. The caller registers each reference with registerEvent, then calls request(). */
   listen() {
     return [
-      this.bus.on(HOME_CARDS_EVENTS.ready, (v1) => this.connect(v1)),
+      // Home Cards passes version 1, then version 2 from 1.44.0 on, each in its own slot.
+      this.bus.on(HOME_CARDS_EVENTS.ready, (v1, v2) => this.connect(v1, v2)),
       this.bus.on(HOME_CARDS_EVENTS.unload, () => this.disconnect()),
       this.bus.on(HOME_CARDS_EVENTS.changed, () => {
         if (this.api) this.reload();
@@ -3086,20 +3103,33 @@ var HomeCardsBackgrounds = class {
   list() {
     return this.current;
   }
-  /** The background with this id, or null when Home Cards does not offer it now. */
+  /**
+   * The background with this id, or null when Home Cards does not offer it now.
+   * An id that only picks a background, such as the dark picture of a pair, finds it too.
+   */
   find(id) {
-    return this.current.find((background) => background.id === id) ?? null;
+    return this.current.find((background) => background.id === id) ?? this.current.find((background) => background.ids.includes(id)) ?? null;
+  }
+  /** The id the palette marks for a stored choice: the background it picks, or the choice itself when none does. */
+  selected(stored) {
+    return this.find(stored)?.id ?? stored;
   }
   /** Forgets Home Cards without announcing a change: Pagewise is unloading. */
   dispose() {
     this.api = null;
+    this.fallback = null;
     this.current = [];
     this.state = "absent";
   }
-  connect(announced) {
-    if (announced !== null && announced === this.api) return;
-    if (!isHomeCardsApi(announced)) {
+  /** Takes version 2 from the second slot when it is usable, otherwise version 1 from the first. */
+  connect(v1, v2) {
+    const first = isHomeCardsApi(v1, 1) ? v1 : null;
+    const announced = isHomeCardsApi(v2, 2) ? v2 : first;
+    const fallback = announced === first ? null : first;
+    if (announced !== null && announced === this.api && fallback === this.fallback) return;
+    if (!announced) {
       this.api = null;
+      this.fallback = null;
       this.current = [];
       this.state = "incompatible";
       if (!this.warnedVersion) {
@@ -3110,40 +3140,50 @@ var HomeCardsBackgrounds = class {
       return;
     }
     this.api = announced;
+    this.fallback = fallback;
     this.state = "available";
     this.reload();
   }
   disconnect() {
     if (this.state === "absent") return;
     this.api = null;
+    this.fallback = null;
     this.current = [];
     this.state = "absent";
     this.onChange();
   }
   reload() {
-    const api = this.api;
-    if (!api) return;
-    let raw = [];
-    try {
-      raw = api.backgrounds();
-    } catch (error) {
-      if (!this.warnedCall) {
-        this.warnedCall = true;
-        this.warn("Pagewise: Home Cards could not list its backgrounds; Pagewise carried on without them.", error);
-      }
-    }
-    this.current = readBackgrounds(raw);
+    if (!this.api) return;
+    let raw = this.listFrom(this.api);
+    if (raw === null && this.fallback) raw = this.listFrom(this.fallback);
+    this.current = readBackgrounds(raw ?? []);
     this.onChange();
   }
+  /** The API's list, or null when it throws or returns something other than a list. */
+  listFrom(api) {
+    try {
+      const raw = api.backgrounds();
+      if (Array.isArray(raw)) return raw;
+      this.warnCall("not a list");
+    } catch (error) {
+      this.warnCall(error);
+    }
+    return null;
+  }
+  warnCall(detail) {
+    if (this.warnedCall) return;
+    this.warnedCall = true;
+    this.warn("Pagewise: Home Cards could not list its backgrounds; Pagewise carried on without them.", detail);
+  }
 };
-function isHomeCardsApi(value) {
+function isHomeCardsApi(value, version) {
   if (typeof value !== "object" || value === null) return false;
   const api = value;
-  return api.version === 1 && typeof api.backgrounds === "function";
+  return api.version === version && typeof api.backgrounds === "function";
 }
 
 // src/main.ts
-var PagewisePlugin = class extends import_obsidian10.Plugin {
+var PagewisePlugin = class extends import_obsidian11.Plugin {
   constructor() {
     super(...arguments);
     this.mentionFooters = new MentionFooters(this.app, obsidianLinkIndex(this.app));
@@ -3162,13 +3202,13 @@ var PagewisePlugin = class extends import_obsidian10.Plugin {
      * after the active note changes, so the inspector mark, the toolbar's pressed state
      * and the mention footers are applied after they settle.
      */
-    this.syncSettled = (0, import_obsidian10.debounce)(() => this.syncSettledNow(), 50, true);
+    this.syncSettled = (0, import_obsidian11.debounce)(() => this.syncSettledNow(), 50, true);
     /** Metadata changes arrive in bursts while the user types; the footers re-read once they settle. */
-    this.refreshMentions = (0, import_obsidian10.debounce)(() => this.mentionFooters.refresh(), 500, true);
+    this.refreshMentions = (0, import_obsidian11.debounce)(() => this.mentionFooters.refresh(), 500, true);
     /** Extension items arrive and leave at any time; one rebuild covers a burst of them. */
-    this.rebuildForExtensions = (0, import_obsidian10.debounce)(() => this.toolbar.rebuild(), 0, true);
+    this.rebuildForExtensions = (0, import_obsidian11.debounce)(() => this.toolbar.rebuild(), 0, true);
     /** Home Cards arriving, leaving or changing its patterns repaints the canvas and rebuilds the bars once. */
-    this.backgroundsChanged = (0, import_obsidian10.debounce)(() => {
+    this.backgroundsChanged = (0, import_obsidian11.debounce)(() => {
       this.syncBackground();
       this.toolbar.rebuild();
     }, 0, true);
@@ -3180,7 +3220,8 @@ var PagewisePlugin = class extends import_obsidian10.Plugin {
     this.toolbar = new NoteToolbar(this.app, {
       toggleProperties: (view) => this.propertiesSidebar.toggle(view.file),
       propertiesShown: (view) => this.propertiesSidebar.isShownFor(view.file),
-      background: () => this.settings.background,
+      // A stored id that only picks a pattern, such as a pair's dark picture, shows as that pattern's own.
+      background: () => this.homeCards.selected(this.settings.background),
       setBackground: (id) => void this.updateSettings({ background: id }),
       backgrounds: () => ({ status: this.homeCards.status, backgrounds: this.homeCards.list() }),
       commandName: (id) => this.commandName(id),
@@ -3188,7 +3229,7 @@ var PagewisePlugin = class extends import_obsidian10.Plugin {
       commandHotkey: (id) => hotkeyFor(this.app, id),
       hasCommand: (id) => findCommand(this.app, id) !== null,
       openSettings: () => {
-        if (!openSettingTab(this.app, this.manifest.id)) new import_obsidian10.Notice("Open settings, then Pagewise, to customize the toolbar.");
+        if (!openSettingTab(this.app, this.manifest.id)) new import_obsidian11.Notice("Open settings, then Pagewise, to customize the toolbar.");
       }
     }, this.registry);
     this.register(this.registry.onChange(() => this.rebuildForExtensions()));
@@ -3318,3 +3359,5 @@ var PagewisePlugin = class extends import_obsidian10.Plugin {
     this.mentionFooters.sync(paginatedViews.map((view) => ({ root: view.containerEl, path: view.file?.path ?? null })));
   }
 };
+
+/* nosourcemap */
