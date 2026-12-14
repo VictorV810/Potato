@@ -22,6 +22,6 @@ lastAccessedAt: 1795884397336
 <!-- copilot-message {"notes":["Història d'Espanya/Llistat de definicions.md"]} -->
 [Timestamp: 2026/11/28 17:46:46]
 
-**ai**: Fet: he posat tots els termes en `####` a [[Llistat de definicions]], incloent-hi els del Tema 5. També he separat els marcadors de secció (`1`, `1.1`, `2.1`, etc.) i he unit les línies de termes que estaven partides.
+**ai**: Fet: he posat tots els termes en `####` a [[Bloc1-Llistat de definicions]], incloent-hi els del Tema 5. També he separat els marcadors de secció (`1`, `1.1`, `2.1`, etc.) i he unit les línies de termes que estaven partides.
 <!-- copilot-message {"tools":["read (read): Història d'Espanya/Llistat de definicions.md","edit (edit): Història d'Espanya/Llistat de definicions.md"]} -->
 [Timestamp: 2026/11/28 17:46:46]
