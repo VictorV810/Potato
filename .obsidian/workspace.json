@@ -252,8 +252,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 346.546875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -274,8 +273,9 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "3a380063ac768c93",
+  "active": "bf88b10c05a5f59c",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/agent__copia_el_mismo_formato_de_este_documento_al_del_Bloc1-Llistat@20261214_110744.md",
     "Història d'Espanya/Bloc1-Llistat de definicions.md",
     "Història d'Espanya/Bloc2-Llistat de definicions.md",
     "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
@@ -320,7 +320,6 @@
     "copilot/skills/obsidian-bases",
     "Pneumàtica Tecno",
     "Filosofia/exercici filosofia.md",
-    "Castellano/Bloque 1 - Variedad discursiva.md",
     "Filosofia/Bloc 1"
   ]
 }

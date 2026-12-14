@@ -1,68 +1,99 @@
-Liberalisme 1.1
-Provincialisme
-Carlisme català 1.2
-Furs
-Republicanisme federal 1.3
-Francesc Pi i Margall
-Burgesia 2
-“El Vapor” Bonaplata
-Proteccionisme 2.2
-Orígens sindicalisme català: ludisme,
-Associacions d’ajuda mútua, FRE,
-FTRE, UGT, propaganda pel fet
+## 1.1
 
-2.3
+#### Liberalisme
 
-Socialisme utòpic 2.4
-La Pàtria, d’Aribau 3.1
-Jocs Florals
-La Renaixença
+#### Provincialisme
 
-HISTÒRIA D’ESPANYA_2n BATXILLERAT
+## 1.2
 
-Recuperació història de Catalunya:
-família Bofarull, Història de Catalunya
-d’Aulèstia
+#### Carlisme català
 
-3.2
+#### Furs
 
-Juristes catalanistes segle XIX: Pau
-Valls
+## 1.3
 
-3.2
-Catalanisme 4
-Regionalisme conservador: Joan Mañé
-Flaquer
-Vigatanisme_ La Veu de Montserrat
+#### Republicanisme federal
 
-4.1
+#### Francesc Pi i Margall
 
-Valentí Almirall
-Particularisme regionalista català
-Diari Català
-Primer Congrés Catalanista (i 4.3)
-Centre Català (i 4.3)
-Segon Congrés Catalanista (i 4.3)
-Lo catalanisme (i 4.3)
+## 2
 
-4.2
+#### Burgesia
 
-Jove Catalunya 4.3
-Memorial de Greuges: Àngel Guimerà i
-Valentí Almirall
+#### “El Vapor” Bonaplata
 
-4.3
-La Lliga de Catalunya 4.3
-Campanya contra l’article 15.
-Narcís Verdaguer
+## 2.2
 
-4.3
+#### Proteccionisme
 
-Unió Catalanista_ Narcís Verdaguer,
-Domènech i Montaner, Prat de la Riba
-4.3
-Les Bases de Manresa 4.3
-Missatge dels catalans a S.M. el rei Jordi
-I, rei dels hel·lens
+## 2.3
 
-4.3
+#### Orígens del sindicalisme català
+Ludisme, associacions d’ajuda mútua, FRE, FTRE, UGT i propaganda pel fet.
+
+## 2.4
+
+#### Socialisme utòpic
+
+## 3.1
+
+#### La Pàtria, d’Aribau
+
+#### Jocs Florals
+
+#### La Renaixença
+
+## 3.2
+
+#### Recuperació de la història de Catalunya
+Família Bofarull, *Història de Catalunya* d’Aulèstia.
+
+#### Juristes catalanistes del segle XIX
+Pau Valls.
+
+## 4
+
+#### Catalanisme
+
+## 4.1
+
+#### Regionalisme conservador
+Joan Mañé Flaquer.
+
+#### Vigatanisme
+*La Veu de Montserrat*.
+
+## 4.2
+
+#### Valentí Almirall
+
+#### Particularisme regionalista català
+
+#### Diari Català
+
+#### Primer Congrés Catalanista (i 4.3)
+
+#### Centre Català (i 4.3)
+
+#### Segon Congrés Catalanista (i 4.3)
+
+#### Lo catalanisme (i 4.3)
+
+#### Jove Catalunya (i 4.3)
+
+#### Memorial de Greuges
+Àngel Guimerà i Valentí Almirall.
+
+## 4.3
+
+#### La Lliga de Catalunya
+
+#### Campanya contra l’article 15
+Narcís Verdaguer.
+
+#### Unió Catalanista
+Narcís Verdaguer, Domènech i Montaner, Prat de la Riba.
+
+#### Les Bases de Manresa
+
+#### Missatge dels catalans a S.M. el rei Jordi I, rei dels hel·lens
