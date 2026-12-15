@@ -58,4 +58,29 @@
 
 #### 4.1.2 Subordinada substantives d'infinitiu
 - El verb de la preposició subordinada és un infinitiu i no hi ha connector.
-- Davant de l'infinitiu només hi pot haver les preposicions *a, de* i la preposició *en* només quan té un valor temporal. L'infinitiu tampoc pot portar arti
+- Davant de l'infinitiu només hi pot haver les preposicions *a, de* i la preposició *en* només quan té un valor temporal. L'infinitiu tampoc pot portar article.
+	- M'agrada molt ***menjar** amb els amics.* (Subj.)
+	- *En **Sortir** de la botiga, li va caure un piano a sobre*. (CCT)
+	- \*Al sortit va ensopegar.
+
+#### 4.1.3 Subordinades substantives interrogatives i exclamatives
+- **Interrogatives**: La proposició subordinada té un valor interrogatiu indirecte i s'inicia amb un connector interrogatiu (*què, qui, com, si...*).
+- Hi pot haver preposició abans del connector
+- **Exclamatives**: La proposició subordinada expressa emocions (sorpresa, admiració, retret...).
+- En tots dos casos, la funció de la proposició subordinada sempre és de CD.
+	- Em va demanar ***què** havia de portar*.
+	- Es pregunta ***si** ha triat la millor opció.
+	- Em pregunto ***a qui** triaran al càsting*.
+	- No saps ***quanta** paciència haig de tenir*!
+	- No creuràs ***on** ha passat*!
+
+#### 4.1.4 Subordinades substantives de relatiu
+#### 4.1.5 Funcions sintàctiques
+- Les subordinades substantives poden fer qualsevol funció sintàctica pròpia d'un nom, amb preposició o sense, segons el cas. Ara bé, el CI només el poden fer les substantives de relatiu i el CC les substantives de relatiu i les d'infinitiu.
+	- Subjecte: No m'importa gens *sentir-ho*.
+	- CD: No penso *que m'ho torni*.
+	- CRV: Només pensa *a fugir amb el botí*.
+	- At: El problema és *que ha arribat tard.*
+	- CN/Cadj: Té molt d'interès *que s'acabi*/ Estic encantadad *de tornar aquí*.
+	- CI: Van entregar-ho *a qui en va voler.*
+	- CC: Es comprarà un cotxe *amb el que vingui de sèrie*.
