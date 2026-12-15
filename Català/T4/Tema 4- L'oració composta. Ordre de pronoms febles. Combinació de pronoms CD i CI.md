@@ -32,6 +32,30 @@
 
 ![[4|800]]
 
-#### 4.1. Tipus de subordinades
+##### Tipus de subordinades
 ![[tipus de subordinades.png]]
 
+#### 4.1 Subordinades substantives
+- Com el nom indica, la proposició subordinada d'aquestes oracions equival a un substantiu i pot fer les funcions sintàctiques pròpies del nom:
+	- *Explicar la veritat* serà el millor. (Subj.)
+	- El professorat vol *conèixer la veritat.* (CD)
+	- El professor vol *que li expliquis la veritat.* (CD)
+##### 4.1.1 Subordinades substantives completives o declaratives
+- Segueixen una estructura fixa:
+	proposició principal + que + proposició subordinada.
+- Aquesta estructura és demanada per una tipologia de verbs anomenada *dicendi*: *dir, esperar, anunciar, recordar...*
+- El **que** és una conjunció que només té valor d'unió, i al seu davant no hi pot anar cap preposició.
+- La funció sintàctica més habitual és CD i CRV, també poden ser CN i CAdj.
+	- Em va dir *que vindria*. (CD)
+	- Vaig recordar *que li devia un favor*. (CD)
+- La conjunció **que** no pot portar cap preposició al davant. Això s'anomena **caiguda de preposició**. Afecta el CRV, el CN i el CAdj.
+	- Ell s'acostuma **a tot**. (CRV)
+	- Ell s'acostuma **que li facin tot** (CRV)
+	- Té molt d'interès **en la història d'Europa** (CN)
+	- Té molt d'interès **que estudiï història** (CN)
+	- Estan convençuts **dels seus èxits** (CAdj)
+	- Estan convençuts **que tindràn èxit** (CAdj)
+
+#### 4.1.2 Subordinada substantives d'infinitiu
+- El verb de la preposició subordinada és un infinitiu i no hi ha connector.
+- Davant de l'infinitiu només hi pot haver les preposicions *a, de* i la preposició *en* només quan té un valor temporal. L'infinitiu tampoc pot portar arti
