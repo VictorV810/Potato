@@ -111,7 +111,9 @@
 - **On**: Es refereix a llocs, com a relatiu no porta preposició (com a adverbial, sí). Cal evitar-lo per a usos temporals. A la subordinada fa de CClloc.
 	- El país **on** es beu més vi és França.
 	- \* *Hem parlat d'una època on França era una potència.* **Opció correcta**: Hem parlat d'una època **en la qual**...
-- **Cosa que/la qual cosa**: És un relatiu neutre i equival a tota l'oració.
+- **Cosa que/la qual cosa**: És un relatiu neutre i equival a tota l'oració. Pot portar preposició. Dins de la subordinada pot fer de subjecte, CD, CC i CRV:
+	- *Vaig doctorar-me*, **cosa que/la qual cosa** no em podia imaginar.
+	- *L'empresa no genera beneficis* **cosa que/la qual cosa** implica que aviat la tancaran.
 
 ##### Oracions explicatives i especificatives
 - Les oracions subordinades de relatiu **especificatives** singularitzen l'element. No poden construir-se amb *article+qual*:
@@ -133,5 +135,5 @@
 - **CC temps**: Va marxar l'any **que/en el qual** jo vaig néixer.
 - **Altres CC**: 
 	- La senyora **amb qui/amb la qual** havia de compartir seient, s'ha canviat de lloc. (Companyia).
-	- Els llibres **amb què/amb els quals**
-- **CN**: La història **de la qual/de què** t'he parlat
+	- Els llibres **amb què/amb els quals** treballo són els millors. (instrument).
+- **CN**: La història **de la qual/de què** t'he parlat, no m'agrada gens.
