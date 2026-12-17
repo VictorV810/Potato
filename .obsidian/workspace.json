@@ -25,14 +25,12 @@
             "id": "3a380063ac768c93",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
-                "mode": "source",
-                "source": false
+                "file": "Kip.jpg"
               },
-              "icon": "lucide-file",
-              "title": "Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI"
+              "icon": "lucide-image",
+              "title": "Kip"
             }
           }
         ],
@@ -274,13 +272,13 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "3a380063ac768c93",
+  "active": "c6a29f338607b9cb",
   "lastOpenFiles": [
+    "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
     "copilot/copilot-conversations/agent__como_pongo_sin_que_se_ponga_en_cursiva@20261215_142901.md",
     "Història d'Espanya/Bloc2-Llistat de definicions.md",
     "copilot/copilot-conversations/agent__copia_el_mismo_formato_de_este_documento_al_del_Bloc1-Llistat@20261214_110744.md",
     "Història d'Espanya/Bloc1-Llistat de definicions.md",
-    "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
     "Català/T4/Dibuixos-img/4.md",
     "Català/T3/Tipus de Verbs.md",
     "Català/T3/Pasted image 20261110141513.png",
