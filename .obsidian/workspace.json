@@ -34,9 +34,21 @@
               "icon": "lucide-file",
               "title": "Filosofia Mediaval"
             }
+          },
+          {
+            "id": "72d436f050f8f109",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-12-17 14.28.53.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-17 14.28.53.excalidraw"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -274,8 +286,10 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "3a380063ac768c93",
+  "active": "72d436f050f8f109",
   "lastOpenFiles": [
+    "Filosofia/Filosofia Mediaval.md",
+    "Excalidraw/Drawing 2026-12-17 14.28.53.excalidraw.md",
     "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
     "copilot/copilot-conversations/agent__en_alguns_titols_m'he_descuidat_del_._despres_del_numero,@20261217_115552.md",
     "Kip.jpg",
@@ -307,7 +321,6 @@
     "Pneumàtica Tecno/ABCCBA teoria de grups.png",
     "Pneumàtica Tecno/A+ B+ B- A- teoria de grups.png",
     "Filosofia/Bloc 1/5. Filosofia Hel·lenística.md",
-    "Filosofia/Filosofia Mediaval.md",
     "Filosofia/Bloc 1/3. Plató.md",
     "copilot/copilot-conversations/agent__como_hago_que_se_vean_las_paginas_en_este_documento,@20261203_170156.md",
     "copilot/skills/json-canvas/SKILL.md",
@@ -317,7 +330,6 @@
     "copilot/skills/json-canvas",
     "copilot/skills/obsidian-bases/SKILL.md",
     "copilot/skills/obsidian-bases/LICENSE",
-    "copilot/skills/obsidian-bases/references/EXAMPLES.md",
     "copilot/skills/obsidian-bases/references",
     "copilot/skills/obsidian-bases",
     "Pneumàtica Tecno",
