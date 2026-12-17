@@ -105,4 +105,33 @@
 	- Tinc *un tornavís* **amb el qual** ho podràs arreglar.
 - **Qui**: Es refereix només a persones i va precedit sempre de preposició (excepte a les substantives de relatiu). A la subordinada pot fer de CI, CC o CRV:
 	- *La noia* **a qui** parles viu al costat de casa.
-- **Article + qual(s)**: Es pot referir a persones o coses i pot portar preposició. Es pot intercanviar per que (només a les explicatives) o què
+- **Article + qual(s)**: Es pot referir a persones o coses i pot portar preposició. Es pot intercanviar per que (només a les explicatives) o què i qui (en tots els casos). Dins de la subordinada por fer de subjecte, CD, CI, CC, CN, CRV:
+	- És *un llibre* **amb el qual** he après economia.
+	- Se'n riu *dels monstres*, **els quals** tenen atemorida la població.
+- **On**: Es refereix a llocs, com a relatiu no porta preposició (com a adverbial, sí). Cal evitar-lo per a usos temporals. A la subordinada fa de CClloc.
+	- El país **on** es beu més vi és França.
+	- \* *Hem parlat d'una època on França era una potència.* **Opció correcta**: Hem parlat d'una època **en la qual**...
+- **Cosa que/la qual cosa**: És un relatiu neutre i equival a tota l'oració.
+
+##### Oracions explicatives i especificatives
+- Les oracions subordinades de relatiu **especificatives** singularitzen l'element. No poden construir-se amb *article+qual*:
+	- Els balcons **que** donen a la plaça estaven oberts; els altres, tancats.
+	- ~~Els balcons els quals estaven oberts donen a la plaça; els altres, tancats~~
+	- La noia que he vist abans és una estafadora.
+- En ccanvi, les oracions subordinades de relatiu **explicatives** donen una informació de més a més, prescindible (van sempre entre comes):
+	- Els balcons, que donen a la plaça, estaven oberts.
+	- Els balcons, els quals donen a la plaça, estaven oberts.
+
+##### Funcions sintàctiques dels pronoms relatius
+- **Subjecte**: Aquell és el lloc **que** més m'agrada.
+- **CD**: És un tema **que** ja heu abordat.
+- **Ci**: El propietari **a qui/al qual** vas comprar el terreny és molt ric.
+- **CRV**: 
+	- És el cosí **amb qui/amb el qual** m'avinc més.
+	- Ha abandonat el projecte **a què/al qual** havia dedicat tant temps
+- **CClloc**: Aniré al país **on/en què/en el qual** mai es pon el sol.
+- **CC temps**: Va marxar l'any **que/en el qual** jo vaig néixer.
+- **Altres CC**: 
+	- La senyora **amb qui/amb la qual** havia de compartir seient, s'ha canviat de lloc. (Companyia).
+	- Els llibres **amb què/amb els quals**
+- **CN**: La història **de la qual/de què** t'he parlat
