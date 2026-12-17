@@ -14,7 +14,7 @@
 	- *Ni* **volia** carn *ni* tampoc **volia** verdures.
 - Segons el significat d'aquesta unió i de la conjunció tenim diferents tipus de coordinades.
 
-#### 2.1 Tipus de coordinades
+#### 2.1. Tipus de coordinades
 ![[Tipus de coordinades.png]]
 
 ### 3. Oracions juxtaposades
@@ -35,12 +35,12 @@
 ##### Tipus de subordinades
 ![[tipus de subordinades.png]]
 
-#### 4.1 Subordinades substantives
+#### 4.1. Subordinades substantives
 - Com el nom indica, la proposició subordinada d'aquestes oracions equival a un substantiu i pot fer les funcions sintàctiques pròpies del nom:
 	- *Explicar la veritat* serà el millor. (Subj.)
 	- El professorat vol *conèixer la veritat.* (CD)
 	- El professor vol *que li expliquis la veritat.* (CD)
-##### 4.1.1 Subordinades substantives completives o declaratives
+##### 4.1.1. Subordinades substantives completives o declaratives
 - Segueixen una estructura fixa:
 	proposició principal + que + proposició subordinada.
 - Aquesta estructura és demanada per una tipologia de verbs anomenada *dicendi*: *dir, esperar, anunciar, recordar...*
@@ -56,14 +56,14 @@
 	- Estan convençuts **dels seus èxits** (CAdj)
 	- Estan convençuts **que tindràn èxit** (CAdj)
 
-#### 4.1.2 Subordinada substantives d'infinitiu
+#### 4.1.2. Subordinada substantives d'infinitiu
 - El verb de la preposició subordinada és un infinitiu i no hi ha connector.
 - Davant de l'infinitiu només hi pot haver les preposicions *a, de* i la preposició *en* només quan té un valor temporal. L'infinitiu tampoc pot portar article.
 	- M'agrada molt ***menjar** amb els amics.* (Subj.)
 	- *En **Sortir** de la botiga, li va caure un piano a sobre*. (CCT)
 	- \*Al sortit va ensopegar.
 
-#### 4.1.3 Subordinades substantives interrogatives i exclamatives
+#### 4.1.3. Subordinades substantives interrogatives i exclamatives
 - **Interrogatives**: La proposició subordinada té un valor interrogatiu indirecte i s'inicia amb un connector interrogatiu (*què, qui, com, si...*).
 - Hi pot haver preposició abans del connector
 - **Exclamatives**: La proposició subordinada expressa emocions (sorpresa, admiració, retret...).
@@ -74,8 +74,8 @@
 	- No saps ***quanta** paciència haig de tenir*!
 	- No creuràs ***on** ha passat*!
 
-#### 4.1.4 Subordinades substantives de relatiu
-#### 4.1.5 Funcions sintàctiques
+#### 4.1.4. Subordinades substantives de relatiu
+#### 4.1.5. Funcions sintàctiques
 - Les subordinades substantives poden fer qualsevol funció sintàctica pròpia d'un nom, amb preposició o sense, segons el cas. Ara bé, el CI només el poden fer les substantives de relatiu i el CC les substantives de relatiu i les d'infinitiu.
 	- Subjecte: No m'importa gens *sentir-ho*.
 	- CD: No penso *que m'ho torni*.
@@ -84,3 +84,25 @@
 	- CN/Cadj: Té molt d'interès *que s'acabi*/ Estic encantadad *de tornar aquí*.
 	- CI: Van entregar-ho *a qui en va voler.*
 	- CC: Es comprarà un cotxe *amb el que vingui de sèrie*.
+
+### 4.2. Subordinades de relatiu o adjectives
+- Aquest tipus d'oracions subordinades equivalen a un adjectiu i sempre tenen la funció de CN d'algun element de l'oració principal:
+	- L'avió ***que** s'ha estavellat* era un airbus.
+
+##### Estructura
+- Les subordinades adjectives o de relatiu sempre comencen amb un **pronom relatiu**, que fa de nexe, però alhora té un valor semàntic i sintàctic dins de l'oració subordinada.
+- El valor **semàntic** li proporciona el referent que va abans i s'hi relaciona anafòricament:
+	- He adoptat **un gos** *que* algú havia abandonat.
+- El valor **sintàctic** del relatiu és la funció sintàctica que faria el referent dins de l'oració subordinada:
+	- **La casa** *que* he vist abans tenia plaques solars. (CD)
+
+##### Pronoms relatius I
+- **Que**: Es pot referir a persones i coses, no pot portar preposició. És el més habitual i a la subordinada fa de subjecte, CD o CCT:
+	- *El noi* **que** et vaig presentar és un fals.
+	- *El noi*, **que** et vaig presentar, és un fals.
+- **Què**: Es refereix només a coses i va precedit sempre de preposició: Es pot substituir per article+qual. A la subordinada fa de CC o CRV:
+	- Tinc *un tornavís* **amb què** ho podràs arreglar.
+	- Tinc *un tornavís* **amb el qual** ho podràs arreglar.
+- **Qui**: Es refereix només a persones i va precedit sempre de preposició (excepte a les substantives de relatiu). A la subordinada pot fer de CI, CC o CRV:
+	- *La noia* **a qui** parles viu al costat de casa.
+- **Article + qual(s)**: Es pot referir a persones o coses i pot portar preposició. Es pot intercanviar per que (només a les explicatives) o què

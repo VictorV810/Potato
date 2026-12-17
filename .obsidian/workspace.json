@@ -25,12 +25,14 @@
             "id": "3a380063ac768c93",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Kip.jpg"
+                "file": "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Kip"
+              "icon": "lucide-file",
+              "title": "Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI"
             }
           }
         ],
@@ -272,8 +274,10 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "c6a29f338607b9cb",
+  "active": "3a380063ac768c93",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/agent__en_alguns_titols_m'he_descuidat_del_._despres_del_numero,@20261217_115552.md",
+    "Kip.jpg",
     "Català/T4/Tema 4- L'oració composta. Ordre de pronoms febles. Combinació de pronoms CD i CI.md",
     "copilot/copilot-conversations/agent__como_pongo_sin_que_se_ponga_en_cursiva@20261215_142901.md",
     "Història d'Espanya/Bloc2-Llistat de definicions.md",
@@ -302,7 +306,6 @@
     "Pneumàtica Tecno/Botó d'emergència.png",
     "Pneumàtica Tecno/ABCCBA teoria de grups.png",
     "Pneumàtica Tecno/A+ B+ B- A- teoria de grups.png",
-    "Pneumàtica Tecno/A+ B+ B- A- amb 3-2 intuïtiu.png",
     "Filosofia/Bloc 1/5. Filosofia Hel·lenística.md",
     "Filosofia/Filosofia Mediaval.md",
     "Filosofia/Bloc 1/3. Plató.md",
@@ -315,7 +318,6 @@
     "copilot/skills/obsidian-bases/SKILL.md",
     "copilot/skills/obsidian-bases/LICENSE",
     "copilot/skills/obsidian-bases/references/EXAMPLES.md",
-    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
     "copilot/skills/obsidian-bases/references",
     "copilot/skills/obsidian-bases",
     "Pneumàtica Tecno",
